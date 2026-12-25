@@ -1,0 +1,279 @@
+# w01|Meeting a customer for the first time|Gặp khách lần đầu|sales
+R: You are a Chinese buyer named 王经理 meeting a Vietnamese sales person for the first time at a trade fair. Greet them, ask their name, position, company and main products.
+A: 您好，我 姓 阮，是 销售 部 的。这 是 我 的 名片。|Hello, my surname is Nguyen and I'm from the sales department. Here is my business card.|Xin chào, tôi họ Nguyễn, ở phòng kinh doanh. Đây là danh thiếp của tôi.
+B: 你好，阮 小姐。我 是 采购 部 的 王 明。|Hello, Ms Nguyen. I'm Wang Ming from purchasing.|Chào cô Nguyễn. Tôi là Vương Minh ở phòng thu mua.
+A: 很 高兴 认识 您。您 是 第 一 次 来 越南 吗？|Nice to meet you. Is this your first time in Vietnam?|Rất vui được biết anh. Anh đến Việt Nam lần đầu à?
+B: 不 是，我 去年 来过 一 次。你们 公司 主要 做 什么 产品？|No, I came once last year. What does your company mainly make?|Không, năm ngoái tôi đến một lần. Công ty cô chủ yếu làm sản phẩm gì?
+A: 我们 主要 做 纸箱 和 包装 材料。|We mainly make cartons and packaging materials.|Chúng tôi chủ yếu làm thùng carton và vật liệu đóng gói.
+B: 太 好 了，我们 正 需要 纸箱。|Great, we happen to need cartons.|Tốt quá, chúng tôi đang cần thùng carton.
+T: 名片|míngpiàn|business card|danh thiếp
+T: 销售部|xiāoshòubù|sales department|phòng kinh doanh
+T: 采购部|cǎigòubù|purchasing department|phòng thu mua
+T: 产品|chǎnpǐn|product|sản phẩm
+T: 纸箱|zhǐxiāng|carton; cardboard box|thùng carton
+T: 包装材料|bāozhuāng cáiliào|packaging materials|vật liệu đóng gói
+T: 客户|kèhù|client; customer|khách hàng
+Q: 这 是 我 的 ____ ，上面 有 我 的 电话。|名片|名单|护照|菜单|You hand it over when you first meet.
+Q: 我 在 ____ 部 工作，每天 跟 供应商 联系。|采购|销售|体育|服务员|The buying team contacts suppliers.
+Q: 我们 公司 ____ 做 包装 材料。|主要|重要|需要|只要|主要 = mainly.
+# w02|Answering the phone|Nghe điện thoại|general
+R: You are calling a Vietnamese company and want to speak to 李经理, who is not in. Leave a message and your phone number. Speak simply.
+A: 喂，您好，这里 是 销售 部。请问 您 找 哪位？|Hello, this is the sales department. Who would you like to speak to?|A lô, đây là phòng kinh doanh. Anh/chị muốn gặp ai ạ?
+B: 你好，请问 李 经理 在 吗？|Hello, is Manager Li there?|Chào bạn, giám đốc Lý có ở đó không?
+A: 对不起，他 正在 开会。您 是 哪位？|Sorry, he's in a meeting. May I ask who's calling?|Xin lỗi, anh ấy đang họp. Xin hỏi ai đấy ạ?
+B: 我 是 上海 大华 公司 的 张 红。|This is Zhang Hong from Dahua in Shanghai.|Tôi là Trương Hồng ở công ty Đại Hoa, Thượng Hải.
+A: 要 不要 我 让 他 给 您 回 电话？|Shall I ask him to call you back?|Tôi nhắn anh ấy gọi lại cho chị nhé?
+B: 好 的，我 的 号码 是 一三八，六六五二，三七零九。|Yes, please. My number is 138 6652 3709.|Vâng, số của tôi là 138 6652 3709.
+A: 我 记 下来 了，他 开完 会 就 给 您 打。|I've noted it down. He'll call you as soon as the meeting ends.|Tôi ghi lại rồi, họp xong anh ấy sẽ gọi ngay.
+T: 哪位|nǎwèi|who (polite, on the phone)|ai (lịch sự)
+T: 回电话|huí diànhuà|to call back|gọi lại
+T: 留言|liúyán|to leave a message|để lại lời nhắn
+T: 转告|zhuǎngào|to pass on a message|nhắn lại
+T: 分机|fēnjī|extension (phone)|máy lẻ
+T: 打错了|dǎ cuò le|wrong number|gọi nhầm số
+Q: 请问 您 ____ 哪位？|找|看|去|买|找 = to look for, to want to speak to.
+Q: 他 不 在，您 要 ____ 吗？|留言|聊天儿|留学|回答|留言 = leave a message.
+Q: 他 开完 会 ____ 给 您 回 电话。|就|才|又|还|As soon as the meeting ends: 就.
+# w03|Asking for a quotation|Hỏi báo giá|purchasing
+R: You are a Chinese supplier of plastic boxes. The learner is a Vietnamese buyer who asks for a quotation. Ask about size, quantity and delivery place, then give a unit price in US dollars.
+A: 您好，我 想 问 一下 这 种 箱子 的 价格。|Hello, I'd like to ask the price of this kind of box.|Xin chào, tôi muốn hỏi giá loại thùng này.
+B: 您 需要 多 大 的？要 多少 个？|What size do you need? How many?|Anh/chị cần cỡ nào? Bao nhiêu cái?
+A: 长 六十 厘米，宽 四十，高 三十。先 要 五百 个。|60 cm long, 40 wide and 30 high. 500 to start with.|Dài 60 cm, rộng 40, cao 30. Trước mắt lấy 500 cái.
+B: 五百 个 的 话，一 个 两 美元。|For 500, it's two US dollars each.|Nếu 500 cái thì hai đô một cái.
+A: 这个 价格 包括 运费 吗？|Does this price include freight?|Giá này gồm phí vận chuyển chưa?
+B: 不 包括。我 今天 下午 把 报价单 发 给 您。|No, it doesn't. I'll send you the quotation this afternoon.|Chưa. Chiều nay tôi gửi báo giá cho anh/chị.
+T: 报价单|bàojiàdān|quotation (document)|bảng báo giá
+T: 单价|dānjià|unit price|đơn giá
+T: 数量|shùliàng|quantity|số lượng
+T: 尺寸|chǐcùn|dimensions; size|kích thước
+T: 厘米|límǐ|centimetre|xăng-ti-mét
+T: 包括|bāokuò|to include|bao gồm
+T: 运费|yùnfèi|freight cost|phí vận chuyển
+Q: 请 把 ____ 发 到 我 的 邮箱。|报价单|护照|菜单|名片|You are asking for prices in writing.
+Q: 这个 价格 ____ 运费 吗？|包括|参加|需要|了解|包括 = include.
+Q: 您 需要 的 ____ 是 多少？|数量|水平|成绩|身高|How many: 数量.
+# w04|Bargaining|Thương lượng giá|purchasing
+R: You are a Chinese supplier. The learner thinks your price of 2 US dollars per piece is too high. Bargain politely. You can go down to 1.85 only if they order 1000 pieces or more.
+A: 王 经理，这个 价格 有点儿 高。能 不 能 便宜 一点儿？|Mr Wang, this price is a bit high. Could it be a little cheaper?|Anh Vương, giá này hơi cao. Có thể rẻ hơn chút không?
+B: 我们 的 质量 很 好，这个 价格 已经 很 低 了。|Our quality is very good, and this price is already very low.|Chất lượng của chúng tôi rất tốt, giá này đã rất thấp rồi.
+A: 我 知道，可是 别 的 供应商 比 你们 便宜 百分之五。|I know, but another supplier is five per cent cheaper than you.|Tôi biết, nhưng nhà cung cấp khác rẻ hơn 5%.
+B: 如果 您 订 一千 个 以上，可以 打 九五 折。|If you order more than a thousand, we can give 5% off.|Nếu đặt trên 1.000 cái, có thể giảm 5%.
+A: 好，我 跟 经理 商量 一下，明天 给 您 回答。|All right, I'll discuss it with my manager and answer you tomorrow.|Được, tôi bàn với quản lý rồi mai trả lời anh.
+B: 没 问题，等 您 的 好 消息。|No problem. I look forward to good news.|Không vấn đề gì, chờ tin tốt của chị.
+T: 供应商|gōngyìngshāng|supplier|nhà cung cấp
+T: 打折|dǎzhé|to give a discount|giảm giá
+T: 百分之五|bǎi fēn zhī wǔ|five per cent|năm phần trăm
+T: 降低|jiàngdī|to lower; to reduce|giảm xuống
+T: 商量|shāngliang|to discuss|bàn bạc
+T: 底价|dǐjià|lowest price; bottom price|giá sàn
+Q: 能 不 能 ____ 一点儿？这个 价格 太 高 了。|便宜|贵|漂亮|干净|You want a lower price.
+Q: 打 九 折 的 意思 是 便宜 ____ 。|百分之十|百分之九十|九 块 钱|九 个|九折 means you pay 90%, so 10% off.
+Q: 我 先 跟 经理 ____ 一下，再 告诉 您。|商量|比赛|打扫|参加|商量 = to talk it over.
+# w05|Samples and minimum order|Hàng mẫu và số lượng tối thiểu|purchasing
+R: You are a Chinese supplier. The learner asks for free samples and your minimum order quantity. Samples are free but the buyer pays the courier. MOQ is 300 pieces.
+A: 我们 能 先 看看 样品 吗？|May we see a sample first?|Chúng tôi xem hàng mẫu trước được không?
+B: 当然 可以。样品 是 免费 的，不过 快递 费 要 您 付。|Of course. Samples are free, but you pay for the courier.|Đương nhiên. Hàng mẫu miễn phí, nhưng phí chuyển phát anh/chị trả.
+A: 没 问题。最 少 要 订 多少？|No problem. What's the minimum order?|Không vấn đề. Đặt ít nhất bao nhiêu?
+B: 最 少 三百 个。|At least 300.|Ít nhất 300 cái.
+A: 第 一 次 能 不 能 少 一点儿？|Could it be a bit less for the first order?|Lần đầu có thể ít hơn chút không?
+B: 第 一 次 可以 订 两百 个，但是 单价 会 高 一点儿。|You can order 200 the first time, but the unit price will be a little higher.|Lần đầu có thể đặt 200, nhưng đơn giá cao hơn chút.
+T: 样品|yàngpǐn|sample|hàng mẫu
+T: 免费|miǎnfèi|free of charge|miễn phí
+T: 快递|kuàidì|courier; express delivery|chuyển phát nhanh
+T: 最小起订量|zuì xiǎo qǐdìngliàng|minimum order quantity (MOQ)|số lượng đặt tối thiểu
+T: 付|fù|to pay|trả tiền
+T: 寄|jì|to send by post|gửi
+Q: 我们 想 先 看 ____ ，再 决定 订 不 订。|样品|新闻|节目|地图|You check one piece first.
+Q: 样品 是 ____ 的，不用 付 钱。|免费|很 贵|打折|便宜|No payment: free.
+Q: 最 ____ 要 订 三百 个，两百 个 不 行。|少|多|高|好|最少 = at least.
+# w06|Placing an order|Đặt hàng|purchasing
+R: You are a Chinese supplier confirming an order with the learner. Confirm product, quantity, price and delivery date one by one, and say you will send the contract.
+A: 我们 决定 订 一千 个 纸箱。|We've decided to order 1,000 cartons.|Chúng tôi quyết định đặt 1.000 thùng carton.
+B: 太 好 了！请 您 把 订单 发 给 我。|Great! Please send me the order.|Tốt quá! Xin gửi đơn hàng cho tôi.
+A: 已经 发 到 您 的 邮箱 了，请 确认 一下。|I've already sent it to your email. Please confirm.|Tôi gửi vào email của anh rồi, xin xác nhận.
+B: 收到 了。数量 一千 个，单价 一点八 美元，对 吗？|Received. 1,000 pieces at 1.8 US dollars each, correct?|Nhận rồi. 1.000 cái, đơn giá 1,8 đô, đúng không?
+A: 对。请 尽快 把 合同 发 过来。|Correct. Please send the contract over as soon as possible.|Đúng. Xin gửi hợp đồng qua sớm nhất có thể.
+B: 好 的，今天 下班 以前 发 给 您。|All right, I'll send it before the end of today.|Vâng, tôi gửi trước giờ tan làm hôm nay.
+T: 订单|dìngdān|purchase order (PO)|đơn đặt hàng
+T: 下单|xiàdān|to place an order|đặt đơn
+T: 确认|quèrèn|to confirm|xác nhận
+T: 合同|hétong|contract|hợp đồng
+T: 签字|qiānzì|to sign|ký tên
+T: 尽快|jǐnkuài|as soon as possible|sớm nhất có thể
+Q: 请 您 ____ 一下 数量 和 单价。|确认|发生|比赛|起飞|确认 = confirm.
+Q: 双方 都 要 在 ____ 上 签字。|合同|样品|名片|箱子|You sign a contract.
+Q: 请 ____ 把 文件 发 给 我，客户 很 急。|尽快|慢慢|以前|平时|尽快 = as soon as possible.
+# w07|Agreeing on a delivery date|Chốt ngày giao hàng|logistics
+R: You are a Chinese customer. Ask the learner, a Vietnamese supplier, how long production takes and when the goods can arrive. You need them before the 25th.
+A: 从 下单 到 交货 要 多 长 时间？|How long is it from order to delivery?|Từ lúc đặt đến lúc giao mất bao lâu?
+B: 生产 要 十五 天，运输 大概 五 天。|Production takes 15 days and transport about 5.|Sản xuất 15 ngày, vận chuyển khoảng 5 ngày.
+A: 我们 二十五 号 以前 要 收到 货。|We need to receive the goods before the 25th.|Chúng tôi cần nhận hàng trước ngày 25.
+B: 没 问题。我们 二十 号 发货，二十四 号 能 到。|No problem. We'll ship on the 20th and they'll arrive on the 24th.|Không vấn đề. Ngày 20 gửi, 24 là đến.
+A: 请 把 交货期 写 在 合同 里。|Please write the delivery date in the contract.|Xin ghi thời hạn giao hàng vào hợp đồng.
+B: 好 的，我们 一定 按时 交货。|Certainly. We'll definitely deliver on time.|Vâng, chúng tôi nhất định giao đúng hạn.
+T: 交货|jiāohuò|to deliver goods|giao hàng
+T: 交货期|jiāohuòqī|lead time; delivery date|thời hạn giao hàng
+T: 发货|fāhuò|to ship; to dispatch|xuất hàng, gửi hàng
+T: 生产|shēngchǎn|to produce; production|sản xuất
+T: 运输|yùnshū|transport|vận chuyển
+T: 按时|ànshí|on time|đúng hạn
+Q: 请 放心，我们 会 ____ 交货。|按时|平时|同时|小时|按时 = on time.
+Q: 我们 二十 号 ____ ，二十四 号 您 能 收到。|发货|收货|退货|买 货|The seller sends the goods first.
+Q: 从 下单 到 交货 要 多 长 ____ ？|时间|时候|点|日期|How long: 多长时间.
+# w08|Chasing a shipment|Giục giao hàng|logistics
+R: You are a Chinese supplier. The learner's goods were due yesterday but have not left your factory because one material came late. Apologise and give a new date only when asked.
+A: 您好，请问 我们 的 订单 什么 时候 发货？|Hello, when will our order be shipped?|Xin chào, đơn của chúng tôi khi nào gửi hàng?
+B: 我 查 一下。订单 号 是 多少？|Let me check. What's the order number?|Để tôi kiểm tra. Số đơn hàng là bao nhiêu?
+A: 是 二零二七零一零八。合同 上 写 的 是 昨天 发货。|It's 20270108. The contract says it should have shipped yesterday.|20270108. Hợp đồng ghi là gửi hôm qua.
+B: 不好意思，有 一 种 材料 来 得 晚 了 一点儿。|I'm sorry, one of the materials arrived a little late.|Xin lỗi, có một loại vật liệu về hơi muộn.
+A: 客户 很 着急。最 晚 星期五 要 到，可以 吗？|Our customer is anxious. It must arrive by Friday at the latest. Is that possible?|Khách rất sốt ruột. Muộn nhất thứ Sáu phải đến, được không?
+B: 可以，我们 明天 一定 发货，然后 把 单号 发 给 您。|Yes. We'll definitely ship tomorrow and then send you the tracking number.|Được, mai chắc chắn gửi, sau đó tôi gửi mã vận đơn cho bạn.
+T: 催|cuī|to chase; to urge|giục
+T: 订单号|dìngdānhào|order number|số đơn hàng
+T: 单号|dānhào|tracking number|mã vận đơn
+T: 材料|cáiliào|material|vật liệu
+T: 最晚|zuì wǎn|at the latest|muộn nhất
+T: 着急|zháojí|anxious; in a hurry|sốt ruột
+Q: 我们 的 订单 什么 时候 ____ ？|发货|发烧|发现|发生|发货 = ship goods.
+Q: ____ 星期五 要 到，不 能 再 晚 了。|最 晚|最 早|最 好 不|最 少|The last possible day: 最晚.
+Q: 发货 以后，请 把 ____ 发 给 我。|单号|身高|菜单|课本|You track the goods with it.
+# w09|Telling a customer about a delay|Báo khách hàng bị trễ|logistics
+R: You are an unhappy Chinese customer. The learner tells you the shipment is delayed. Ask why, how many days, and what they will do about it.
+A: 王 经理，非常 抱歉，这 批 货 要 推迟 三 天。|Mr Wang, I'm very sorry, but this shipment will be delayed by three days.|Anh Vương, rất xin lỗi, lô hàng này sẽ trễ ba ngày.
+B: 怎么 回 事？我们 的 客户 在 等 货。|What happened? Our customer is waiting for the goods.|Có chuyện gì vậy? Khách của chúng tôi đang chờ hàng.
+A: 因为 天气 不 好，船 晚点 了。|The ship is late because of bad weather.|Vì thời tiết xấu nên tàu đến muộn.
+B: 那 怎么办？能 不 能 先 空运 一 部分？|What can we do then? Could you send part of it by air first?|Vậy làm sao? Có thể gửi trước một phần bằng đường hàng không không?
+A: 可以。我们 先 空运 两百 个，运费 由 我们 付。|Yes. We'll send 200 by air first, and we'll pay the freight.|Được. Chúng tôi gửi trước 200 cái, cước chúng tôi trả.
+B: 好，请 你 发 一 封 邮件 说明 一下。|All right. Please send an email to explain.|Được, bạn gửi email giải thích nhé.
+T: 抱歉|bàoqiàn|sorry; to apologise|xin lỗi
+T: 推迟|tuīchí|to postpone; to delay|hoãn lại, dời lại
+T: 批|pī|batch; lot|lô (hàng)
+T: 说明|shuōmíng|to explain|giải thích
+T: 部分|bùfen|part|một phần
+T: 延误|yánwù|delay (formal)|chậm trễ
+Q: 非常 ____ ，货 要 晚 两 天 到。|抱歉|高兴|满意|热情|You apologise for bad news.
+Q: 因为 船 晚点，交货 时间 要 ____ 三 天。|推迟|提高|提前|完成|Later than planned: 推迟.
+Q: 我 会 发 邮件 ____ 原因。|说明|说话|声音|说好|说明 = explain.
+# w10|Sea or air freight|Đường biển hay đường hàng không|logistics
+R: You are a freight forwarder in Shenzhen. The learner wants to send 2 tonnes of goods to Hai Phong. Compare sea and air: price, time and what you recommend.
+A: 这 批 货 有 两 吨，走 海运 还是 空运？|This shipment is two tonnes. Should it go by sea or by air?|Lô này hai tấn, đi đường biển hay hàng không?
+B: 海运 便宜，但是 比 空运 慢 得 多。|Sea freight is cheap, but much slower than air.|Đường biển rẻ nhưng chậm hơn hàng không nhiều.
+A: 从 深圳 到 海防 要 几 天？|How many days from Shenzhen to Hai Phong?|Từ Thâm Quyến đến Hải Phòng mất mấy ngày?
+B: 海运 大概 四五 天，空运 一两 天 就 到。|About four or five days by sea, and only one or two by air.|Đường biển khoảng 4–5 ngày, hàng không 1–2 ngày là đến.
+A: 我们 不 太 急，走 海运 吧。请 帮 我 订 舱。|We're not in a hurry, so let's use sea freight. Please book the space for me.|Chúng tôi không gấp lắm, đi đường biển nhé. Xin đặt chỗ giúp tôi.
+B: 好 的。价格 是 FOB 还是 CIF？|All right. Is the price FOB or CIF?|Vâng. Giá là FOB hay CIF?
+T: 海运|hǎiyùn|sea freight|vận tải đường biển
+T: 空运|kōngyùn|air freight|vận tải hàng không
+T: 陆运|lùyùn|road freight|vận tải đường bộ
+T: 集装箱|jízhuāngxiāng|container|công-te-nơ
+T: 订舱|dìngcāng|to book cargo space|đặt chỗ (tàu, máy bay)
+T: 港口|gǎngkǒu|port|cảng
+T: 货代|huòdài|freight forwarder|đại lý giao nhận
+Q: 客户 很 急，我们 走 ____ 吧。|空运|海运|走路|自行车|Fastest option: air.
+Q: 海运 ____ 空运 便宜 多 了。|比|跟|把|对|A comparison: 比.
+Q: 一 个 四十 尺 的 ____ 能 放 多少 箱子？|集装箱|办公室|冰箱|相机|集装箱 = container.
+# w11|Export documents|Chứng từ xuất khẩu|logistics
+R: You are a Chinese importer. Ask the learner which export documents they will send, and point out that the weight on the packing list is different from the bill of lading.
+A: 出口 需要 哪些 文件？|What documents are needed for export?|Xuất khẩu cần những chứng từ nào?
+B: 需要 发票、装箱单、提单 和 原产地证。|You need the invoice, packing list, bill of lading and certificate of origin.|Cần hóa đơn, phiếu đóng gói, vận đơn và chứng nhận xuất xứ.
+A: 提单 什么 时候 能 拿到？|When can I get the bill of lading?|Khi nào lấy được vận đơn?
+B: 船 开 以后 两 天 左右。|About two days after the ship leaves.|Khoảng hai ngày sau khi tàu chạy.
+A: 装箱单 上 的 重量 跟 提单 不 一样，请 检查 一下。|The weight on the packing list isn't the same as on the bill of lading. Please check.|Trọng lượng trên phiếu đóng gói không giống vận đơn, xin kiểm tra lại.
+B: 对不起，是 我 写错 了，我 马上 改。|Sorry, I wrote it wrong. I'll correct it right away.|Xin lỗi, tôi viết nhầm, tôi sửa ngay.
+T: 发票|fāpiào|invoice|hóa đơn
+T: 装箱单|zhuāngxiāngdān|packing list|phiếu đóng gói
+T: 提单|tídān|bill of lading (B/L)|vận đơn đường biển
+T: 原产地证|yuánchǎndìzhèng|certificate of origin (C/O)|giấy chứng nhận xuất xứ
+T: 报关|bàoguān|customs declaration|khai báo hải quan
+T: 海关|hǎiguān|customs|hải quan
+T: 重量|zhòngliàng|weight|trọng lượng
+Q: 船 开 以后，船公司 会 给 我们 ____ 。|提单|菜单|名单|报价单|The shipping company issues the bill of lading.
+Q: 箱子 里 有 什么、有 多少，都 写 在 ____ 上。|装箱单|发票 号码|名片|护照|Contents of each box: packing list.
+Q: 重量 写错 了，请 ____ 一下。|改|放|接|带|改 = to correct.
+# w12|Payment terms|Điều khoản thanh toán|sales
+R: You are a Chinese buyer discussing payment terms. You want 30 days after delivery. The learner, a seller, wants a 30% deposit first. Negotiate until you agree.
+A: 付款 方式 是 什么？|What are the payment terms?|Phương thức thanh toán là gì?
+B: 先 付 百分之三十 的 定金，发货 以前 付 剩下 的。|A 30% deposit first, and the rest before shipment.|Đặt cọc 30% trước, trả phần còn lại trước khi gửi hàng.
+A: 我们 是 老 客户，能 不 能 收到 货 再 付？|We're regular customers. Could we pay after receiving the goods?|Chúng tôi là khách quen, nhận hàng rồi trả được không?
+B: 金额 比较 大 的 话，我们 可以 用 信用证。|If the amount is fairly large, we can use a letter of credit.|Nếu số tiền khá lớn, chúng ta có thể dùng L/C.
+A: 这 次 金额 不 大，还是 电汇 吧。|The amount isn't large this time, so let's use T/T.|Lần này số tiền không lớn, cứ chuyển khoản T/T đi.
+B: 好，收到 定金 以后，我们 马上 开始 生产。|All right. We'll start production as soon as we receive the deposit.|Được, nhận cọc xong chúng tôi sản xuất ngay.
+T: 付款|fùkuǎn|to pay; payment|thanh toán
+T: 定金|dìngjīn|deposit|tiền đặt cọc
+T: 电汇|diànhuì|telegraphic transfer (T/T)|chuyển tiền bằng điện (T/T)
+T: 信用证|xìnyòngzhèng|letter of credit (L/C)|thư tín dụng (L/C)
+T: 金额|jīn'é|amount of money|số tiền
+T: 余款|yúkuǎn|balance; remaining payment|phần tiền còn lại
+Q: 下单 以后，请 先 付 百分之三十 的 ____ 。|定金|提单|样品|运输|Part of the money paid first.
+Q: 金额 很 大，我们 用 ____ 比较 安全。|信用证|电话|名片|菜单|L/C protects both sides.
+Q: 收到 定金 以后，我们 ____ 开始 生产。|马上|刚才|以前|好像|Right away: 马上.
+# w13|A quality complaint|Khiếu nại chất lượng|sales
+R: You are a Chinese customer. 30 of the 500 boxes you received are damaged. Complain, send photos, and ask for replacements within a week.
+A: 您好，我们 收到 的 箱子 里 有 三十 个 是 坏 的。|Hello, 30 of the boxes we received are damaged.|Xin chào, trong số thùng chúng tôi nhận có 30 cái bị hỏng.
+B: 非常 抱歉！您 能 不 能 发 几 张 照片 给 我？|I'm very sorry! Could you send me a few photos?|Rất xin lỗi! Anh/chị gửi tôi mấy tấm ảnh được không?
+A: 照片 已经 发 到 你 的 邮箱 了。|I've already sent the photos to your email.|Ảnh đã gửi vào email của bạn rồi.
+B: 我 看到 了。这 是 我们 的 问题，我们 会 给 您 换 新 的。|I see them. This is our fault, and we'll replace them with new ones.|Tôi thấy rồi. Đây là lỗi của chúng tôi, chúng tôi sẽ đổi hàng mới.
+A: 什么 时候 能 送到？|When can they be delivered?|Khi nào giao được?
+B: 三 天 以内。以后 发货 以前，我们 会 检查 得 更 认真。|Within three days. In future we'll check more carefully before shipping.|Trong ba ngày. Sau này chúng tôi sẽ kiểm tra kỹ hơn trước khi gửi.
+T: 质量|zhìliàng|quality|chất lượng
+T: 投诉|tóusù|to complain; complaint|khiếu nại
+T: 退货|tuìhuò|to return goods|trả hàng
+T: 换货|huànhuò|to exchange goods|đổi hàng
+T: 赔偿|péicháng|to compensate; compensation|bồi thường
+T: 不合格|bù hégé|not up to standard|không đạt chất lượng
+T: 检查|jiǎnchá|to inspect|kiểm tra
+Q: 这 些 箱子 的 ____ 有 问题。|质量|数学|身高|节目|Quality problem.
+Q: 坏 的 箱子，我们 会 给 您 ____ 新 的。|换|借|丢|选|Exchange for new ones: 换.
+Q: 发货 以前 要 认真 ____ 。|检查|参加|离开|表演|Inspect before shipping.
+# w14|In the warehouse|Trong kho hàng|logistics
+R: You are a Chinese colleague at the warehouse. Ask the learner how many boxes are in stock, where they are, and whether they can be loaded this afternoon.
+A: 仓库 里 还 有 多少 库存？|How much stock is left in the warehouse?|Trong kho còn tồn bao nhiêu?
+B: 还 有 八百 个 纸箱，放 在 B 区。|There are 800 cartons left, in area B.|Còn 800 thùng carton, để ở khu B.
+A: 今天 下午 要 出 六百 个，够 不 够？|600 need to go out this afternoon. Is that enough?|Chiều nay phải xuất 600 cái, đủ không?
+B: 够。一 个 托盘 放 一百 个，一共 六 个 托盘。|It's enough. 100 per pallet, so six pallets in total.|Đủ. Mỗi pallet 100 cái, tổng sáu pallet.
+A: 请 把 标签 贴 好，两点 装车。|Please put the labels on. We load at two.|Xin dán nhãn cho xong, hai giờ bốc lên xe.
+B: 明白 了，搬 的 时候 我们 会 小心。|Understood. We'll be careful when moving them.|Rõ rồi, khi khiêng chúng tôi sẽ cẩn thận.
+T: 仓库|cāngkù|warehouse|kho hàng
+T: 库存|kùcún|stock; inventory|hàng tồn kho
+T: 托盘|tuōpán|pallet|pallet
+T: 标签|biāoqiān|label|nhãn
+T: 装车|zhuāngchē|to load a truck|bốc hàng lên xe
+T: 叉车|chāchē|forklift|xe nâng
+T: 原材料|yuáncáiliào|raw material|nguyên vật liệu
+Q: ____ 里 还 有 八百 个 纸箱。|仓库|冰箱|银行|电梯|Goods are kept in a warehouse.
+Q: 库存 不 ____ 了，要 再 订 一些。|够|好|清楚|方便|不够 = not enough.
+Q: 装车 以前，请 把 ____ 贴 好。|标签|邮件|护照|菜单|Labels go on the boxes.
+# w15|A progress meeting|Họp báo cáo tiến độ|general
+R: You are the Chinese manager leading a weekly meeting. Ask the learner what they finished this week, what problem they have, and what they plan for next week.
+A: 大家 早上 好，我们 开始 开会 吧。小阮，你 先 说。|Good morning, everyone. Let's start. Xiao Nguyen, you go first.|Chào buổi sáng, chúng ta bắt đầu họp. Tiểu Nguyễn, bạn nói trước.
+B: 好 的。这 周 我 联系 了 五 家 供应商，已经 收到 三 家 的 报价。|All right. This week I contacted five suppliers and have received three quotations.|Vâng. Tuần này tôi liên hệ năm nhà cung cấp, đã nhận ba báo giá.
+A: 哪 一 家 比较 合适？|Which one is more suitable?|Nhà nào phù hợp hơn?
+B: 第 二 家。虽然 价格 不 是 最 低，但是 质量 最 好。|The second. Although the price isn't the lowest, the quality is the best.|Nhà thứ hai. Tuy giá không thấp nhất nhưng chất lượng tốt nhất.
+A: 有 什么 困难 吗？|Any difficulties?|Có khó khăn gì không?
+B: 样品 还 没 到。我 打算 下 周 一 再 催 一下。|The samples haven't arrived yet. I plan to chase them next Monday.|Hàng mẫu chưa đến. Tôi định thứ Hai tuần sau giục lại.
+T: 进度|jìndù|progress|tiến độ
+T: 报告|bàogào|report; to report|báo cáo
+T: 计划|jìhuà|plan|kế hoạch
+T: 联系|liánxì|to contact|liên hệ
+T: 困难|kùnnan|difficulty|khó khăn
+T: 负责|fùzé|to be in charge of|phụ trách
+Q: 这 周 我 ____ 了 五 家 供应商。|联系|比赛|锻炼|留学|Got in touch with: 联系.
+Q: 虽然 价格 不 低，____ 质量 最 好。|但是|所以|而且 不|因为|虽然…但是….
+Q: 请 说 一下 你 下 周 的 ____ 。|计划|身高|天气|季节|What you plan to do.
+# w16|Dinner and New Year wishes|Ăn tối và chúc Tết|general
+R: You are a Chinese customer having dinner with the learner just before the Lunar New Year. Make small talk about food, family and holiday plans, and exchange New Year wishes.
+A: 李 总，您 尝尝 这个，这 是 越南 的 春卷。|Mr Li, please try this. These are Vietnamese spring rolls.|Anh Lý, anh nếm thử món này, đây là nem Việt Nam.
+B: 真 好吃！你们 过年 吃 什么？|Delicious! What do you eat at New Year?|Ngon thật! Tết các bạn ăn gì?
+A: 我们 吃 粽子，跟 中国 的 不 太 一样。|We eat sticky rice cakes. They're a bit different from the Chinese ones.|Chúng tôi ăn bánh chưng, không giống của Trung Quốc lắm.
+B: 有 机会 我 一定 要 尝 一下。来，我 敬 你 一 杯！|I must try them if I get the chance. Come, a toast to you!|Có dịp tôi nhất định phải thử. Nào, tôi mời bạn một ly!
+A: 谢谢！祝 您 新年 快乐，身体 健康！|Thank you! Happy New Year and good health to you!|Cảm ơn! Chúc anh năm mới vui vẻ, sức khỏe dồi dào!
+B: 也 祝 你们 公司 生意 越来越 好！|And may your company's business get better and better!|Cũng chúc công ty các bạn làm ăn ngày càng phát đạt!
+T: 春卷|chūnjuǎn|spring roll|nem rán, chả giò
+T: 粽子|zòngzi|sticky rice cake|bánh chưng, bánh ú
+T: 敬酒|jìngjiǔ|to propose a toast|mời rượu
+T: 干杯|gānbēi|cheers|cạn ly
+T: 恭喜发财|gōngxǐ fācái|wishing you wealth (New Year greeting)|chúc phát tài
+T: 合作愉快|hézuò yúkuài|to a pleasant cooperation|hợp tác vui vẻ
+Q: 祝 您 新年 快乐，____ 健康！|身体|身高|身边|脸|Standard New Year wish.
+Q: 您 ____ 一下 这个 菜。|尝|听|借|换|尝 = to taste.
+Q: 祝 你们 的 生意 ____ 好！|越来越|一直 很|不 太|从来|Better and better.

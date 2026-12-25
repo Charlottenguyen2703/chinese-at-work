@@ -1,0 +1,9 @@
+pcm/
+kokoro-multi-lang-v1_1/
+sherpa-onnx-sense-voice*/
+content.json
+aud.json
+extra_tok.json
+__pycache__/
+shots/
+*.tar.bz2

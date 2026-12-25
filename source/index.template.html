@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chinese at Work</title>
+<meta name="claude:search" content="A self-study app for Mandarin Chinese with English and Vietnamese help. Each day it lays out a guided session: flashcards, new words, grammar or reading, listening, workplace dialogues for sales and logistics, speaking and handwriting. It has a dated study plan, tap-a-word dictionary, HSK 3.0 word lists, mock tests and progress tracking. White page with cobalt blue and practice-grid squares. Similar to a Duolingo or Anki style language course.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Noto+Sans:wght@400;500&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#today"><span class="mark" aria-hidden="true">学</span><span>Chinese at Work</span></a>
+  <nav class="nav" id="nav" aria-label="Main"></nav>
+  <button class="iconbtn" id="findbtn" type="button" aria-label="Look up a word"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+  <claude-share></claude-share>
+</header>
+<main id="main" tabindex="-1"><p class="load" id="load" role="status">Opening your course…</p></main>
+<div id="sheet" class="sheet" role="dialog" aria-modal="true" aria-label="Word details" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="core.js"></script>
+<script src="quiz.js"></script>
+<script src="check.js"></script>
+<script src="views.js"></script>
+<script src="practice.js"></script>
+<script src="exam.js"></script>
+<script src="exam2.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+成绩|results; marks|thành tích; điểm số|他 的 考试 成绩 很 好。|His exam results are very good.|Điểm thi của anh ấy rất tốt.
+哭|to cry|khóc|孩子 为什么 哭 了？|Why is the child crying?|Sao đứa bé lại khóc?
+节|(for lessons); festival|tiết (học); ngày lễ|我 上午 有 两 节 课。|I have two classes this morning.|Buổi sáng tôi có hai tiết học.
+可爱|cute|đáng yêu|这 只 小狗 真 可爱。|This puppy is really cute.|Chú chó con này đáng yêu thật.
+后来|later; afterwards|về sau|后来，他 去 上海 工作 了。|Later, he went to work in Shanghai.|Về sau anh ấy đến Thượng Hải làm việc.
+感到|to feel|cảm thấy|听到 这个 消息，我 感到 很 高兴。|I felt very happy to hear the news.|Nghe tin này tôi cảm thấy rất vui.
+挺|quite; rather|khá, rất|这个 价格 挺 合适 的。|This price is quite reasonable.|Giá này khá hợp lý.
+故事|story|câu chuyện|爷爷 给 我 讲 了 一 个 故事。|Grandpa told me a story.|Ông kể cho tôi nghe một câu chuyện.
+方向|direction|phương hướng|对不起，你 走错 方向 了。|Sorry, you're going in the wrong direction.|Xin lỗi, bạn đi sai hướng rồi.
+酒|alcohol; wine|rượu|开车 不 能 喝 酒。|You can't drink alcohol if you drive.|Lái xe thì không được uống rượu.
+认真|careful; serious|nghiêm túc, chăm chú|她 做事 很 认真。|She does things carefully.|Cô ấy làm việc rất nghiêm túc.
+怕|to be afraid|sợ|我 怕 说错 中文。|I'm afraid of making mistakes in Chinese.|Tôi sợ nói sai tiếng Trung.
+声音|voice; sound|âm thanh; giọng|请 大 点儿 声音，我 听 不 清楚。|Louder, please. I can't hear clearly.|Xin nói to hơn một chút, tôi nghe không rõ.
+东|east|phía đông|我 家 在 学校 的 东 边。|My home is east of the school.|Nhà tôi ở phía đông của trường.
+看来|it seems|xem ra|看来 他 今天 不 会 来 了。|It seems he won't be coming today.|Xem ra hôm nay anh ấy sẽ không đến.
+附近|nearby|gần đây|这 附近 有 银行 吗？|Is there a bank near here?|Gần đây có ngân hàng không?
+愿意|to be willing|bằng lòng|你 愿意 和 我们 一起 去 吗？|Would you like to go with us?|Bạn có muốn đi cùng chúng tôi không?
+身边|by one's side|bên cạnh|我 身边 有 很 多 朋友 学 中文。|Many friends around me are learning Chinese.|Bên cạnh tôi có nhiều bạn học tiếng Trung.
+网站|website|trang web|这 是 我们 公司 的 网站。|This is our company's website.|Đây là trang web của công ty chúng tôi.
+比如|for example|ví dụ như|我 喜欢 运动，比如 跑步 和 游泳。|I like sports, for example running and swimming.|Tôi thích vận động, ví dụ như chạy bộ và bơi.
+照片|photo|bức ảnh|请 把 照片 发 给 我。|Please send me the photo.|Hãy gửi ảnh cho tôi.
+变成|to turn into|trở thành|水 变成 了 冰。|The water has turned into ice.|Nước đã biến thành băng.
+好像|to seem; as if|hình như|他 好像 不 知道 这 件 事。|He doesn't seem to know about this.|Hình như anh ấy không biết việc này.
+清楚|clear|rõ ràng|地址 写 得 很 清楚。|The address is written clearly.|Địa chỉ viết rất rõ ràng.
+南|south|phía nam|从 这儿 向 南 走 两百 米。|Walk 200 metres south from here.|Từ đây đi về phía nam 200 mét.
+明白|to understand; clear|hiểu rõ|我 明白 你 的 意思。|I understand what you mean.|Tôi hiểu ý của bạn.
+欢迎|to welcome|hoan nghênh|欢迎 来到 我们 公司！|Welcome to our company!|Chào mừng đến với công ty chúng tôi!
+习惯|habit; to be used to|thói quen; quen|我 已经 习惯 早 起 了。|I'm already used to getting up early.|Tôi đã quen dậy sớm rồi.
+不用|no need to|không cần|不用 着急，还有 时间。|No need to rush, there's still time.|Không cần vội, vẫn còn thời gian.
+脚|foot|bàn chân|走 了 一天，我 的 脚 很 疼。|I've walked all day and my feet hurt.|Đi cả ngày, chân tôi rất đau.
+遇到|to run into; to meet|gặp phải|我们 遇到 了 一 个 难题。|We ran into a difficult problem.|Chúng tôi gặp phải một vấn đề khó.
+鞋|shoe|giày|这 双 鞋 多少 钱？|How much is this pair of shoes?|Đôi giày này bao nhiêu tiền?
+毛|0.1 yuan; hair, fur|hào; lông|小猫 的 毛 是 白色 的。|The kitten's fur is white.|Lông của mèo con màu trắng.
+北|north|phía bắc|火车站 在 城市 的 北 边。|The railway station is in the north of the city.|Ga tàu ở phía bắc thành phố.
+怎样|how|như thế nào|怎样 才 能 学好 中文？|How can one learn Chinese well?|Làm thế nào để học tốt tiếng Trung?
+体育|sports; PE|thể dục thể thao|哥哥 喜欢 看 体育 节目。|My older brother likes watching sports programmes.|Anh trai tôi thích xem chương trình thể thao.
+一边|at the same time; one side|vừa… vừa…; một bên|他 一边 吃饭 一边 看 手机。|He looks at his phone while eating.|Anh ấy vừa ăn vừa xem điện thoại.
+马上|right away|ngay lập tức|请 等 一下，我 马上 来。|Wait a moment, I'm coming right away.|Chờ một chút, tôi đến ngay.
+节目|programme|chương trình|这个 节目 几点 开始？|What time does this programme start?|Chương trình này mấy giờ bắt đầu?
+年轻|young|trẻ|我们 的 经理 很 年轻。|Our manager is very young.|Quản lý của chúng tôi rất trẻ.
+老人|elderly person|người già|公园 里 有 很 多 老人。|There are many elderly people in the park.|Trong công viên có nhiều người già.
+同意|to agree|đồng ý|经理 同意 了 我 的 要求。|The manager agreed to my request.|Quản lý đã đồng ý yêu cầu của tôi.
+纸|paper|giấy|这 种 纸 比较 便宜。|This kind of paper is cheaper.|Loại giấy này khá rẻ.
+试|to try|thử|我 可以 试 一下 吗？|May I try it?|Tôi thử một chút được không?
+回答|to answer|trả lời|他 没有 回答 我 的 问题。|He didn't answer my question.|Anh ấy không trả lời câu hỏi của tôi.
+结婚|to get married|kết hôn|他们 明年 结婚。|They're getting married next year.|Năm sau họ kết hôn.
+照|to take (a photo); to shine|chụp; chiếu|我们 一起 照 一 张 相 吧。|Let's take a photo together.|Chúng ta cùng chụp một tấm ảnh nhé.
+病人|patient|bệnh nhân|医生 正在 看 病人。|The doctor is seeing a patient.|Bác sĩ đang khám bệnh nhân.
+街|street|phố|这 条 街 上 有 很 多 商店。|There are many shops on this street.|Trên phố này có rất nhiều cửa hàng.
+记|to remember; to note down|nhớ; ghi|请 记 一下 我 的 电话。|Please note down my phone number.|Hãy ghi lại số điện thoại của tôi.
+查|to check; to look up|tra; kiểm tra|我 帮 您 查 一下 订单。|Let me check the order for you.|Để tôi kiểm tra đơn hàng giúp anh/chị.
+蓝|blue|xanh lam|我 喜欢 那 件 蓝 衬衫。|I like that blue shirt.|Tôi thích chiếc áo sơ mi xanh kia.
+方便|convenient|thuận tiện|您 什么 时候 方便？|When would be convenient for you?|Khi nào thì tiện cho anh/chị?
+关心|to care about|quan tâm|谢谢 大家 的 关心。|Thank you all for your concern.|Cảm ơn mọi người đã quan tâm.
+腿|leg|chân|他 的 腿 很 长。|His legs are long.|Chân anh ấy rất dài.
+室|room|phòng|会议 室 在 二 层。|The meeting room is on the second floor.|Phòng họp ở tầng hai.
+树|tree|cây|学校 里 有 很 多 树。|There are many trees in the school.|Trong trường có nhiều cây.
+房子|house; flat|nhà|他们 买 了 一 个 大 房子。|They bought a big house.|Họ đã mua một căn nhà to.
+收到|to receive|nhận được|我 还 没 收到 你 的 邮件。|I haven't received your email yet.|Tôi vẫn chưa nhận được email của bạn.
+语言|language|ngôn ngữ|她 会 说 三 种 语言。|She can speak three languages.|Cô ấy biết nói ba ngôn ngữ.
+养|to raise; to keep (pets)|nuôi|我 家 养 了 一 只 猫。|We keep a cat at home.|Nhà tôi nuôi một con mèo.
+鸡|chicken|gà|妈妈 做 的 鸡 很 好吃。|The chicken Mum makes is delicious.|Món gà mẹ nấu rất ngon.
+关|to close; to turn off|đóng; tắt|下班 前 请 关 灯。|Please turn off the lights before leaving work.|Trước khi tan làm xin tắt đèn.
+满意|satisfied|hài lòng|客人 对 我们 的 服务 很 满意。|The customers are very satisfied with our service.|Khách rất hài lòng với dịch vụ của chúng tôi.
+好多|a lot of|rất nhiều|超市 里 有 好多 人。|There are a lot of people in the supermarket.|Trong siêu thị có rất nhiều người.
+嘴|mouth|miệng|医生 让 他 打开 嘴。|The doctor asked him to open his mouth.|Bác sĩ bảo anh ấy há miệng.
+久|long (time)|lâu|对不起，让 您 久 等 了。|Sorry to have kept you waiting so long.|Xin lỗi đã để anh/chị đợi lâu.
+表演|to perform; performance|biểu diễn|晚会 上 她 表演 了 一 个 节目。|She performed an act at the evening party.|Cô ấy biểu diễn một tiết mục ở buổi tiệc tối.
+办公室|office|văn phòng|经理 不 在 办公室。|The manager isn't in the office.|Quản lý không ở văn phòng.
+动物|animal|động vật|孩子们 都 喜欢 小 动物。|Children all like small animals.|Bọn trẻ đều thích động vật nhỏ.
+刚才|just now|vừa nãy|刚才 有 人 找 你。|Someone was looking for you just now.|Vừa nãy có người tìm bạn.
+急|urgent; anxious|gấp; vội|这个 订单 很 急。|This order is very urgent.|Đơn hàng này rất gấp.
+跳|to jump|nhảy|他 高兴 得 跳 了 起来。|He was so happy that he jumped up.|Anh ấy vui đến mức nhảy lên.
+忘记|to forget|quên|我 忘记 带 名单 了。|I forgot to bring the name list.|Tôi quên mang danh sách rồi.
+旧|old (not new)|cũ|这 台 电脑 太 旧 了。|This computer is too old.|Chiếc máy tính này cũ quá rồi.
+司机|driver|tài xế|司机 已经 到 门口 了。|The driver is already at the entrance.|Tài xế đã đến cổng rồi.
+封|(for letters, emails)|bức, lá (thư)|我 写 了 一 封 邮件。|I wrote an email.|Tôi đã viết một email.
+直到|until|cho đến khi|他 直到 晚上 十点 才 下班。|He didn't finish work until ten in the evening.|Mãi đến 10 giờ tối anh ấy mới tan làm.
+饿|hungry|đói|我 饿 了，我们 去 吃饭 吧。|I'm hungry. Let's go and eat.|Tôi đói rồi, chúng ta đi ăn đi.
+草|grass|cỏ|春天 来 了，草 都 绿 了。|Spring is here and the grass is all green.|Mùa xuân đến, cỏ đã xanh cả rồi.
+船|boat; ship|thuyền; tàu|我们 坐 船 去 那个 地方。|We go to that place by boat.|Chúng tôi đi thuyền đến nơi đó.
+遍|(number of) times, all through|lần (từ đầu đến cuối)|请 再 说 一 遍。|Please say it once more.|Xin nói lại một lần nữa.
+不但|not only|không những|他 不但 会 说 中文，而且 说 得 很 好。|Not only can he speak Chinese, he speaks it well.|Anh ấy không những biết nói tiếng Trung mà còn nói rất hay.
+热情|warm; enthusiastic|nhiệt tình|中国 朋友 对 我 很 热情。|My Chinese friends are very warm to me.|Bạn bè Trung Quốc rất nhiệt tình với tôi.
+新年|New Year|năm mới|祝 您 新年 快乐！|Happy New Year!|Chúc anh/chị năm mới vui vẻ!
+瘦|thin|gầy|她 比 以前 瘦 了。|She's thinner than before.|Cô ấy gầy hơn trước.
+羊|sheep; goat|cừu; dê|我 不 吃 羊 肉。|I don't eat lamb.|Tôi không ăn thịt cừu.
+借|to borrow; to lend|mượn; cho mượn|我 能 借 你 的 笔 吗？|Can I borrow your pen?|Tôi mượn bút của bạn được không?
+中间|middle; between|ở giữa|桌子 中间 放 着 一些 水果。|There is some fruit in the middle of the table.|Giữa bàn có đặt một ít hoa quả.
+斤|half a kilo|nửa cân (500 g)|我 要 买 两 斤 苹果。|I'd like to buy a kilo of apples.|Tôi muốn mua một ký táo (2 cân Trung Quốc).
+经理|manager|quản lý, giám đốc|张 经理 正在 开会。|Manager Zhang is in a meeting.|Giám đốc Trương đang họp.
+冬天|winter|mùa đông|北京 的 冬天 很 冷。|Winter in Beijing is very cold.|Mùa đông ở Bắc Kinh rất lạnh.
+听说|to hear (that)|nghe nói|听说 你 要 去 中国 学习。|I hear you're going to study in China.|Nghe nói bạn sắp đi Trung Quốc học.
+园|garden; park|vườn; khu|这个 茶 园 很 大。|This tea garden is very big.|Vườn chè này rất rộng.
+小区|residential area|khu dân cư|我们 小区 有 一 个 花园。|There's a garden in our residential area.|Khu nhà chúng tôi có một vườn hoa.
+太阳|sun|mặt trời|今天 太阳 很 大。|The sun is strong today.|Hôm nay nắng to.
+女生|girl; female student|nữ sinh|我们 班 有 十五 个 女生。|There are fifteen girls in our class.|Lớp tôi có mười lăm bạn nữ.
+平时|usually; at ordinary times|bình thường, ngày thường|你 平时 怎么 上班？|How do you usually get to work?|Bình thường bạn đi làm bằng gì?
+练|to practise|luyện|我 每天 练 半 个 小时 汉字。|I practise characters for half an hour every day.|Mỗi ngày tôi luyện chữ Hán nửa tiếng.
+出发|to set off|xuất phát|我们 明天 早上 六点 出发。|We set off at six tomorrow morning.|Chúng ta xuất phát lúc sáu giờ sáng mai.
+不行|not OK; won't do|không được|今天 不行，明天 可以 吗？|Today won't work. Is tomorrow OK?|Hôm nay không được, ngày mai được không?
+头发|hair|tóc|她 的 头发 很 长。|Her hair is long.|Tóc cô ấy rất dài.
+地点|place; location|địa điểm|会议 的 地点 变 了。|The meeting place has changed.|Địa điểm họp đã thay đổi.
+打算|to plan|dự định|周末 你 打算 做 什么？|What do you plan to do at the weekend?|Cuối tuần bạn định làm gì?
+咱们|we (you and I)|chúng ta|时间 到 了，咱们 走 吧。|It's time. Let's go.|Đến giờ rồi, chúng ta đi thôi.
+河|river|sông|河 里 有 很 多 鱼。|There are many fish in the river.|Dưới sông có nhiều cá.
+糖|sugar; sweets|đường; kẹo|我 喝 咖啡 不 加 糖。|I drink coffee without sugar.|Tôi uống cà phê không thêm đường.
+游客|tourist|khách du lịch|夏天 这里 有 很 多 游客。|There are many tourists here in summer.|Mùa hè ở đây có nhiều du khách.
+小心|careful|cẩn thận|路 上 小心！|Take care on the way!|Đi đường cẩn thận nhé!
+灯|light; lamp|đèn|房间 里 的 灯 坏 了。|The light in the room is broken.|Đèn trong phòng bị hỏng rồi.
+刷|to brush; to swipe|chải; quẹt|我 可以 刷 卡 吗？|Can I pay by card?|Tôi quẹt thẻ được không?
+怎么办|what to do|làm sao đây|火车 晚点 了，怎么办？|The train is late. What should we do?|Tàu trễ rồi, làm sao đây?
+大小|size|kích cỡ|这个 箱子 大小 正 合适。|This box is just the right size.|Cái thùng này kích cỡ vừa khéo.
+西方|the West|phương Tây|很 多 西方 人 喜欢 喝 茶。|Many Westerners like drinking tea.|Nhiều người phương Tây thích uống trà.
+冰|ice|băng, đá|我 不 喜欢 喝 冰 水。|I don't like drinking iced water.|Tôi không thích uống nước đá.
+懂得|to understand; to know how to|hiểu biết|他 很 懂得 关心 别人。|He knows how to care for others.|Anh ấy rất biết quan tâm người khác.
+公斤|kilogram|ki-lô-gam|这个 箱子 有 二十 公斤。|This box weighs twenty kilos.|Cái thùng này nặng hai mươi ký.
+季|season|mùa|这里 的 雨 季 很 长。|The rainy season here is long.|Mùa mưa ở đây rất dài.
+害怕|to be afraid|sợ hãi|别 害怕，我 在 这儿。|Don't be afraid, I'm here.|Đừng sợ, tôi ở đây.
+丢|to lose|mất, làm mất|我 的 护照 丢 了。|I've lost my passport.|Tôi bị mất hộ chiếu rồi.
+照顾|to look after|chăm sóc|她 要 照顾 两 个 孩子。|She has to look after two children.|Cô ấy phải chăm sóc hai đứa con.
+大概|probably; roughly|khoảng; có lẽ|从 这儿 到 机场 大概 要 一 个 小时。|It takes about an hour from here to the airport.|Từ đây đến sân bay mất khoảng một tiếng.
+礼物|gift|quà|这 是 送 给 您 的 礼物。|This is a gift for you.|Đây là món quà tặng anh/chị.
+常常|often|thường xuyên|他 常常 去 中国 出差。|He often goes to China on business.|Anh ấy thường đi công tác Trung Quốc.
+作业|homework|bài tập về nhà|今天 的 作业 不 多。|There isn't much homework today.|Bài tập hôm nay không nhiều.
+爬|to climb|leo, trèo|孩子 爬 到 树 上 去 了。|The child climbed up the tree.|Đứa bé trèo lên cây rồi.
+页|page|trang|请 打开 书，看 第 十 页。|Please open your book at page ten.|Hãy mở sách, xem trang mười.
+东方|the East|phương Đông|茶 是 东方 文化 的 一 部分。|Tea is part of Eastern culture.|Trà là một phần của văn hóa phương Đông.
+骑|to ride|cưỡi, đi (xe đạp)|我 骑 自行车 上班。|I cycle to work.|Tôi đạp xe đi làm.
+出生|to be born|sinh ra|我 出生 在 北宁。|I was born in Bac Ninh.|Tôi sinh ra ở Bắc Ninh.
+胖|fat; plump|béo|我家 的 猫 越来越 胖 了。|Our cat is getting fatter and fatter.|Con mèo nhà tôi càng ngày càng béo.
+放心|to rest assured|yên tâm|请 放心，我们 会 按时 送到。|Rest assured, we will deliver on time.|Xin yên tâm, chúng tôi sẽ giao đúng hạn.
+奇怪|strange|kỳ lạ|真 奇怪，我 的 钥匙 不 见 了。|How strange, my keys have disappeared.|Lạ thật, chìa khóa của tôi biến đâu mất.
+不久|before long; soon|không lâu|不久 以后，他们 就 结婚 了。|They got married not long after.|Không lâu sau, họ kết hôn.
+同事|colleague|đồng nghiệp|中午 我 和 同事 一起 吃饭。|I eat lunch with my colleagues.|Buổi trưa tôi ăn cùng đồng nghiệp.
+角|0.1 yuan; corner|hào; góc|这 支 笔 两 块 五 角。|This pen costs 2.5 yuan.|Cây bút này hai tệ rưỡi.
+见面|to meet|gặp mặt|我们 在 哪儿 见面？|Where shall we meet?|Chúng ta gặp nhau ở đâu?
+不见|to disappear; not to see|không thấy|好久 不见！|Long time no see!|Lâu rồi không gặp!
+报纸|newspaper|báo giấy|爸爸 每天 看 报纸。|Dad reads the newspaper every day.|Ngày nào bố cũng đọc báo.
+兴趣|interest|hứng thú, sở thích|学习 要 有 兴趣。|You need interest in order to learn.|Học tập cần có hứng thú.
+碗|bowl|bát|我 吃 了 两 碗 米饭。|I ate two bowls of rice.|Tôi đã ăn hai bát cơm.
+感冒|to have a cold|bị cảm|他 感冒 了，今天 没 来 上班。|He has a cold and didn't come to work today.|Anh ấy bị cảm, hôm nay không đi làm.
+名单|name list|danh sách|这 是 参加 会议 的 名单。|This is the list of people attending the meeting.|Đây là danh sách người dự họp.

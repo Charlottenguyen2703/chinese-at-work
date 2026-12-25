@@ -1,0 +1,1389 @@
+# g01|3|着: a state that continues|着: trạng thái đang kéo dài|Verb + 着
+E: Use 着 after a verb to show that a state continues. It describes how things are, not an action in progress. 过 is different: it means "have done before".
+V: Dùng 着 sau động từ để diễn tả trạng thái đang kéo dài. Nó tả "đang ở tình trạng", không phải hành động đang diễn ra. 过 thì khác: "đã từng".
+X: 门 开 着 呢。|The door is open.|Cửa đang mở.
+X: 桌子 上 放 着 两 个 杯子。|There are two cups on the table.|Trên bàn đặt hai cái cốc.
+X: 他 笑 着 说：“没 问题。”|He said with a smile, "No problem."|Anh ấy cười nói: "Không vấn đề gì."
+Q: 灯 还 亮 ____ 呢，里面 有 人。|着|过|完|到|The light is still on: a continuing state, so 着.
+Q: 墙 上 挂 ____ 一 张 地图。|着|过|得|吧|Place + verb + 着 + thing: "there is ... hanging".
+Q: 我 去 ____ 上海 两 次。|过|着|得|地|"Have been to" is past experience, so 过, not 着.
+Q: 她 听 ____ 音乐 写 作业。|着|过|完|了|Verb1 + 着 + Verb2: she does the second thing while doing the first.
+F: 椅子 上 坐 着 一 个 人。|椅子 上 坐 过 着 一 个 人。|椅子 上 着 坐 一 个 人。|着 goes right after the verb.
+# g02|3|比: comparing two things|比: so sánh hơn|A 比 B + adjective (+ 一点儿 / 多了 / number)
+E: Put the difference after the adjective: 一点儿 (a little), 多了 / 得多 (much), or a number. Never put 很, 非常 or 太 before the adjective.
+V: Mức chênh lệch đặt sau tính từ: 一点儿 (một chút), 多了 / 得多 (nhiều), hoặc con số. Không dùng 很, 非常, 太 trước tính từ.
+X: 海运 比 空运 便宜 多了。|Sea freight is much cheaper than air freight.|Đường biển rẻ hơn đường hàng không nhiều.
+X: 今天 比 昨天 冷 一点儿。|Today is a little colder than yesterday.|Hôm nay lạnh hơn hôm qua một chút.
+X: 他 比 我 大 三 岁。|He is three years older than me.|Anh ấy hơn tôi ba tuổi.
+Q: 数学 比 历史 难 ____ 。|多了|很|非常|太|"Much more difficult": adjective + 多了.
+Q: 这 个 箱子 比 那 个 ____ 。|重 一点儿|很 重|非常 重|太 重|No 很/非常/太 in a 比 sentence.
+Q: 坐 高铁 比 坐 汽车 快 ____ 。|两 个 小时|很|太|真|A number shows exactly how big the difference is.
+Q: 今天 比 昨天 ____ 热。|更|很|非常|最|更 (even more) is allowed after 比. 很 is not.
+F: 我 的 办公室 比 你 的 小。|我 的 办公室 比 你 的 很 小。|我 的 办公室 小 比 你 的。|Order: A 比 B + adjective, with no 很.
+# g03|3|得: how well, or to what degree|得: bổ ngữ trạng thái và mức độ|Verb / adjective + 得 + result
+E: 得 links an action with a comment on it (说得很好), or a feeling with its result (累得不想说话). If the verb has an object, repeat the verb: 他说汉语说得很好.
+V: 得 nối hành động với lời đánh giá (说得很好), hoặc cảm giác với kết quả "đến mức" (累得不想说话). Nếu động từ có tân ngữ thì lặp lại động từ: 他说汉语说得很好.
+X: 她 说 中文 说 得 很 流利。|She speaks Chinese very fluently.|Cô ấy nói tiếng Trung rất trôi chảy.
+X: 我 累 得 不 想 说话。|I'm so tired that I don't want to talk.|Tôi mệt đến mức không muốn nói.
+X: 他 今天 来 得 很 早。|He came very early today.|Hôm nay anh ấy đến rất sớm.
+Q: 我 累 ____ 下了班 就 想 睡觉。|得|的|地|着|Adjective + 得 + result = "so ... that ...".
+Q: 经理 讲 ____ 非常 清楚。|得|的|地|过|Verb + 得 + comment.
+Q: 这 是 我 昨天 买 ____ 笔记本。|的|得|地|着|Before a noun use 的, not 得.
+Q: 他 高兴 ____ 跳 了 起来。|得|的|了|过|"So happy that he jumped": 得.
+F: 他 写 汉字 写 得 很 好看。|他 写 汉字 得 很 好看。|他 得 写 汉字 很 好看。|With an object, repeat the verb before 得.
+# g04|3|Result complements: 完, 好, 到, 见, 错|Bổ ngữ kết quả|Verb + 完 / 好 / 到 / 见 / 错 / 懂
+E: A second word after the verb tells you the result: 做完 (finished), 准备好 (ready), 找到 (found), 听见 (heard), 说错 (said wrongly). The negative is 没 + verb + result.
+V: Từ đứng sau động từ cho biết kết quả: 做完 (làm xong), 准备好 (chuẩn bị xong), 找到 (tìm thấy), 听见 (nghe thấy), 说错 (nói sai). Phủ định: 没 + động từ + kết quả.
+X: 我 做完 了 今天 的 工作。|I've finished today's work.|Tôi làm xong việc hôm nay rồi.
+X: 我 找到 我 的 护照 了。|I've found my passport.|Tôi tìm thấy hộ chiếu rồi.
+X: 对不起，我 没 听懂。|Sorry, I didn't understand (what I heard).|Xin lỗi, tôi nghe không hiểu.
+Q: 名单 准备 ____ 了 吗？客人 快 到 了。|好|见|错|走|准备好 = ready.
+Q: 对不起，您 打 ____ 电话 了，这里 不 是 银行。|错|好|完|见|打错电话 = dial the wrong number.
+Q: 我 找 了 半天，终于 找 ____ 钥匙 了。|到|完|错|懂|找到 = to find (successfully).
+Q: 你 看 ____ 王 经理 了 吗？|见|完|错|好|看见 = to see (notice with your eyes).
+F: 我 还 没 看完 这 本 书。|我 还 不 看完 这 本 书 了。|我 还 没 看 这 本 书 完。|Negative with 没; the result word stays next to the verb.
+# g05|3|Direction: 来, 去, 过来, 起来|Bổ ngữ xu hướng|Verb + (上/下/进/出/回/过/起) + 来 / 去
+E: 来 means towards the speaker and 去 means away. Put the object before 来/去, or use 把: 请把合同拿过来.
+V: 来 là hướng về phía người nói, 去 là ra xa. Tân ngữ đặt trước 来/去, hoặc dùng 把: 请把合同拿过来.
+X: 请 把 合同 拿 过来。|Please bring the contract over here.|Xin mang hợp đồng lại đây.
+X: 他 从 楼 上 走 下来 了。|He walked down from upstairs.|Anh ấy từ trên lầu đi xuống.
+X: 我 想 起来 了，他 姓 王。|I remember now. His surname is Wang.|Tôi nhớ ra rồi, anh ấy họ Vương.
+Q: 我 在 楼 上，你 快 走 ____ 吧。|上来|上去|下来|下去|The speaker is upstairs, so the movement is up and towards them: 上来.
+Q: 你 把 水果 拿 ____ 吧，我们 一起 吃。|过来|过去|出去|下去|Towards the speaker: 过来.
+Q: 外面 下雨 了，我们 快 走 ____ 吧。|进去|出来|下来|起来|We are outside and want to go in: 进去.
+Q: 看 ____ 天 要 下雨 了。|起来|过来|出去|下去|看起来 = it looks as if.
+F: 他 回 家 去 了。|他 回 去 家 了。|他 去 回 家 来 了。|A place word goes between 回 and 去.
+# g06|3|把: do something to something|Câu chữ 把|Subject + 把 + object + verb + result
+E: Use 把 when you handle a specific thing and something happens to it. The verb cannot stand alone: add a result, a direction, 了 or a place. Put 没, 不, 别 and 想 before 把.
+V: Dùng 把 khi tác động lên một vật xác định và có kết quả. Động từ không đứng một mình: phải có kết quả, xu hướng, 了 hoặc nơi chốn. 没, 不, 别, 想 đặt trước 把.
+X: 请 把 门 关上。|Please close the door.|Làm ơn đóng cửa lại.
+X: 我 把 箱子 放 在 车 上 了。|I put the box in the car.|Tôi để cái thùng lên xe rồi.
+X: 他 没 把 邮件 发 给 客人。|He didn't send the email to the customer.|Anh ấy chưa gửi email cho khách.
+Q: 出门 前，别 忘了 ____ 空调 关 了。|把|被|对|从|You do something to the air conditioner: 把.
+Q: 请 把 您 的 电话 写 ____ 这里。|在|到了|着|过|把 + object + verb + 在 + place.
+Q: 我 ____ 把 作业 做完。|还 没|还 不 了|把 没|没 还|Negation comes before 把.
+Q: 请 你 把 名单 ____ 。|发 给 他|发|发 着|发 过|The verb after 把 cannot stand alone: it needs a result, a place or a receiver.
+F: 别 把 护照 忘 在 酒店。|把 护照 别 忘 在 酒店。|别 护照 把 忘 在 酒店。|别 goes before 把.
+# g07|3|被: something was done to it|Câu bị động 被|Thing + 被 (+ person) + verb + result
+E: The thing affected comes first. Use 被 for things that happen to someone or something, often bad news. The person can be left out: 手机被拿走了.
+V: Vật chịu tác động đứng đầu. Dùng 被 cho việc xảy ra với ai hoặc cái gì, thường là việc không hay. Có thể bỏ người thực hiện: 手机被拿走了.
+X: 我 的 自行车 被 他 借走 了。|My bicycle was borrowed by him.|Xe đạp của tôi bị anh ấy mượn đi rồi.
+X: 蛋糕 被 孩子们 吃完 了。|The cake was eaten up by the children.|Bánh bị bọn trẻ ăn hết rồi.
+X: 会议室 没有 被 使用。|The meeting room was not being used.|Phòng họp không có ai dùng.
+Q: 我 的 自行车 ____ 他 借走 了。|被|把|对|为|The bicycle is affected, so 被.
+Q: 他 ____ 我 的 伞 拿走 了。|把|被|让|比|He is the one acting, so 把.
+Q: 那 本 书 已经 被 ____ 。|买走 了|买|买 着|在 买|The verb after 被 needs a result.
+Q: 箱子 被 雨 ____ 了。|淋湿|淋湿 着|很 湿|湿 过 得|被 + cause + verb + result (淋湿 = got wet).
+F: 杯子 被 小猫 打破 了。|小猫 被 杯子 打破 了。|杯子 把 小猫 打破 了。|The cup is broken; the cat did it.
+# g08|3|Can or can't manage it: 得 / 不 + result|Bổ ngữ khả năng|Verb + 得 / 不 + result or direction
+E: 听得懂 = can understand, 听不懂 = can't understand. This is about whether the result is possible. 没听懂 is about what actually happened.
+V: 听得懂 = nghe hiểu được, 听不懂 = nghe không hiểu. Dạng này nói về khả năng đạt kết quả. 没听懂 nói việc đã xảy ra.
+X: 你 说 得 太 快，我 听 不 懂。|You're speaking too fast for me to understand.|Bạn nói nhanh quá, tôi nghe không hiểu.
+X: 今天 做 得 完 吗？|Can it be finished today?|Hôm nay làm xong được không?
+X: 箱子 太 大，放 不 进去。|The box is too big to fit in.|Cái thùng to quá, để không vừa.
+Q: 我 的 手机 突然 ____ 了。|找 不 到|不 找到|找 得 不|不 到 找|Verb + 不 + result: 找不到.
+Q: 字 太 小 了，我 看 ____ 。|不 清楚|不 得 清楚|没 得 清楚|清楚 不|看不清楚 = can't see clearly.
+Q: 这么 多 菜，我们 两 个 人 吃 得 ____ 吗？|完|不|了 过|着|吃得完 = can finish eating.
+Q: A：明天 早上 五点，你 起 得 ____ 吗？ B：没 问题。|来|去|完|到|起得来 = able to get up.
+F: 我 听 不 懂 他 的 话。|我 不 听懂 他 的 话。|我 听 懂 不 他 的 话。|不 goes between the verb and the result.
+# g09|3|Two jobs of 了|Hai cách dùng của 了|Verb + 了 (done); sentence + 了 (new situation)
+E: After a verb, 了 says the action is complete (买了两本书). At the end of a sentence, it says the situation has changed (下雨了). For habits and with 没, don't use 了.
+V: Sau động từ, 了 cho biết hành động đã xong (买了两本书). Cuối câu, nó cho biết tình hình thay đổi (下雨了). Thói quen và câu có 没 thì không dùng 了.
+X: 我 买 了 两 张 票。|I bought two tickets.|Tôi đã mua hai vé.
+X: 天气 冷 了。|It's turned cold.|Trời lạnh rồi.
+X: 我 昨天 没 去 公司。|I didn't go to the office yesterday.|Hôm qua tôi không đến công ty.
+Q: 我 昨天 买 ____ 一 双 鞋。|了|过了|着|的|A finished action with a counted object: verb + 了.
+Q: 以前 我 不 会 开车，现在 会 ____ 。|了|过|着|的|A change of situation: 了 at the end.
+Q: 我 还 没 ____ 。|吃饭|吃 了 饭|吃饭 了 过|吃 着 了|没 and 了 don't go together for "haven't done".
+Q: 他 每天 六点 ____ 。|起床|起床 过|起 了 床|起 着 床|A habit takes no 了.
+F: 她 没 参加 会议。|她 没 参加 了 会议。|她 不 参加 了 昨天 的 会议。|没 replaces 了.
+# g10|3|是…的: when, where, how|Cấu trúc 是…的|是 + time / place / way + verb + 的
+E: The action is already known to have happened. 是…的 asks or tells the detail: when, where, how or with whom. The negative is 不是…的.
+V: Việc đã xảy ra rồi và cả hai cùng biết. 是…的 dùng để hỏi hoặc nhấn mạnh chi tiết: khi nào, ở đâu, bằng cách nào, với ai. Phủ định: 不是…的.
+X: 你 是 怎么 来 的？|How did you get here?|Bạn đến bằng cách nào?
+X: 我 是 坐 高铁 来 的。|I came by high-speed train.|Tôi đến bằng tàu cao tốc.
+X: 这 些 产品 是 在 越南 做 的。|These products were made in Vietnam.|Những sản phẩm này được làm ở Việt Nam.
+Q: 我 是 昨天 晚上 到 ____ 。|的|了|过|着|是 + time + verb + 的.
+Q: 你们 ____ 在 哪儿 认识 的？|是|有|把|都是 了|是 pairs with 的 at the end.
+Q: 我 不 是 一 个 人 来 ____ ，我 和 同事 一起 来 的。|的|了|吗|着|Negative: 不是…的.
+Q: 这 本 书 是 谁 买 ____ ？|的|了|过 了|着|Asking who did a known action: 是…的.
+F: 他 是 坐 飞机 去 的。|他 是 坐 飞机 去 了。|他 坐 是 飞机 去 的。|是 comes before the detail and 的 at the end.
+# g11|3|除了…以外: besides and except|除了…以外: ngoài… ra|除了 A (以外)，还 / 也… or 都…
+E: With 还 or 也 it means "besides A, also B". With 都 it means "except A, all the others". Look at the second half to know which one.
+V: Đi với 还 / 也 nghĩa là "ngoài A còn B". Đi với 都 nghĩa là "trừ A, còn lại đều". Hãy nhìn vế sau để biết nghĩa nào.
+X: 除了 汉语，他 还 会 说 英语。|Besides Chinese, he can also speak English.|Ngoài tiếng Trung, anh ấy còn biết tiếng Anh.
+X: 除了 小王 以外，大家 都 来 了。|Everyone came except Xiao Wang.|Trừ Tiểu Vương, mọi người đều đến.
+X: 除了 价格，质量 也 很 重要。|Besides price, quality is also important.|Ngoài giá, chất lượng cũng rất quan trọng.
+Q: 除了 汉语，他 ____ 会 说 英语。|还|都|才|更|"Besides ... also": 还.
+Q: 除了 星期天，我 每天 ____ 上班。|都|还|才|又|"Except Sunday, every day": 都.
+Q: 除了 茶 以外，这里 ____ 有 咖啡。|也|都 不|才|就|"Besides tea, there is also coffee": 也.
+Q: ____ 他 以外，没有 人 知道 这 件 事。|除了|因为|如果|为了|"Nobody except him": 除了.
+F: 除了 我，大家 都 同意。|除了 我，大家 还 同意。|我 除了，大家 都 同意。|"Everyone except me": 除了 + 我, then 都.
+# g12|3|只要…就 and 只有…才|只要…就 / 只有…才|只要 + condition, 就 + result; 只有 + condition, 才 + result
+E: 只要…就 = as long as (this is enough). 只有…才 = only if (nothing else works). Always keep the pairs together.
+V: 只要…就 = chỉ cần… là (đủ rồi). 只有…才 = chỉ có… mới (không có cách khác). Luôn đi đúng cặp.
+X: 只要 努力，就 能 学好。|As long as you work hard, you can learn it well.|Chỉ cần cố gắng là học tốt được.
+X: 只有 多 练习，才 能 说 得 好。|Only by practising a lot can you speak well.|Chỉ có luyện nhiều mới nói tốt.
+X: 只要 您 满意，我们 就 放心 了。|As long as you're satisfied, we can relax.|Chỉ cần anh/chị hài lòng là chúng tôi yên tâm.
+Q: 只要 你 有 时间，我们 ____ 可以 见面。|就|才|还|又|只要 pairs with 就.
+Q: 只有 经理 同意，我们 ____ 能 发货。|才|就|都|也|只有 pairs with 才.
+Q: ____ 坐 飞机 去，才 来得及。|只有|只要|因为|虽然|才 tells you it is 只有.
+Q: ____ 不 下雨，我们 就 去 爬 山。|只要|只有|除了|为了|就 tells you it is 只要.
+F: 只要 打 个 电话，他 就 会 来。|只要 打 个 电话，他 才 会 来。|只有 打 个 电话，他 就 会 来。|只要 goes with 就.
+# g13|3|就 or 才: early or late|就 và 才: sớm hay muộn|time + 就 (early, quick); time + 才 (late, slow)
+E: 就 shows the speaker feels it is early, quick or easy. 才 shows it is late, slow or difficult. With 才, don't add 了 at the end.
+V: 就 cho thấy người nói thấy sớm, nhanh, dễ. 才 cho thấy muộn, chậm, khó. Câu có 才 không thêm 了 ở cuối.
+X: 他 七点 就 到 了，会议 九点 才 开始。|He arrived as early as seven, but the meeting didn't start until nine.|Bảy giờ anh ấy đã đến, chín giờ mới họp.
+X: 我 等 了 一 个 小时，他 才 来。|I waited an hour before he came.|Tôi đợi một tiếng anh ấy mới đến.
+X: 走路 五 分钟 就 到。|It's only a five-minute walk.|Đi bộ năm phút là đến.
+Q: 会议 两点 开始，他 三点 ____ 来。|才|就|都|还|He was late: 才.
+Q: 很 近，坐 车 十 分钟 ____ 到 了。|就|才|还|又|Quick: 就.
+Q: 我 昨天 工作 到 十二点 ____ 睡觉。|才|就|先|也|Later than normal: 才.
+Q: 他 二十 岁 ____ 开始 工作 了，比 别人 早。|就|才|还|再|Early: 就 (and 了 is allowed).
+F: 他 昨天 才 回来。|他 昨天 才 回来 了。|他 才 昨天 回来 了。|No 了 after 才.
+# g14|3|越来越 and 越…越…|越来越 và 越…越…|越来越 + adjective; 越 A 越 B
+E: 越来越 = more and more. 越 A 越 B = the more A, the more B. Don't add 很 or 非常.
+V: 越来越 = càng ngày càng. 越 A 越 B = càng A càng B. Không thêm 很, 非常.
+X: 天气 越来越 冷 了。|It's getting colder and colder.|Trời càng ngày càng lạnh.
+X: 中文 越 学 越 有意思。|The more I study Chinese, the more interesting it gets.|Tiếng Trung càng học càng thú vị.
+X: 雨 越 下 越 大。|The rain is getting heavier and heavier.|Mưa càng lúc càng to.
+Q: 天气 ____ 冷 了，要 多 穿 衣服。|越来越|一直|一共|一样|More and more: 越来越.
+Q: 他 越 说 越 ____ 。|快|很 快|非常 快|快 极 了|No 很 / 非常 after 越.
+Q: 价格 ____ 便宜，买 的 人 越 多。|越|更|很|最|越 A 越 B needs 越 twice.
+Q: 我 的 中文 说 得 ____ 好 了。|越来越|越 很|来越来|更 很|越来越 + adjective.
+F: 他 越来越 忙 了。|他 越来越 很 忙 了。|他 忙 越来越 了。|越来越 + adjective, no 很.
+# g15|3|Two things at once: 一边…一边…, 又…又…|一边…一边…, 又…又…|一边 + verb 一边 + verb; 又 + adj 又 + adj
+E: 一边…一边… joins two actions done at the same time. 又…又… joins two qualities or states.
+V: 一边…一边… nối hai hành động cùng lúc. 又…又… nối hai tính chất hoặc trạng thái.
+X: 他 一边 开车 一边 听 新闻。|He listens to the news while driving.|Anh ấy vừa lái xe vừa nghe tin tức.
+X: 这 家 饭店 又 便宜 又 好吃。|This restaurant is both cheap and good.|Quán này vừa rẻ vừa ngon.
+X: 我们 一边 喝 茶 一边 聊 工作。|We talked about work over tea.|Chúng tôi vừa uống trà vừa nói chuyện công việc.
+Q: 她 一边 听 音乐 ____ 做饭。|一边|又|也|还|一边 pairs with 一边.
+Q: 新 办公室 又 大 ____ 干净。|又|一边|才|再|Two qualities: 又…又….
+Q: 我 又 渴 ____ 饿。|又|一边|就|先|Two states: 又…又….
+Q: 不要 ____ 走路 一边 看 手机，不 安全。|一边|又|先|越|Two actions at the same time.
+F: 这个 房间 又 小 又 旧。|这个 房间 一边 小 一边 旧。|这个 房间 又 很 小 又 很 旧 了。|Adjectives use 又…又….
+# g16|3|不但…而且… and 虽然…但是…|不但…而且… và 虽然…但是…|不但 A，而且 B; 虽然 A，但是 / 可是 B
+E: 不但…而且… adds a second, stronger point. 虽然…但是… gives a contrast. In Chinese you keep both words. In English you use only "although" or "but", not both.
+V: 不但…而且… thêm ý thứ hai mạnh hơn. 虽然…但是… nêu sự đối lập. Tiếng Trung giữ cả hai từ. Tiếng Anh chỉ dùng "although" hoặc "but", không dùng cả hai.
+X: 这个 产品 不但 质量 好，而且 不 贵。|This product is not only good quality but also inexpensive.|Sản phẩm này không những tốt mà còn không đắt.
+X: 虽然 很 忙，但是 他 每天 学 中文。|Although he's busy, he studies Chinese every day.|Tuy rất bận nhưng ngày nào anh ấy cũng học tiếng Trung.
+X: 虽然 下雨，可是 大家 都 来 了。|It was raining, but everyone came.|Tuy trời mưa nhưng mọi người đều đến.
+Q: 他 不但 会 说 中文，____ 说 得 很 好。|而且|但是|所以|因为|不但 pairs with 而且.
+Q: ____ 价格 有点儿 高，但是 质量 很 好。|虽然|不但|因为|只要|虽然 pairs with 但是.
+Q: 虽然 他 感冒 了，____ 还是 来 上班 了。|可是|而且|所以|就|A contrast: 可是 / 但是.
+Q: 那里 不但 便宜，而且 离 公司 ____ 。|很 近|太 远 了|不 方便|很 贵|The second point must be another good thing.
+F: 虽然 很 累，但是 我 很 开心。|虽然 很 累，所以 我 很 开心。|不但 很 累，但是 我 很 开心。|虽然 goes with 但是.
+# g17|3|If: 如果…就…, …的话|如果…就…, …的话|如果 + condition (的话)，(subject) 就 + result
+E: 如果 and 的话 both mean "if". You can use one or both. 就 comes after the subject: 我就告诉你, not 就我告诉你.
+V: 如果 và 的话 đều là "nếu", dùng một hoặc cả hai đều được. 就 đứng sau chủ ngữ: 我就告诉你, không nói 就我告诉你.
+X: 如果 有 问题，请 给 我 打 电话。|If there's a problem, please call me.|Nếu có vấn đề, xin gọi cho tôi.
+X: 你 没 时间 的话，我 去 接 客人。|If you don't have time, I'll go and pick up the customer.|Nếu bạn không có thời gian thì tôi đi đón khách.
+X: 如果 明天 下雨，我们 就 不 去 了。|If it rains tomorrow, we won't go.|Nếu mai mưa thì chúng tôi không đi nữa.
+Q: 如果 价格 合适，我们 ____ 买。|就|才|还是|但是|如果 pairs with 就.
+Q: 明天 有 空 ____ ，来 我 家 坐坐 吧。|的话|的时候 了|以外|以后 了|…的话 = if.
+Q: ____ 飞机 晚点，请 马上 告诉 我。|如果|因为|虽然|除了|A condition: 如果.
+Q: 如果 你 不 舒服，____ 休息 吧。|就|才|可是|而且|如果…就….
+F: 如果 他 来，我 就 告诉 他。|如果 他 来，就 我 告诉 他。|他 来 如果，我 就 告诉 他。|就 goes after the subject.
+# g18|3|Order of events: 先…然后…, 一…就…|先…然后…, 一…就…|先 A，再 / 然后 B; 一 A 就 B
+E: 先…再/然后… puts steps in order. 一 A 就 B means B happens as soon as A happens.
+V: 先…再/然后… sắp thứ tự các bước. 一 A 就 B nghĩa là vừa A là B ngay.
+X: 我们 先 开会，然后 去 吃饭。|We'll have the meeting first and then go to eat.|Chúng ta họp trước, sau đó đi ăn.
+X: 我 一 下班 就 回家。|I go home as soon as I finish work.|Tôi vừa tan làm là về nhà.
+X: 你 先 看 一下，再 决定 吧。|Have a look first, then decide.|Bạn xem trước rồi hãy quyết định.
+Q: 请 先 检查 名单，____ 发 给 大家。|然后|但是|如果|因为|先…然后….
+Q: 他 ____ 到 公司 就 开始 工作。|一|先|再|才|一…就… = as soon as.
+Q: 我 一 听 ____ 明白 了。|就|才|再|还|一…就….
+Q: 先 坐 地铁，____ 坐 公交车。|再|又|才|就是|先…再….
+F: 我 一 看见 他 就 笑 了。|一 我 看见 他 就 笑 了。|我 看见 他 一 就 笑 了。|一 goes just before the first verb.
+# g19|3|Question words that mean "any": 谁都, 什么都|Từ hỏi mang nghĩa "bất kỳ"|谁 / 什么 / 哪儿 + 都 / 也; 哪儿…就…哪儿
+E: Question word + 都 / 也 means everyone, anything, anywhere. When you use the same question word twice, it means "whatever": 你去哪儿，我就去哪儿.
+V: Từ hỏi + 都 / 也 nghĩa là ai cũng, gì cũng, đâu cũng. Dùng cùng một từ hỏi hai lần nghĩa là "… nào thì … đó": 你去哪儿，我就去哪儿.
+X: 谁 都 想 去。|Everyone wants to go.|Ai cũng muốn đi.
+X: 他 刚 来，什么 都 不 知道。|He's just arrived and doesn't know anything.|Anh ấy mới đến, không biết gì cả.
+X: 你 想 吃 什么 就 点 什么。|Order whatever you'd like to eat.|Bạn muốn ăn gì thì gọi món đó.
+Q: 今天 太 累 了，我 哪儿 ____ 不 想 去。|都|就|才|又|哪儿都不 = not anywhere.
+Q: 你 去 哪儿，我 ____ 去 哪儿。|就|才|还|更|Same question word twice, joined by 就.
+Q: 这个 问题 很 简单，____ 都 会。|谁|哪|怎么|几|谁都 = everyone.
+Q: 冰箱 里 什么 ____ 没有。|也|就|才|再|什么也没有 = nothing at all.
+F: 我 什么 都 不 想 吃。|我 都 什么 不 想 吃。|我 不 想 都 吃 什么。|Question word first, then 都 + 不.
+# g20|3|Same or not as much: 跟…一样, 没有…那么|跟…一样, 没有…那么|A 跟 B 一样 (+ adj); A 没有 B (那么) + adj
+E: 跟…一样 = the same as. To say "not as ... as", use 没有: 今天没有昨天那么冷. 不比 only means "no more than".
+V: 跟…一样 = giống như, bằng. Muốn nói "không bằng" dùng 没有: 今天没有昨天那么冷. 不比 chỉ có nghĩa "không hơn".
+X: 这个 价格 跟 上次 一样。|This price is the same as last time.|Giá này giống lần trước.
+X: 她 的 汉语 说 得 跟 中国 人 一样 好。|She speaks Chinese as well as a Chinese person.|Cô ấy nói tiếng Trung giỏi như người Trung Quốc.
+X: 今天 没有 昨天 那么 冷。|Today isn't as cold as yesterday.|Hôm nay không lạnh bằng hôm qua.
+Q: 弟弟 ____ 哥哥 一样 高。|跟|比|把|对|跟…一样.
+Q: 坐 汽车 ____ 坐 高铁 那么 快。|没有|不 是|比|跟|"Not as fast as": 没有…那么.
+Q: 我 的 想法 跟 你 的 ____ 。|一样|比较|那么|更|A 跟 B 一样.
+Q: 这 种 茶 没有 那 种 ____ 贵。|那么|很|非常|太|没有 B 那么 + adjective.
+F: 我 没有 他 高。|我 没有 他 很 高。|我 不 有 他 高。|没有 + B + adjective, no 很.
+# g21|3|How long: 学了两年中文|Nói khoảng thời gian|Verb + 了 + time + (的) + object (+ 了)
+E: The length of time comes after the verb. Add 了 at the end if it is still going on: 我学了两年中文了 (and I'm still learning).
+V: Khoảng thời gian đứng sau động từ. Thêm 了 ở cuối nếu việc vẫn đang tiếp tục: 我学了两年中文了 (và vẫn đang học).
+X: 我 等 了 二十 分钟。|I waited for twenty minutes.|Tôi đã đợi hai mươi phút.
+X: 我 学 了 两 年 中文 了。|I've been learning Chinese for two years.|Tôi học tiếng Trung được hai năm rồi.
+X: 我们 认识 五 年 了。|We've known each other for five years.|Chúng tôi quen nhau năm năm rồi.
+Q: 我 在 这 家 公司 工作 了 ____ 。|三 年|三 年 前|第三 年|三 年级|Verb + 了 + length of time.
+Q: 他 打 了 ____ 电话。|一 个 小时|一点|一 个 小时 以前|点 一|Length of time goes between the verb and the object.
+Q: 我 跟 她 认识 五 年 ____ 。|了|过|着|的|Still true now: 了 at the end.
+Q: 你 学 中文 学 了 ____ ？|多 长 时间|什么 时候|几点|哪 天|"How long": 多长时间.
+F: 我 看 了 一 个 小时 书。|我 一 个 小时 看 了 书。|我 看 书 了 一 个 小时 书。|The length of time comes after the verb.
+# g22|3|对: 对…感兴趣, 对…来说|Giới từ 对|对 + person / thing + 感兴趣 / 满意 / 很好; 对…来说
+E: 对 points to the target of a feeling or attitude. 对…来说 means "for (someone)", from that person's point of view.
+V: 对 chỉ đối tượng của cảm xúc hoặc thái độ. 对…来说 nghĩa là "đối với (ai đó)", theo góc nhìn của người đó.
+X: 客人 对 质量 很 满意。|The customer is very satisfied with the quality.|Khách rất hài lòng về chất lượng.
+X: 对 我 来说，听力 最 难。|For me, listening is the hardest.|Đối với tôi, nghe là khó nhất.
+X: 他 对 做 生意 很 感兴趣。|He's very interested in doing business.|Anh ấy rất hứng thú với kinh doanh.
+Q: 我 ____ 中国 历史 很 感兴趣。|对|跟|把|给|对…感兴趣.
+Q: 对 学生 ____ ，这 本 书 有点儿 难。|来说|以外|的话|以后|对…来说.
+Q: 经理 对 他 的 工作 很 ____ 。|满意|高|容易|方便|对…满意.
+Q: 喝 太 多 酒 ____ 健康 不 好。|对|为|向|离|对健康不好 = bad for your health.
+F: 我 对 音乐 感兴趣。|我 感兴趣 对 音乐。|我 对 音乐 来说 感兴趣。|对 + thing comes before 感兴趣.
+# g23|4|即使…也…: even if|即使…也…: cho dù… cũng|即使 + condition，也 + result
+E: Even if A happens, B stays the same. Always use 也 in the second part.
+V: Cho dù A xảy ra thì B vẫn vậy. Vế sau luôn có 也.
+X: 即使 明天 下雨，我 也 要 去。|Even if it rains tomorrow, I'll go.|Dù mai mưa tôi cũng đi.
+X: 即使 很 忙，他 也 会 回 邮件。|Even when he's busy, he replies to emails.|Dù bận anh ấy vẫn trả lời email.
+X: 即使 贵 一点儿，我们 也 选 质量 好 的。|Even if it's a bit more expensive, we choose good quality.|Dù đắt hơn chút, chúng tôi vẫn chọn hàng tốt.
+Q: 即使 明天 下雨，我 ____ 要 去。|也|才|却|又|即使 pairs with 也.
+Q: ____ 价格 不 变，我们 也 要 再 商量 一下。|即使|因为|既然|由于|"Even if": 即使.
+Q: 即使 有 困难，我们 也 ____ 按时 交货。|要|不 是|没有|才|也 + what stays the same.
+F: 即使 他 不 来，我们 也 开会。|即使 他 不 来，我们 就 开会。|即使 他 不 来，也 我们 开会。|也 goes after the subject.
+# g24|4|由于…因此…: formal cause and result|由于…因此…|由于 + reason，(因此 / 所以) + result
+E: A more formal "because ... therefore ...". Good for emails and notices. 因此 can also start a new sentence.
+V: Cách nói trang trọng của "vì… nên…", hợp với email và thông báo. 因此 cũng có thể mở đầu câu mới.
+X: 由于 天气 不 好，船 推迟 了 两 天。|Due to bad weather, the ship was delayed by two days.|Do thời tiết xấu, tàu trễ hai ngày.
+X: 由于 订单 太 多，因此 我们 需要 更 多 时间。|As there are too many orders, we need more time.|Do quá nhiều đơn hàng nên chúng tôi cần thêm thời gian.
+X: 运费 提高 了，因此 价格 也 变 了。|The freight cost has gone up, so the price has changed too.|Cước tăng nên giá cũng thay đổi.
+Q: ____ 下 大 雨，飞机 晚点 了。|由于|即使|只好|尽管|Formal reason: 由于.
+Q: 材料 还 没 到，____ 我们 不 能 开始 生产。|因此|但是|而且|即使|Result: 因此.
+Q: 由于 交通 问题，货 要 ____ 一 天 到。|晚|早|先|又|A traffic problem makes it late.
+F: 由于 质量 问题，客户 要求 换货。|客户 要求 换货，由于 质量 问题 因此。|因此 质量 问题，由于 客户 要求 换货。|由于 introduces the reason.
+# g25|4|只好 and 不得不: no other choice|只好 / 不得不: đành phải|Subject + 只好 / 不得不 + verb
+E: Both mean "have no choice but to". Say the reason first, then 只好 or 不得不.
+V: Cả hai nghĩa là "đành phải, buộc phải". Nêu lý do trước rồi mới dùng 只好 hoặc 不得不.
+X: 没有 出租车，我们 只好 走路。|There were no taxis, so we had to walk.|Không có taxi, chúng tôi đành đi bộ.
+X: 飞机 票 卖完 了，我 只好 坐 火车。|The plane tickets were sold out, so I had to take the train.|Hết vé máy bay, tôi đành đi tàu.
+X: 为了 按时 交货，大家 不得不 加班。|Everyone had to work overtime to deliver on time.|Để giao đúng hạn, mọi người buộc phải tăng ca.
+Q: 雨 太 大 了，比赛 ____ 推迟。|只好|即使|从来|往往|No other choice: 只好.
+Q: 电梯 坏 了，我们 不得不 ____ 。|走 楼梯|坐 电梯|不 走 楼梯|等 不 了 电梯 吗|What you are forced to do.
+Q: 他 没 带 钥匙，只好 ____ 门口 等。|在|把|被|从 来|Verb phrase after 只好.
+F: 没有 咖啡 了，我 只好 喝 茶。|没有 咖啡 了，只好 我 喝 茶。|没有 咖啡 了，我 喝 只好 茶。|只好 goes after the subject.
+# g26|4|不管 / 无论…都…: no matter|不管 / 无论…都…: bất kể|不管 / 无论 + question word or A 还是 B，都…
+E: After 不管 or 无论 you need a question word or a choice (多忙, 谁, 去不去), not a plain statement. The second part has 都 or 也.
+V: Sau 不管 / 无论 phải có từ hỏi hoặc lựa chọn (多忙, 谁, 去不去), không dùng câu trần thuật. Vế sau có 都 hoặc 也.
+X: 不管 多 忙，他 都 回 我 的 邮件。|No matter how busy he is, he answers my emails.|Dù bận thế nào anh ấy cũng trả lời email.
+X: 无论 价格 高 还是 低，质量 都 要 好。|Whether the price is high or low, the quality must be good.|Dù giá cao hay thấp, chất lượng đều phải tốt.
+X: 不管 谁 来，我们 都 欢迎。|Whoever comes, we welcome them.|Ai đến chúng tôi cũng hoan nghênh.
+Q: 不管 天气 怎么样，我们 ____ 要 出发。|都|才|却|而|不管 pairs with 都.
+Q: 无论 ____ 问 他，他 都 不 说。|谁|他们|经理|大家|Use a question word after 无论.
+Q: ____ 你 去 不 去，我 都 去。|不管|即使|虽然|由于|A choice (去不去) needs 不管.
+F: 不管 多 贵，他 都 要 买。|不管 很 贵，他 都 要 买。|不管 多 贵，都 他 要 买。|Use 多 (how), not 很, after 不管.
+# g27|4|既然…就…: since, now that|既然…就…: đã… thì|既然 + known fact，(subject) 就 + suggestion
+E: 既然 starts from a fact both people know, then gives a decision or advice. 因为 only explains a reason.
+V: 既然 xuất phát từ sự thật hai bên đều biết rồi đưa ra quyết định hoặc lời khuyên. 因为 chỉ giải thích lý do.
+X: 既然 来 了，就 多 住 几 天 吧。|Since you're here, stay a few more days.|Đã đến rồi thì ở thêm vài ngày đi.
+X: 既然 大家 都 同意，我们 就 开始 吧。|Now that everyone agrees, let's begin.|Mọi người đã đồng ý thì chúng ta bắt đầu thôi.
+X: 既然 没有 货，我们 就 换 别的 吧。|Since it's out of stock, let's choose something else.|Đã hết hàng thì chúng ta đổi cái khác.
+Q: 既然 你 不 舒服，____ 早点儿 回家 吧。|就|才|却|而|既然 pairs with 就.
+Q: ____ 价格 已经 说好 了，就 不要 再 变 了。|既然|即使|不管|尽管|A known fact: 既然.
+Q: 既然 他 不 在，我 就 ____ 吧。|明天 再 来|明天 再 来 了 过|昨天 来|没 来|The second part is a decision.
+F: 既然 太 晚 了，我们 就 打车 吧。|既然 太 晚 了，就 我们 打车 吧。|太 晚 了 既然，我们 就 打车 吧。|就 goes after the subject.
+# g28|4|不是…而是… and 不是…就是…|不是…而是… và 不是…就是…|不是 A，而是 B (not A but B); 不是 A，就是 B (either A or B)
+E: 而是 corrects: it isn't A, it's B. 就是 gives two possibilities: it must be one of them.
+V: 而是 để đính chính: không phải A mà là B. 就是 đưa ra hai khả năng: không A thì B.
+X: 问题 不 是 价格，而是 时间。|The problem isn't the price but the time.|Vấn đề không phải giá mà là thời gian.
+X: 他 周末 不 是 看 书，就是 运动。|At weekends he either reads or exercises.|Cuối tuần anh ấy không đọc sách thì tập thể thao.
+X: 这 不 是 我 的 箱子，而是 客人 的。|This isn't my suitcase, it's the customer's.|Đây không phải va li của tôi mà là của khách.
+Q: 他 不 是 经理，____ 秘书。|而是|就是|还是|但|A correction: 而是.
+Q: 他 每天 不 是 开会，____ 出差，非常 忙。|就是|而是|可是|也 是|One or the other: 就是.
+Q: 我 说 的 不 是 今天，而是 ____ 。|明天|今天|也 今天|没有|而是 gives the right answer.
+F: 这 不 是 样品，而是 正式 的 产品。|这 不 是 样品，而且 正式 的 产品。|这 而是 样品，不 是 正式 的 产品。|不是 A，而是 B.
+# g29|4|使 and 让: make someone feel|使 / 让: khiến cho|A + 使 / 让 + person + verb / feeling
+E: 让 is common in speech and also means "let" or "ask". 使 is more formal and only means "cause".
+V: 让 hay dùng khi nói, còn có nghĩa "cho phép, bảo". 使 trang trọng hơn, chỉ có nghĩa "khiến cho".
+X: 这个 消息 让 大家 很 高兴。|The news made everyone happy.|Tin này khiến mọi người rất vui.
+X: 经理 让 我 准备 报价单。|The manager asked me to prepare the quotation.|Quản lý bảo tôi chuẩn bị báo giá.
+X: 新 的 办法 使 工作 更 简单。|The new method makes the work simpler.|Cách mới khiến công việc đơn giản hơn.
+Q: 对不起，____ 您 久 等 了。|让|把|被|向|让您久等了 = sorry to keep you waiting.
+Q: 音乐 ____ 人 感到 放松。|使|被|把|对|Cause a feeling: 使 / 让.
+Q: 妈妈 不 ____ 孩子 喝 可乐。|让|使|把|被|"Not allow": only 让.
+F: 他 的 话 让 我 很 难过。|他 的 话 让 很 难过 我。|我 让 他 的 话 很 难过。|让 + person + feeling.
+# g30|4|连…都 / 也…: even|连…都 / 也…: ngay cả|连 + surprising example + 都 / 也 + verb
+E: 连 introduces a surprising example: if even this is true, the rest is obvious.
+V: 连 đưa ra ví dụ bất ngờ: ngay cả điều này còn đúng thì những điều khác càng rõ.
+X: 他 忙 得 连 午饭 都 没 吃。|He was so busy he didn't even eat lunch.|Anh ấy bận đến mức cơm trưa cũng chưa ăn.
+X: 这个 字 连 老师 也 不 认识。|Even the teacher doesn't know this character.|Chữ này ngay cả thầy cũng không biết.
+X: 他 连 一 句 中文 都 不 会 说。|He can't say even one sentence in Chinese.|Anh ấy không nói nổi một câu tiếng Trung.
+Q: 这个 问题 很 简单，____ 孩子 都 会。|连|把|使|对|Even a child: 连.
+Q: 我 昨天 太 累 了，连 电视 ____ 没 看。|都|就|才|却|连 pairs with 都 / 也.
+Q: 难道 你 ____ 这个 都 不 知道？|连|被|为|由|连…都.
+F: 他 连 早饭 都 没 吃。|他 都 早饭 连 没 吃。|他 连 早饭 没 都 吃。|连 + noun + 都 + 没 + verb.
+# g31|4|在…方面 and 拿…来说: choosing your angle|在…方面 và 拿…来说: nói về mặt nào|在 + noun + 方面; 拿 + example + 来说
+E: 在…方面 limits what you say to one area ("in terms of..."). 拿…来说 introduces an example ("take ... for example").
+V: 在…方面 giới hạn phạm vi ("về mặt…"). 拿…来说 đưa ra ví dụ ("lấy… mà nói").
+X: 在质量方面，我们从来不降低标准。|In terms of quality, we never lower our standards.|Về mặt chất lượng, chúng tôi không bao giờ hạ tiêu chuẩn.
+X: 她在语言方面很有天赋。|She has a gift for languages.|Cô ấy có năng khiếu về ngôn ngữ.
+X: 拿这个月来说，我们已经卖了三千个。|Take this month: we've already sold three thousand.|Lấy tháng này mà nói, chúng tôi đã bán ba nghìn cái.
+Q: 他在管理____很有经验。|方面|方向|地方|方便|在…方面 = in the area of.
+Q: ____我们公司来说，一半的客户在国外。|拿|把|被|让|拿…来说 introduces an example.
+Q: 在价格____，我们可以再商量。|方面|以内|的话|左右|"As far as the price goes".
+Q: 拿学中文____，每天坚持最重要。|来说|来看看|以外|起来|拿 pairs with 来说.
+F: 在服务方面，这家酒店做得最好。|服务在方面，这家酒店做得最好。|这家酒店做得最好服务方面在。|在 + topic + 方面 usually opens the sentence.
+# g32|4|从来, 往往 and 偶尔: how often|从来, 往往, 偶尔: tần suất|从来 + 不/没 + verb; 往往 + verb; 偶尔 + verb
+E: 从来 almost always goes with 不 or 没 ("never"). 往往 describes a general pattern, not a wish or a future plan. 偶尔 means "once in a while".
+V: 从来 hầu như luôn đi với 不 / 没 ("chưa bao giờ"). 往往 chỉ quy luật thường thấy, không dùng cho mong muốn hay tương lai. 偶尔 là "thỉnh thoảng".
+X: 我从来没去过欧洲。|I've never been to Europe.|Tôi chưa bao giờ đến châu Âu.
+X: 性格急的人往往容易出错。|Impatient people often make mistakes.|Người nóng tính thường dễ mắc lỗi.
+X: 他偶尔也喝一点儿酒。|He has a drink once in a while.|Thỉnh thoảng anh ấy cũng uống chút rượu.
+Q: 他做事很认真，____不迟到。|从来|往往|偶尔|已经|从来不 = never.
+Q: 我____没见过这么大的雪。|从来|往往|常常|总是|从来没 + verb + 过.
+Q: 周末商场人多，____要排很长时间的队。|往往|从来|曾经|终于|A general pattern: 往往.
+Q: 我一般自己做饭，____去外面吃。|偶尔|从来|往往都不|一直|Now and then: 偶尔.
+F: 她从来不喝咖啡。|她从来喝咖啡。|她不从来喝咖啡。|从来 comes before 不 or 没.
+# g33|4|竟然, 究竟 and 到底|竟然, 究竟, 到底|竟然 + surprise; 究竟 / 到底 + question
+E: 竟然 shows surprise at a fact. 究竟 and 到底 push for the real answer, so they appear in questions (but not in 吗 questions).
+V: 竟然 thể hiện ngạc nhiên trước một sự thật. 究竟 và 到底 dùng để hỏi cho ra lẽ, đi với câu hỏi nhưng không dùng với 吗.
+X: 这么简单的题，他竟然做错了。|He actually got such an easy question wrong.|Câu dễ thế mà anh ấy lại làm sai.
+X: 你到底去不去？|Are you going or not?|Rốt cuộc bạn có đi không?
+X: 问题究竟出在哪里？|Where exactly did the problem arise?|Vấn đề rốt cuộc nằm ở đâu?
+Q: 他只学了半年，____说得这么流利。|竟然|究竟|到底|恐怕|Surprise at a fact: 竟然.
+Q: 你____想买哪一种？快决定吧。|到底|竟然|终于|果然|Pressing for an answer: 到底.
+Q: 谁都不知道他____去了哪里。|究竟|竟然|居然|难道|究竟 + question word.
+Q: 我以为他会来，他____没来。|竟然|究竟|到底|差点儿|Unexpected: 竟然.
+F: 你到底同意不同意？|你到底同意吗？|到底你同意不同意吗？|到底 goes with an A-not-A question or a question word, not with 吗.
+# g34|4|恐怕, 也许 and 差点儿|恐怕, 也许, 差点儿|恐怕 / 也许 + guess; 差点儿 + (没) + verb
+E: 恐怕 is a guess about something unwelcome ("I'm afraid"). 也许 is a neutral "maybe". 差点儿 means "almost": 差点儿迟到 = nearly late, but not late.
+V: 恐怕 là phỏng đoán việc không mong muốn ("e rằng"). 也许 là "có lẽ" trung tính. 差点儿 là "suýt": 差点儿迟到 = suýt muộn, nhưng không muộn.
+X: 路上堵车，恐怕要晚到半个小时。|There's a traffic jam. I'm afraid I'll be half an hour late.|Tắc đường, e là đến muộn nửa tiếng.
+X: 也许他还没看到你的邮件。|Maybe he hasn't seen your email yet.|Có lẽ anh ấy chưa thấy email của bạn.
+X: 我差点儿忘了今天要开会。|I almost forgot there's a meeting today.|Tôi suýt quên hôm nay phải họp.
+Q: 天这么黑，____要下大雨了。|恐怕|差点儿|竟然|究竟|An unwelcome guess: 恐怕.
+Q: 今天起晚了，我____没赶上火车，还好最后上去了。|差点儿|恐怕|也许|从来|He did catch it: 差点儿没 = nearly didn't.
+Q: 别着急，____明天就有消息了。|也许|差点儿|究竟|难道|A neutral maybe: 也许.
+Q: 这个价格，客户____不会同意。|恐怕|差点儿|竟然是|终于|I'm afraid they won't agree.
+F: 我差点儿摔倒了。|我差点儿不摔倒了。|差点儿我没有摔倒了吗。|差点儿 + verb = it nearly happened.
+# g35|4|却, 然而 and 不过: but|却, 然而, 不过: nhưng|subject + 却 + verb; 然而 / 不过 + clause
+E: 却 is an adverb. It always goes after the subject. 然而 is formal and starts the clause. 不过 is lighter than 但是 and common in speech.
+V: 却 là phó từ, luôn đứng sau chủ ngữ. 然而 trang trọng, đứng đầu vế câu. 不过 nhẹ hơn 但是, hay dùng khi nói.
+X: 外面很冷，屋里却很暖和。|It's cold outside, but warm inside.|Bên ngoài lạnh, trong nhà lại ấm.
+X: 他失败了很多次，然而从来没放弃。|He failed many times, yet he never gave up.|Anh ấy thất bại nhiều lần nhưng chưa từng bỏ cuộc.
+X: 这件衣服很好看，不过有点儿贵。|This looks nice, but it's a bit expensive.|Bộ này đẹp nhưng hơi đắt.
+Q: 我等了他两个小时，他____没来。|却|然而是|不过是|而且|却 comes after the subject 他.
+Q: 大家都同意了，____经理还有不同的意见。|然而|却是有|因此|于是|Before the subject: 然而.
+Q: 房子不大，____住两个人够了。|不过|却|所以|并且|A light contrast before the clause: 不过.
+Q: 哥哥喜欢安静，弟弟____喜欢热闹。|却|但是|然而|不过|After the subject only 却 fits.
+F: 价格提高了，质量却下降了。|价格提高了，却质量下降了。|却价格提高了，质量下降了。|却 never goes before the subject.
+# g36|4|尽管…但是…: although|尽管…但是…: mặc dù|尽管 + fact，但是 / 可是 / 还是 + result
+E: 尽管 introduces a real fact, like 虽然 but a little stronger. Compare 即使, which introduces something imagined.
+V: 尽管 nêu một sự thật, giống 虽然 nhưng mạnh hơn. Khác với 即使 là giả định.
+X: 尽管工作很忙，他还是每天锻炼。|Although he's busy at work, he exercises every day.|Mặc dù công việc bận, ngày nào anh ấy cũng tập.
+X: 尽管价格不低，但是买的人很多。|Although the price isn't low, lots of people buy it.|Mặc dù giá không thấp nhưng nhiều người mua.
+X: 尽管大家很努力，比赛还是输了。|Although everyone tried hard, the match was lost.|Mặc dù ai cũng cố gắng, trận đấu vẫn thua.
+Q: ____外面下着雨，他还是出去跑步了。|尽管|即使是|因为|既然|A real fact (it is raining): 尽管.
+Q: 尽管有很多困难，____我们按时完成了任务。|但是|所以|因此|而且|尽管 pairs with 但是.
+Q: 尽管他道歉了，她____很生气。|还是|就|才|因此|尽管…还是….
+Q: ____明天下大雨，比赛也不取消。|即使|尽管是|由于|虽然是|Not a fact yet, so 即使…也.
+F: 尽管很累，他还是把工作做完了。|尽管很累，因此他把工作做完了。|他尽管很累，所以把工作做完了。|尽管 needs a contrast, not a result.
+# g37|4|不仅…还… and 甚至: not only, even|不仅…还… và 甚至: không những… thậm chí|不仅 / 不光 A，还 / 而且 B，甚至 C
+E: 不仅 and 不光 mean "not only". 甚至 adds the most extreme example. If the subjects are different, 不仅 goes before the first subject.
+V: 不仅 và 不光 là "không những". 甚至 thêm ví dụ ở mức cao nhất. Hai chủ ngữ khác nhau thì 不仅 đứng trước chủ ngữ đầu.
+X: 他不仅会修电脑，还会修汽车。|He can repair not only computers but also cars.|Anh ấy không chỉ biết sửa máy tính mà còn biết sửa ô tô.
+X: 不光价格合适，质量也不错。|Not only is the price right, the quality is good too.|Không chỉ giá hợp lý mà chất lượng cũng tốt.
+X: 他太忙了，甚至没有时间吃饭。|He's so busy that he doesn't even have time to eat.|Anh ấy bận quá, thậm chí không có thời gian ăn.
+Q: 这个办法____省钱，还省时间。|不仅|甚至|尽管|既然|不仅 pairs with 还.
+Q: 这首歌很有名，____老人和孩子都会唱。|甚至|不仅|否则|然而|The extreme example: 甚至.
+Q: 不光我不同意，经理____不同意。|也|就|才|却|不光 A，B 也….
+Q: 她不仅学会了开车，____考过了驾照。|而且|但是|所以|否则|A further point: 而且.
+F: 不仅学生要学习，老师也要学习。|学生不仅要学习，老师也要学习。|学生要学习不仅，老师也要学习。|Different subjects: 不仅 goes before the first one.
+# g38|4|否则 and 要是…就…: otherwise, if|否则 và 要是…就…: nếu không thì|A，否则 B; 要是 A，就 B
+E: 否则 means "or else": B is what happens if A isn't done. 要是 is the spoken form of 如果.
+V: 否则 là "nếu không thì": B là hậu quả nếu không làm A. 要是 là cách nói khẩu ngữ của 如果.
+X: 快走吧，否则就来不及了。|Let's go quickly, or we'll be too late.|Đi nhanh thôi, không thì không kịp.
+X: 要是你有空，就来参加我们的聚会吧。|If you're free, come to our party.|Nếu rảnh thì đến dự buổi tụ họp của chúng tôi nhé.
+X: 合同要写清楚，否则以后会有麻烦。|The contract must be clear, or there'll be trouble later.|Hợp đồng phải ghi rõ, nếu không sau này rắc rối.
+Q: 你要多穿点儿衣服，____会感冒的。|否则|因此|甚至|于是|Or else: 否则.
+Q: ____我是你，我就接受那份工作。|要是|否则|尽管|由于|If: 要是.
+Q: 要是客户不同意，我们____再改一改。|就|才|却|还是要不|要是 pairs with 就.
+Q: 请提前三天通知我，____我来不及准备。|否则|要是|不过是|并且|What happens if you don't: 否则.
+F: 要是明天不下雨，我们就去爬山。|要是明天不下雨，否则我们去爬山。|否则明天不下雨，我们就去爬山。|要是 states the condition; 否则 states what happens without it.
+# g39|4|既…又… and 一方面…另一方面…|既…又… và 一方面…另一方面…|既 A 又 B; 一方面 A，另一方面 B
+E: 既…又… joins two qualities of one subject. 一方面…另一方面… gives two reasons or two sides of a matter.
+V: 既…又… nối hai tính chất của cùng một chủ thể. 一方面…另一方面… nêu hai lý do hoặc hai mặt của vấn đề.
+X: 坐地铁既快又便宜。|The metro is both fast and cheap.|Đi tàu điện ngầm vừa nhanh vừa rẻ.
+X: 他既是老板，又是司机。|He's both the boss and the driver.|Anh ấy vừa là chủ vừa là tài xế.
+X: 我学中文，一方面是为了工作，另一方面是因为喜欢。|I study Chinese partly for work and partly because I like it.|Tôi học tiếng Trung một mặt vì công việc, mặt khác vì thích.
+Q: 这个房间____干净又安静。|既|一方面|还|才|既 pairs with 又.
+Q: 出国留学，一方面可以学语言，____可以了解文化。|另一方面|又是|另外的|既是|一方面 pairs with 另一方面.
+Q: 她既会英语，____会日语。|又|而|却|就|既…又….
+Q: 我们选这家工厂，____是因为质量好，另一方面是因为离得近。|一方面|既|首先是要|不仅|Two reasons: 一方面…另一方面….
+F: 这个菜既好看又好吃。|这个菜既好看还是好吃。|既这个菜好看又好吃。|既 goes after the subject.
+# g40|4|首先…其次… and 于是: ordering ideas|首先…其次… và 于是: sắp xếp ý|首先 A，其次 B，最后 C; A，于是 B
+E: 首先…其次… lists points in order of importance. 于是 tells what someone did next because of the situation ("so, and then").
+V: 首先…其次… liệt kê ý theo thứ tự. 于是 kể việc làm tiếp theo do tình huống đó ("thế là").
+X: 首先要保证安全，其次才是速度。|Safety comes first, and only then speed.|Trước hết phải đảm bảo an toàn, sau đó mới đến tốc độ.
+X: 车坏了，于是我们走路回家。|The car broke down, so we walked home.|Xe hỏng, thế là chúng tôi đi bộ về.
+X: 他觉得这家餐厅不错，于是带朋友来了。|He liked this restaurant, so he brought his friends.|Anh ấy thấy quán này ngon, thế là dẫn bạn đến.
+Q: 做生意，首先要诚实，____要有耐心。|其次|于是|因此|然而|首先 pairs with 其次.
+Q: 房间太热了，____我打开了窗户。|于是|其次|否则|尽管|What he did next: 于是.
+Q: ____，我想感谢各位的到来。|首先|其次|于是|否则|Opening a speech: 首先.
+Q: 他没带钱包，____用手机付了钱。|于是|首先|甚至|却是|The next action: 于是.
+F: 外面下雨了，于是我们留在家里。|于是外面下雨了，我们留在家里。|外面下雨了，我们于是因此留在家里。|于是 opens the second part.
+# g41|4|More uses of 把|Các cách dùng khác của 把|把 + object + verb + 了 / 一 + verb / 一遍 / 两天
+E: After the verb in a 把 sentence you can also use 了 (gone), a repeated verb (擦一擦), or a number of times or length of time (看了一遍).
+V: Sau động từ trong câu 把 còn có thể là 了 (mất đi), động từ lặp (擦一擦), hoặc số lần, khoảng thời gian (看了一遍).
+X: 快把药吃了。|Take your medicine quickly.|Mau uống thuốc đi.
+X: 请把桌子擦一擦。|Please wipe the table.|Lau bàn đi nhé.
+X: 我把合同看了两遍。|I read the contract through twice.|Tôi đã đọc hợp đồng hai lần.
+Q: 他把钱包____了，非常着急。|丢|丢着|丢过|丢在是|把 + object + 丢了 = lost it.
+Q: 请把这段话再____。|读一遍|读|读着|读过|Number of times after the verb.
+Q: 出门前把地____。|扫一扫|扫|扫着|很扫|A repeated verb can close a 把 sentence.
+Q: 我们把会议推迟了____。|两天|两天以前|第二天是|昨天|Length of time after the verb.
+F: 你把这杯牛奶喝了吧。|你把喝了这杯牛奶吧。|你喝了把这杯牛奶吧。|把 + object comes before the verb.
+# g42|4|叫 / 让 as "by", and 由|叫 / 让 mang nghĩa "bị", và 由|Thing + 叫 / 让 + person + verb + result; 由 + person + verb
+E: In speech 叫 and 让 can replace 被, but the person must be named. 由 says whose job it is: 由我负责. It isn't passive in feeling.
+V: Trong khẩu ngữ 叫 và 让 có thể thay 被, nhưng phải nêu người làm. 由 cho biết ai phụ trách: 由我负责, không mang nghĩa bị động tiêu cực.
+X: 蛋糕叫弟弟吃光了。|The cake was all eaten by my little brother.|Bánh bị em trai ăn hết rồi.
+X: 我的伞让同事拿走了。|My umbrella was taken by a colleague.|Ô của tôi bị đồng nghiệp cầm mất.
+X: 这次会议由张经理主持。|This meeting will be chaired by Manager Zhang.|Cuộc họp này do giám đốc Trương chủ trì.
+Q: 我的手机____孩子弄坏了。|让|把|由|对|The child broke it: 让 = by.
+Q: 运费____卖方付。|由|被|把|叫了|Whose responsibility: 由.
+Q: 自行车叫____骑走了。|他|被他|把他|了他|After 叫 you must name the person.
+Q: 这个项目____她负责。|由|被|让了|为了|由 + person + 负责.
+F: 杯子让小猫打破了。|杯子让打破了。|小猫让杯子打破了。|With 让, the doer can't be left out.
+# g43|4|不如, 跟…相比 and 倍: comparing numbers|不如, 跟…相比, 倍: so sánh số liệu|A 不如 B (+ adj); 跟 A 相比，B…; 是 A 的 N 倍; 百分之 N
+E: A 不如 B means A is not as good as B. 是…的两倍 = twice as much. 增加了一倍 also means "doubled". Percentages are read 百分之 + number.
+V: A 不如 B nghĩa là A không bằng B. 是…的两倍 = gấp đôi. 增加了一倍 cũng nghĩa là tăng gấp đôi. Phần trăm đọc là 百分之 + số.
+X: 打车不如坐地铁方便。|Taking a taxi isn't as convenient as the metro.|Đi taxi không tiện bằng tàu điện ngầm.
+X: 跟去年相比，订单增加了百分之二十。|Compared with last year, orders rose by 20 per cent.|So với năm ngoái, đơn hàng tăng 20%.
+X: 今年的产量是去年的两倍。|This year's output is twice last year's.|Sản lượng năm nay gấp đôi năm ngoái.
+Q: 我的中文____他好。|不如|不比较|没比|不像是|A 不如 B + adjective.
+Q: 跟上个月____，销售额提高了。|相比|比较多|比|一样是|跟…相比 = compared with.
+Q: 去年卖了一百台，今年卖了三百台，今年是去年的____。|三倍|两倍|百分之三|一半|300 is three times 100.
+Q: 价格下降了____五。|百分之|百分的|分之百|百之分|Five per cent: 百分之五.
+F: 坐船不如坐飞机快。|坐船不如比坐飞机快。|不如坐船坐飞机快。|A 不如 B + adjective, with no 比.
+# g44|4|来得及 / 来不及 and verb + 得了 / 不了|来得及 / 来不及 và động từ + 得了 / 不了|来得及 / 来不及 + verb; verb + 得了 / 不了
+E: 来得及 = there is time to. 来不及 = there isn't time. Verb + 不了 = can't manage: 吃不了 (too much to eat), 去不了 (can't go).
+V: 来得及 = còn kịp. 来不及 = không kịp. Động từ + 不了 = không … được / nổi: 吃不了 (ăn không hết), 去不了 (không đi được).
+X: 现在出发还来得及。|There's still time if we leave now.|Giờ đi vẫn kịp.
+X: 我来不及吃早饭就出门了。|I left without time for breakfast.|Tôi không kịp ăn sáng đã ra khỏi nhà.
+X: 明天我有事，去不了了。|Something's come up tomorrow, so I can't go.|Mai tôi có việc, không đi được.
+Q: 飞机九点起飞，现在八点五十，____了。|来不及|来得及|受得了|去得了|Ten minutes isn't enough: 来不及.
+Q: 菜太多了，两个人吃____。|不了|不起来|没了|不好了|Too much to finish: 吃不了.
+Q: 别急，还有两个小时，____。|来得及|来不及|忘不了|走不了|Plenty of time: 来得及.
+Q: 他的腿受伤了，参加____比赛了。|不了|不得|没有|不到|Can't take part: 参加不了.
+F: 我来不及跟他说再见。|我不来得及跟他说再见。|我跟他说再见来不及了吗。|The negative is 来不及, not 不来得及.
+# g45|4|Very, very: 死了, 极了, …得厉害|Rất, vô cùng: 死了, 极了, …得厉害|Adjective + 死了 / 极了; adjective / verb + 得厉害
+E: These come after the adjective and make it stronger. 死了 is informal and often negative (累死了) but can be happy (高兴死了). Don't add 很.
+V: Đứng sau tính từ để nhấn mạnh. 死了 thân mật, thường tiêu cực (累死了) nhưng cũng dùng khi vui (高兴死了). Không thêm 很.
+X: 走了一天，累死我了。|I've walked all day. I'm dead tired.|Đi cả ngày, mệt chết đi được.
+X: 这里的景色美极了。|The scenery here is extremely beautiful.|Cảnh ở đây đẹp tuyệt.
+X: 他咳嗽得厉害，应该去医院。|He's coughing badly and should go to hospital.|Anh ấy ho dữ quá, nên đi bệnh viện.
+Q: 快开空调吧，热____了。|死|厉害|非常|太|Adjective + 死了.
+Q: 听到这个消息，他高兴____。|极了|得厉害了吗|很了|太|Adjective + 极了.
+Q: 我的头疼得____。|厉害|极了|死了|非常|After 得 use 厉害.
+Q: 昨天的演出精彩____！|极了|非常|得很厉害了|死|Praise: 精彩极了.
+F: 我饿死了，快吃饭吧。|我很饿死了，快吃饭吧。|我死了饿，快吃饭吧。|No 很 before the adjective.
+# g46|4|Rhetorical questions: 难道…吗, 怎么能…|Câu hỏi tu từ: 难道…吗, 怎么能…|难道 + statement + 吗？; 怎么能 / 谁 / 哪儿 + …？
+E: A rhetorical question states the opposite. 难道你不知道吗？ = surely you know. 我怎么能忘记呢？ = of course I can't forget.
+V: Câu hỏi tu từ khẳng định điều ngược lại. 难道你不知道吗？ = chắc chắn bạn biết. 我怎么能忘记呢？ = làm sao tôi quên được.
+X: 难道你忘了我们的约定吗？|Have you forgotten our agreement?|Chẳng lẽ bạn quên lời hẹn của chúng ta?
+X: 这么重要的事，我怎么能忘记呢？|How could I forget something so important?|Việc quan trọng thế sao tôi quên được?
+X: 谁不想多赚点儿钱？|Who doesn't want to earn more?|Ai mà chẳng muốn kiếm thêm tiền?
+Q: 天气这么好，____你不想出去走走吗？|难道|究竟|竟然|恐怕|难道…吗？
+Q: 他帮了我那么多，我____不感谢他呢？|怎么能|难道是|到底|多么|= Of course I must thank him.
+Q: ____不喜欢吃美食呢？|谁|哪|几|多|= Everyone likes good food.
+Q: 难道这件事是真的____？|吗|呢吧|了|的|难道 closes with 吗.
+F: 难道他不是你的同事吗？|他不是你的同事难道呢？|难道他是不是你的同事？|难道 comes early in the sentence and doesn't go with A-not-A.
+# g47|4|随着, 对于, 作为 and 按照|随着, 对于, 作为, 按照|随着 + change; 对于 + topic; 作为 + role; 按照 + rule
+E: 随着 = along with (a change). 对于 = regarding. 作为 = as (a role). 按照 = according to (a rule or plan).
+V: 随着 = cùng với (sự thay đổi). 对于 = đối với. 作为 = với tư cách là. 按照 = theo (quy định, kế hoạch).
+X: 随着经济的发展，人们的生活越来越好。|As the economy grows, people's lives get better and better.|Cùng với phát triển kinh tế, đời sống ngày càng tốt.
+X: 作为经理，他要对结果负责。|As manager, he's responsible for the results.|Là quản lý, anh ấy phải chịu trách nhiệm về kết quả.
+X: 请按照合同上的日期发货。|Please ship according to the date in the contract.|Xin giao hàng theo ngày trong hợp đồng.
+Q: ____年龄的增长，他变得更有耐心了。|随着|按照|作为|对于|Along with a change: 随着.
+Q: ____公司规定，迟到三次要扣钱。|按照|随着|作为|由于是|According to a rule: 按照.
+Q: ____一名记者，她每天都要写报道。|作为|按照|随着|对于|A role: 作为.
+Q: ____这个问题，大家还没有一样的看法。|对于|作为|随着|按照|Regarding: 对于.
+F: 作为父母，我们要理解孩子。|作为我们父母，要理解孩子。|我们父母作为，要理解孩子。|作为 + role comes first, then the subject.
+# g48|4|Purpose: 为了…而… and …，好…|Mục đích: 为了…而… và …，好…|为了 + goal + 而 + verb; A，好 + verb
+E: 为了…而… puts the goal first in a formal way. 好 at the start of the second part means "so that it's easy to": 你告诉我地址，我好去找你.
+V: 为了…而… nêu mục đích trước, trang trọng. 好 ở đầu vế sau nghĩa là "để tiện": 你告诉我地址，我好去找你.
+X: 他为了梦想而努力工作。|He works hard for his dream.|Anh ấy nỗ lực làm việc vì ước mơ.
+X: 请把电话留下，我好跟您联系。|Please leave your number so that I can contact you.|Xin để lại số để tôi tiện liên hệ.
+X: 早点儿睡，明天好早起。|Go to bed early so you can get up early tomorrow.|Ngủ sớm đi để mai dậy sớm.
+Q: 我们不能只为了赚钱____降低质量。|而|却|好|就是|为了…而….
+Q: 告诉我你几点到，我____去接你。|好|而|才|却|So that I can: 好.
+Q: ____提高口语，她每天跟中国同事聊天儿。|为了|因为是|随着|由于|A goal: 为了.
+Q: 把材料先准备好，明天____直接开会。|好|而|却|否则|So that: 好.
+F: 带上地图，好找路。|好带上地图，找路。|带上地图，找好路为了。|好 opens the second part.
+# g49|4|Spoken patterns: X是X，就是…; X就X吧|Mẫu khẩu ngữ: X是X，就是…; X就X吧|X 是 X，就是 / 不过 + problem; X 就 X 吧
+E: 好是好，就是贵 = it's good all right, but expensive. X就X吧 accepts something without enthusiasm: 贵就贵吧，我买了.
+V: 好是好，就是贵 = tốt thì tốt đấy, có điều đắt. X就X吧 là chấp nhận miễn cưỡng: 贵就贵吧，我买了 (đắt thì đắt, tôi mua).
+X: 这件衣服好看是好看，就是太贵了。|This does look nice, it's just too expensive.|Bộ này đẹp thì đẹp, có điều đắt quá.
+X: 晚点儿就晚点儿吧，安全最重要。|If we're late, we're late. Safety matters most.|Muộn thì muộn, an toàn là quan trọng nhất.
+X: 会是会，不过说得不太流利。|I can, but not very fluently.|Biết thì biết, nhưng nói không trôi chảy lắm.
+Q: 房子大是大，____离公司太远。|就是|所以|于是|甚至|X是X，就是 + problem.
+Q: 输____输吧，下次再努力。|就|是|也|才|X就X吧 accepts it.
+Q: 这个菜好吃____好吃，不过太辣了。|是|就|也|又|X是X，不过….
+Q: 少____少吧，总比没有好。|就|是|都|却|X就X吧.
+F: 便宜是便宜，就是质量不好。|便宜就便宜，是质量不好。|是便宜便宜，就是质量不好。|Repeat the adjective around 是.
+# g50|4|About how many: 来, 左右, 前后, 大约|Số ước chừng: 来, 左右, 前后, 大约|十来个; number + 左右; time + 前后; 大约 + number
+E: 十来个 = about ten. 左右 follows any number or time. 前后 follows a point in time or a festival, not a length. 大约 goes before the number.
+V: 十来个 = khoảng mười. 左右 đứng sau số hoặc thời gian. 前后 đứng sau thời điểm, ngày lễ, không dùng cho độ dài thời gian. 大约 đứng trước số.
+X: 会议室里坐着二十来个人。|There were about twenty people in the meeting room.|Trong phòng họp có khoảng hai mươi người.
+X: 从工厂到港口要两个小时左右。|It takes about two hours from the factory to the port.|Từ nhà máy đến cảng khoảng hai tiếng.
+X: 春节前后，运费往往比较高。|Freight costs are often higher around Spring Festival.|Trước sau Tết, cước vận chuyển thường cao.
+Q: 他今年四十岁____。|左右|前后|以来|大约|After a number: 左右.
+Q: 国庆节____，酒店很难订。|前后|来|左右个|大约|Around a festival: 前后.
+Q: 我们公司有五十____个人。|来|左右|前后|大约|来 goes between the number and the measure word.
+Q: 这批货____有三吨。|大约|左右|前后|来|Before the number: 大约.
+F: 我等了二十分钟左右。|我等了左右二十分钟。|我等了二十分钟前后。|左右 follows the number; 前后 isn't used for a length of time.
+# g51|4|再也不 / 再也没 and 怎么也不|再也不 / 再也没 và 怎么也不|再也 + 不 / 没 + verb + 了; 怎么 (也/都) + 不 / 没 + verb
+E: 再也不…了 = never again. 再也没…过 = never did it again. 怎么也不… = no matter how hard you try, it doesn't work.
+V: 再也不…了 = không bao giờ nữa. 再也没…过 = từ đó không lần nào nữa. 怎么也不… = làm thế nào cũng không được.
+X: 我再也不坐那家公司的飞机了。|I'll never fly with that airline again.|Tôi không bao giờ đi hãng bay đó nữa.
+X: 毕业以后，我们再也没见过面。|We never saw each other again after graduating.|Tốt nghiệp xong chúng tôi không gặp lại nhau lần nào.
+X: 他的名字我怎么也想不起来。|I just can't remember his name.|Tên anh ấy tôi nghĩ mãi không ra.
+Q: 我____不相信他的话了。|再也|再来|怎么是|才也|Never again: 再也不…了.
+Q: 门坏了，____都打不开。|怎么|再也是|多么|什么样|No matter how: 怎么都.
+Q: 那次以后，他再也____迟到过。|没|不|别|无|With 过 use 没.
+Q: 这么晚了，我怎么____睡不着。|也|就|才|却|怎么也不….
+F: 我再也不想见到他了。|我也再不想见到他了。|我不再也想见到他了。|再也 comes before 不.
+# g52|4|选…当, 表扬…, 批评…: verb + person + verb|选…当, 表扬…, 批评…: câu kiêm ngữ|Subject + 选 / 请 + person + 当 / 做 + role; 表扬 / 批评 + person + reason
+E: One person is the object of the first verb and the subject of the second: 大家选他当队长 (we chose him, he is captain).
+V: Một người vừa là tân ngữ của động từ trước, vừa là chủ ngữ của động từ sau: 大家选他当队长 (mọi người chọn anh ấy, anh ấy làm đội trưởng).
+X: 大家都选她当代表。|Everyone chose her as the representative.|Mọi người đều chọn cô ấy làm đại diện.
+X: 经理表扬他工作认真。|The manager praised him for working carefully.|Quản lý khen anh ấy làm việc nghiêm túc.
+X: 公司请王教授做技术顾问。|The company invited Professor Wang to be its technical adviser.|Công ty mời giáo sư Vương làm cố vấn kỹ thuật.
+Q: 同学们选小李____班长。|当|是了|成为的|叫着|选 + person + 当 + role.
+Q: 老师____他上课玩儿手机。|批评|表扬|选|成为|Something bad: 批评.
+Q: 我们想____您做我们的律师。|请|使|被|由|请 + person + 做 + role.
+Q: 妈妈表扬孩子____。|自己收拾房间|自己的房间|被房间|房间自己|After the person comes what they did.
+F: 我们选他当队长。|我们选当队长他。|我们把选他当队长。|Person first, then 当 + role.
+# g53|5|彼此, 如此, 本 and the ending 头|彼此, 如此, 本 và hậu tố 头|彼此 + verb; 如此 + adjective; 本 + noun; 念头, 甜头
+E: 彼此 = each other. 如此 = so, like this (written style). 本 = this / our own: 本公司 = our company. The ending 头 makes nouns: 念头 (idea), 码头 (dock), 甜头 (benefit).
+V: 彼此 = lẫn nhau. 如此 = như vậy, đến thế (văn viết). 本 = này / bên mình: 本公司 = công ty chúng tôi. Hậu tố 头 tạo danh từ: 念头 (ý nghĩ), 码头 (bến cảng).
+X: 合作的关键是彼此信任。|The key to cooperation is trusting each other.|Mấu chốt của hợp tác là tin tưởng lẫn nhau.
+X: 没想到事情会如此顺利。|I didn't expect things to go so smoothly.|Không ngờ mọi việc suôn sẻ đến thế.
+X: 本公司对产品质量负责。|This company is responsible for the quality of its products.|Công ty chúng tôi chịu trách nhiệm về chất lượng sản phẩm.
+Q: 我们认识十年了，____都很了解。|彼此|如此|各种|本人|Each other: 彼此.
+Q: 价格____低，质量能保证吗？|如此|彼此|其他|本来就|So + adjective in a formal tone: 如此.
+Q: ____店周一休息。|本|彼|如|某些|This / our: 本.
+Q: 他突然有了一个奇怪的念____。|头|子|儿子|家|念头 = idea.
+F: 他们彼此帮助。|他们帮助彼此们。|他们彼此的帮助了。|彼此 goes before the verb and takes no 们.
+# g54|5|More measure words: 批, 届, 副, 束, 支|Thêm lượng từ: 批, 届, 副, 束, 支|number + 批 / 届 / 副 / 束 / 支 / 颗 / 根 / 架 + noun
+E: 批: a batch of goods or people. 届: a session or class year. 副: a pair of glasses, a set of cards. 束: a bunch of flowers. 支: pens, teams. 颗: small round things. 根: long thin things. 架: planes. 看一眼 = take a look.
+V: 批: lô hàng, đợt người. 届: khóa, kỳ. 副: cặp kính, bộ bài. 束: bó hoa. 支: bút, đội. 颗: vật nhỏ tròn. 根: vật dài mảnh. 架: máy bay. 看一眼 = nhìn một cái.
+X: 第二批货下周到港。|The second batch of goods reaches port next week.|Lô hàng thứ hai tuần sau đến cảng.
+X: 她是我们学校第三届毕业生。|She is in the third graduating class of our school.|Cô ấy là khóa tốt nghiệp thứ ba của trường.
+X: 他看了一眼手表，站起来走了。|He glanced at his watch, stood up and left.|Anh ấy liếc đồng hồ rồi đứng dậy đi.
+Q: 我给妈妈买了一____花。|束|副|届|架|A bunch of flowers: 束.
+Q: 这____货的质量比上次好。|批|颗|根|眼|A batch of goods: 批.
+Q: 他戴着一____黑色的眼镜。|副|支|束|批|Glasses: 副.
+Q: 天上飞过一____飞机。|架|根|颗|届|Planes: 架.
+F: 他送给我一支笔。|他送给我一批笔子。|他送给我一颗笔。|Pens take 支.
+# g55|5|How strong is it? 相当, 极其, 过于, 格外|Mức độ: 相当, 极其, 过于, 格外|相当 / 较 / 格外 / 极其 / 过于 + adjective
+E: 较 = fairly. 相当 = quite. 格外 = especially, more than usual. 极其 = extremely. 过于 = too, a bad thing. In speech 可 + adjective + 了 adds force: 可忙了.
+V: 较 = tương đối. 相当 = khá, tương đối cao. 格外 = đặc biệt hơn ngày thường. 极其 = cực kỳ. 过于 = quá mức (ý chê). Khẩu ngữ 可 + tính từ + 了 để nhấn: 可忙了.
+X: 这次谈判进行得相当顺利。|The talks went quite smoothly.|Đàm phán lần này diễn ra khá thuận lợi.
+X: 雨后的空气格外新鲜。|The air is especially fresh after rain.|Không khí sau mưa đặc biệt trong lành.
+X: 你的要求过于严格了。|Your demands are too strict.|Yêu cầu của bạn quá khắt khe.
+Q: 不要____担心，问题不大。|过于|极其|相当|较|Too much, with a warning: 过于.
+Q: 安全问题____重要，不能大意。|极其|过于|较少|渐渐|Extremely: 极其.
+Q: 过节的时候，街上____热闹。|格外|过于|刚好|根本|More than usual: 格外.
+Q: 最近我____忙了，天天加班。|可|较|过于|极其|In speech: 可 + adjective + 了.
+F: 他的经验相当丰富。|他的经验丰富相当。|他的经验相当地很丰富。|相当 goes before the adjective, without 很.
+# g56|5|始终, 早已, 即将, 渐渐, 尽快|始终, 早已, 即将, 渐渐, 尽快|始终 / 时刻 / 早已 / 即将 / 渐渐 / 尽快 + verb
+E: 始终 = from beginning to end. 时刻 = at every moment. 早已 = long ago. 即将 = about to (formal). 渐渐 = little by little. 尽快 = as soon as possible.
+V: 始终 = từ đầu đến cuối. 时刻 = mọi lúc. 早已 = đã từ lâu. 即将 = sắp (trang trọng). 渐渐 = dần dần. 尽快 = càng sớm càng tốt.
+X: 他始终没有放弃自己的理想。|He never once gave up his ideals.|Anh ấy từ đầu đến cuối không từ bỏ lý tưởng.
+X: 新产品即将上市。|The new product is about to go on sale.|Sản phẩm mới sắp ra thị trường.
+X: 请尽快回复客户的邮件。|Please reply to the client's email as soon as possible.|Xin sớm trả lời mail của khách.
+Q: 会议____开始，请大家坐好。|即将|早已|始终|曾经|About to: 即将.
+Q: 天____黑了，路灯都亮了。|渐渐|尽快|即将|始终|Little by little: 渐渐.
+Q: 这件事我____知道了，不用你说。|早已|即将|尽快|渐渐地|Long ago: 早已.
+Q: 谈了三天，双方____没有达成一致。|始终|尽快|即将|渐渐|All the way through: 始终.
+F: 请你尽快把报价发给我。|请你把报价发给我尽快。|请你即将把报价发给我。|尽快 comes before the 把 phrase.
+# g57|5|立刻, 连忙, 急忙 and 老是, 通常, 时常|立刻, 连忙, 急忙 và 老是, 通常, 时常|立刻 / 连忙 / 急忙 + verb; 老是 / 通常 / 时常 + verb
+E: 立刻 = at once; it works for orders. 连忙 and 急忙 = quickly, only for things that already happened. 老是 = always, with a complaint. 通常 = usually. 时常 = often (written). 早晚 = sooner or later.
+V: 立刻 = ngay lập tức, dùng được trong mệnh lệnh. 连忙, 急忙 = vội vàng, chỉ dùng cho việc đã xảy ra. 老是 = cứ, luôn (ý chê). 通常 = thông thường. 时常 = thường (văn viết). 早晚 = sớm muộn.
+X: 看见老人上车，他连忙站起来让座。|Seeing an old man get on, he quickly stood up to give him his seat.|Thấy cụ già lên xe, anh ấy vội đứng dậy nhường chỗ.
+X: 你怎么老是忘记带钥匙？|Why do you keep forgetting your keys?|Sao bạn cứ quên mang chìa khóa thế?
+X: 我们通常月底付款。|We usually pay at the end of the month.|Chúng tôi thường thanh toán cuối tháng.
+Q: 请你____到我办公室来一下。|立刻|连忙|急忙|老是|An order: only 立刻.
+Q: 你____不吃早饭，对身体不好。|老是|连忙|立刻|早已|A complaint about a habit: 老是.
+Q: 他听到电话响，____跑过去接。|急忙|早已|早晚|曾经|In a hurry, already happened: 急忙.
+Q: 这样粗心，____会出事的。|早晚|连忙|通常地|立刻地|Sooner or later: 早晚.
+F: 你明天立刻去办签证。|你明天连忙去办签证。|你明天急忙去办签证。|连忙 and 急忙 can't be used for the future or orders.
+# g58|5|毕竟, 根本, 简直, 居然, 果然|毕竟, 根本, 简直, 居然, 果然|毕竟 / 居然 / 果然 + clause; 根本 + 不 / 没; 简直 + …
+E: 毕竟 = after all. 根本 + negative = not at all. 简直 = simply, almost (an exaggeration). 居然 = to my surprise. 果然 = as expected.
+V: 毕竟 = dù sao, suy cho cùng. 根本 + phủ định = hoàn toàn không. 简直 = quả thật cứ như (nói quá). 居然 = không ngờ. 果然 = quả nhiên.
+X: 他毕竟是新人，出错很正常。|He's new after all; mistakes are normal.|Dù sao anh ấy là người mới, sai là bình thường.
+X: 这个消息我根本不知道。|I didn't know this news at all.|Tin này tôi hoàn toàn không biết.
+X: 天气预报说有雨，果然下雨了。|The forecast said rain, and sure enough it rained.|Dự báo nói mưa, quả nhiên mưa.
+Q: 他学了半年，____能当翻译了，真没想到！|居然|果然|毕竟|根本|A surprise: 居然.
+Q: 房间热得____像火炉一样。|简直|根本|果然|毕竟|An exaggeration: 简直.
+Q: 你说的那个人，我____不认识。|根本|简直|居然是|毕竟是|Not at all: 根本 + negative.
+Q: 别怪他，他____还是个孩子。|毕竟|居然|果然|根本|After all: 毕竟.
+F: 他根本没看过这份合同。|他没根本看过这份合同。|他看过根本没这份合同。|根本 goes before 没.
+# g59|5|反正, 反而, 的确, 白, 刚好|反正, 反而, 的确, 白, 刚好|反正 + clause; 反而 + verb; 的确 + …; 白 + verb
+E: 反正 = anyway. 反而 = on the contrary, the result is the opposite of what you expect. 的确 = indeed. 白 + verb = for nothing. 刚好 = just right, by luck.
+V: 反正 = dù sao thì. 反而 = trái lại, kết quả ngược với dự đoán. 的确 = quả thật. 白 + động từ = công cốc. 刚好 = vừa vặn, vừa đúng lúc.
+X: 反正来得及，我们慢慢走吧。|We have time anyway, so let's walk slowly.|Dù sao vẫn kịp, mình đi từ từ thôi.
+X: 吃了药，他的病反而更重了。|After taking the medicine, he got worse instead.|Uống thuốc xong bệnh lại nặng hơn.
+X: 商店关门了，我白跑了一趟。|The shop was closed, so I went for nothing.|Cửa hàng đóng cửa, tôi đi công cốc.
+Q: 我解释以后，他不但没消气，____更生气了。|反而|反正|的确|刚好|The opposite result: 反而.
+Q: 你去不去都行，____我不去。|反正|反而|白|刚好|Anyway: 反正.
+Q: 客户不来了，我们____准备了。|白|反而|的确|反正|For nothing: 白 + verb.
+Q: 这件衣服我穿____合适。|刚好|反正|反而|白|Just right: 刚好.
+F: 他的确很有能力。|他很的确有能力。|他有能力的确。|的确 goes before the whole predicate.
+# g60|5|尽量, 亲自, 似乎, 仿佛, …似的|尽量, 亲自, 似乎, 仿佛, …似的|尽量 / 亲自 + verb; 似乎 / 仿佛 + …; (像 / 跟) + … + 似的
+E: 尽量 = as much as you can. 亲自 = in person. 似乎 and 仿佛 = it seems. …似的 goes at the end: 像睡着了似的 = as if asleep.
+V: 尽量 = cố hết mức. 亲自 = đích thân. 似乎, 仿佛 = dường như. …似的 đặt cuối: 像睡着了似的 = như thể ngủ rồi.
+X: 总经理亲自到机场接客户。|The general manager went to the airport in person to meet the client.|Tổng giám đốc đích thân ra sân bay đón khách.
+X: 我尽量在五点以前做完。|I'll do my best to finish before five.|Tôi cố làm xong trước năm giờ.
+X: 他高兴得像个孩子似的。|He was as happy as a child.|Anh ấy vui như một đứa trẻ.
+Q: 这么重要的事，你应该____去一趟。|亲自|似乎|仿佛|尽量地|In person: 亲自.
+Q: 他____有什么话想说，又没说出来。|似乎|亲自|尽量|似的|It seems: 似乎.
+Q: 病刚好，____少吃辣的。|尽量|亲自|仿佛|似乎|As much as possible: 尽量.
+Q: 雪下得像棉花____。|似的|似乎|仿佛|尽量|At the end after 像: 似的.
+F: 她累得要倒下似的。|她累得似的要倒下。|她似的累得要倒下。|似的 closes the phrase.
+# g61|5|Prepositions: 自从, 朝, 沿着, 替, 凭|Giới từ: 自从, 朝, 沿着, 替, 凭|自从 + time; 朝 + direction; 沿(着) + road; 替 + person; 凭 / 据 + basis
+E: 自从 = ever since (past only). 朝 = towards. 沿着 = along. 替 = in place of, on behalf of. 凭 = by, relying on: 凭票入场. 据…说 = according to.
+V: 自从 = kể từ (chỉ quá khứ). 朝 = về phía. 沿着 = dọc theo. 替 = thay, giúp. 凭 = dựa vào: 凭票入场 = vào cửa bằng vé. 据…说 = theo như.
+X: 自从来到这家公司，我学到了很多。|I've learned a lot since I joined this company.|Từ khi vào công ty này tôi học được nhiều.
+X: 沿着这条路一直走，就能看到仓库。|Go straight along this road and you'll see the warehouse.|Đi thẳng theo đường này sẽ thấy kho.
+X: 王经理不在，我替他开会。|Manager Wang isn't here, so I'm attending the meeting for him.|Giám đốc Vương vắng, tôi họp thay.
+Q: ____他当了主管，部门变化很大。|自从|沿着|替|凭|Ever since: 自从.
+Q: 他____经验就能判断机器哪儿有问题。|凭|朝|替|沿|Relying on: 凭.
+Q: 他____我笑了笑，走开了。|朝|凭|据|自从|Towards: 朝.
+Q: 我没空，你____我去取一下快递吧。|替|凭|沿着|朝|On my behalf: 替.
+F: 我们沿着河边散步。|我们散步沿着河边。|我们替河边散步。|The 沿着 phrase comes before the verb.
+# g62|5|Formal links: 同, 较, 以及, 据|Từ nối trang trọng: 同, 较, 以及, 据|A 同 B…; 较 + time + verb; A、B 以及 C; 据 + source
+E: 同 = with / and (formal 和, 跟). 较去年 = compared with last year. 以及 = as well as; it joins the last item. 据统计 = according to statistics. You'll see these in contracts and reports.
+V: 同 = với, và (trang trọng của 和, 跟). 较去年 = so với năm ngoái. 以及 = cũng như, nối thành phần cuối. 据统计 = theo thống kê. Hay gặp trong hợp đồng, báo cáo.
+X: 今年的销售额较去年增长了百分之十。|This year's sales are up 10% on last year.|Doanh số năm nay tăng 10% so với năm ngoái.
+X: 报价包括材料费、人工费以及运输费。|The quote covers materials, labour and transport.|Báo giá gồm phí vật liệu, nhân công và vận chuyển.
+X: 据统计，全市有三千多家外资企业。|According to statistics, the city has over 3,000 foreign-funded firms.|Theo thống kê, thành phố có hơn 3.000 doanh nghiệp vốn nước ngoài.
+Q: 三月的产量____二月提高了两成。|较|同|据|以及|Compared with: 较.
+Q: 请带上护照、照片____申请表。|以及|较|据|从而|As well as: 以及.
+Q: ____报道，台风明天登陆。|据|较|同|以及|According to: 据.
+Q: 他____这件事无关。|同|较|据|以及|同…无关 = nothing to do with.
+F: 成本较上个月下降了。|成本下降了较上个月。|成本较上个月比下降了。|较 + time goes before the verb and doesn't need 比.
+# g63|5|Results: 从而, 因而, 可见, 总之|Kết quả: 从而, 因而, 可见, 总之|…，从而…; …，因而…; …，可见…; 总之，…
+E: 从而 = and in this way (same subject, a further result). 因而 = therefore. 可见 = this shows that. 总之 = in short, to sum up.
+V: 从而 = từ đó (cùng chủ ngữ, kết quả tiếp theo). 因而 = vì thế. 可见 = có thể thấy. 总之 = tóm lại.
+X: 公司改进了包装，从而减少了损坏。|The company improved the packaging and so cut damage.|Công ty cải tiến bao bì, từ đó giảm hư hỏng.
+X: 他连周末都在加班，可见工作很忙。|He even works at weekends, which shows how busy he is.|Cuối tuần anh ấy cũng tăng ca, đủ thấy bận cỡ nào.
+X: 总之，我们要先解决质量问题。|In short, we must solve the quality problem first.|Tóm lại, phải giải quyết vấn đề chất lượng trước.
+Q: 灯还亮着，____他还没睡。|可见|从而|总之|以及|Evidence for a conclusion: 可见.
+Q: 价格、质量、服务都不错，____，值得合作。|总之|从而|因而且|可见得|Summing up: 总之.
+Q: 新系统提高了效率，____降低了成本。|从而|总之|可见|反而|A further result with the same subject: 从而.
+Q: 他熟悉市场，____被派去负责销售。|因而|可见|总之|以及|Therefore: 因而.
+F: 他每天练习，从而提高了口语水平。|从而他每天练习，提高了口语水平。|他每天练习，提高了从而口语水平。|从而 starts the result clause.
+# g64|5|从…来看, …以来, 由…组成, 为的是|从…来看, …以来, 由…组成, 为的是|从 + angle + 来看; (自) + time + 以来; 由 + parts + 组成; …，为的是…
+E: 从…来看 = looking at it from. (自)…以来 = since. 由…组成 = be made up of. 为的是 = the aim is to; it comes in the second clause.
+V: 从…来看 = xét từ. (自)…以来 = từ… đến nay. 由…组成 = do… tạo thành. 为的是 = nhằm để, đặt ở vế sau.
+X: 从目前的情况来看，交货不会推迟。|From the present situation, delivery won't be delayed.|Xét tình hình hiện tại, giao hàng sẽ không trễ.
+X: 自今年三月以来，运费一直在下降。|Freight costs have been falling since March this year.|Từ tháng ba năm nay, cước phí liên tục giảm.
+X: 这个小组由六名工程师组成。|This team is made up of six engineers.|Nhóm này gồm sáu kỹ sư.
+Q: ____长远来看，这笔投资是值得的。|从|自|由|据|从…来看.
+Q: 代表团____八个人组成。|由|从|被|自|由…组成.
+Q: 他早出晚归，____给家人更好的生活。|为的是|来看|以来|组成|The aim, second clause: 为的是.
+Q: 建厂____，从来没有发生过事故。|以来|来看|为的是|组成|Since: …以来.
+F: 从质量来看，这家更好。|来看质量从，这家更好。|从质量看来得，这家更好。|从…来看 wraps the angle.
+# g65|5|If things go wrong: 假如, 一旦, 万一, 要不然|Nếu lỡ: 假如, 一旦, 万一, 要不然|假如…，就…; 一旦…，就…; 万一…，就…; …，要不然…
+E: 假如 = if (written). 一旦 = once, if one day. 万一 = just in case, for something unlikely and bad. 要不然 = otherwise.
+V: 假如 = giả như (văn viết). 一旦 = một khi. 万一 = lỡ như (việc xấu, ít khả năng). 要不然 = nếu không thì.
+X: 合同一旦签字，就不能随便修改。|Once the contract is signed, it can't be changed at will.|Hợp đồng một khi đã ký thì không được sửa tùy tiện.
+X: 万一货物损坏了，保险公司会赔。|If by any chance the goods are damaged, the insurer will pay.|Lỡ hàng hỏng thì bảo hiểm sẽ đền.
+X: 快走吧，要不然就迟到了。|Let's hurry, or we'll be late.|Đi nhanh lên, không thì muộn mất.
+Q: 带上伞吧，____下雨呢？|万一|一旦就|要不然|可见|In case: 万一.
+Q: 机器____停下来，损失就很大。|一旦|要不然|总之|哪怕|Once: 一旦…就.
+Q: 你得早点儿订票，____就买不到了。|要不然|假如|万一|一旦|Otherwise: 要不然.
+Q: ____我是你，我就接受这份工作。|假如|要不然|万一就|从而|If I were you: 假如.
+F: 一旦发现问题，就马上报告。|发现一旦问题，就马上报告。|一旦发现问题，要不然马上报告。|一旦 goes at the start of the condition and pairs with 就.
+# g66|5|哪怕…也…, 再…也…, 没有…就没有…|哪怕…也…, 再…也…, 没有…就没有…|哪怕 + extreme case，也…; 再 + adjective + 也…; 没有 A 就没有 B
+E: 哪怕…也 = even if. 再 + adjective + 也 = however… it is. 没有 A 就没有 B = without A there'd be no B. The second half always has 也 or 就.
+V: 哪怕…也 = dù cho… cũng. 再 + tính từ + 也 = dù… đến mấy cũng. 没有 A 就没有 B = không có A thì không có B.
+X: 哪怕只有一个客户，我们也要认真对待。|Even with only one client, we must take it seriously.|Dù chỉ có một khách, ta cũng phải nghiêm túc.
+X: 工作再忙，也要注意休息。|However busy work is, you must rest.|Công việc bận đến mấy cũng phải nghỉ ngơi.
+X: 没有大家的努力，就没有今天的成绩。|Without everyone's effort, we wouldn't have today's results.|Không có nỗ lực của mọi người thì không có thành tích hôm nay.
+Q: ____不睡觉，我也要写完报告。|哪怕|再|没有|一旦|Even if: 哪怕…也.
+Q: 价格____低，质量不好也没人买。|再|哪怕是|才|就|再 + adjective…也.
+Q: ____客户的信任，就没有长期的合作。|没有|哪怕|再|不但|没有 A 就没有 B.
+Q: 哪怕下大雨，比赛____照常进行。|也|就|才|而|哪怕 pairs with 也.
+F: 汉字再难，我也要学会。|再汉字难，我也要学会。|汉字再难，我就要学会。|Subject + 再 + adjective, then 也.
+# g67|5|不但不…反而… and 或是…或是…|不但不…反而… và 或是…或是…|不但不 / 不但没有…，反而…; 或是…，或是…
+E: 不但不 A，反而 B = not only not A, but the opposite B. 或是…或是 = either… or.
+V: 不但不 A，反而 B = không những không A mà ngược lại B. 或是…或是 = hoặc là… hoặc là.
+X: 降价以后，销量不但没有增加，反而减少了。|After the price cut, sales didn't rise; they fell.|Giảm giá xong, doanh số không tăng mà còn giảm.
+X: 周末他或是看书，或是跑步，很少在家睡觉。|At weekends he either reads or runs; he rarely sleeps in.|Cuối tuần anh ấy hoặc đọc sách hoặc chạy bộ, ít khi ngủ nướng.
+X: 他不但不道歉，反而怪别人。|He didn't apologise; instead he blamed others.|Anh ấy không xin lỗi mà còn trách người khác.
+Q: 休息了两天，他不但没好，____更严重了。|反而|而且|所以|或是|The opposite result: 反而.
+Q: 付款可以____银行转账，或是信用证。|或是|反而|不但|哪怕|或是…或是.
+Q: 领导____批评他，反而表扬了他。|不但没有|或是|哪怕|虽然没有|不但没有…反而.
+Q: 她不但____生气，反而笑了。|没|别|未必|无|With a past event: 不但没.
+F: 雨不但没停，反而越下越大。|雨不但没停，而且越下越大。|雨反而没停，不但越下越大。|After a negative first half, use 反而, not 而且.
+# g68|5|Four-word patterns: A来A去, A着A着, 说A就A|Cụm bốn chữ: A来A去, A着A着, 说A就A|想来想去; 走着走着; 说走就走; 没完没了
+E: A来A去 = do it again and again. A着A着 = while doing it, something changes. 说A就A = do it at once. 没A没B: 没完没了 = without end, 没日没夜 = day and night.
+V: A来A去 = làm đi làm lại. A着A着 = đang làm thì có thay đổi. 说A就A = nói là làm ngay. 没A没B: 没完没了 = mãi không hết, 没日没夜 = suốt ngày đêm.
+X: 他想来想去，还是决定留下。|He thought it over and over and decided to stay.|Anh ấy nghĩ đi nghĩ lại, vẫn quyết định ở lại.
+X: 孩子听着听着就睡着了。|The child fell asleep while listening.|Đứa trẻ nghe một lúc thì ngủ mất.
+X: 她说走就走，连再见都没说。|She left just like that, without even a goodbye.|Cô ấy nói đi là đi, không cả chào.
+Q: 我们走____走____，迷路了。|着，着|来，去|了，了|过，过|A着A着, then a change.
+Q: 大家讨论____讨论____，没有结果。|来，去|着，着|就，就|上，下|Again and again: A来A去.
+Q: 山里的天气变化快，说下雨____下雨。|就|也|才|又|说A就A.
+Q: 他的电话没完没____，真烦人。|了|完|来|去|没完没了 = endless.
+F: 她哭着哭着又笑了。|她哭来哭来又笑了。|她哭着又笑着哭了。|A着A着 repeats verb + 着 twice.
+# g69|5|Spoken patterns: X什么X, 什么X不X, 不X白不X|Khẩu ngữ: X什么X, 什么X不X, 不X白不X|X什么(X); 什么 X 不 X 的; 不 X 白不 X; X也不是, Y也不是
+E: X什么X = stop doing X, no need. 什么X不X的 = X isn't the point. 不X白不X = you'd be silly not to. 站也不是，坐也不是 = you feel lost whatever you do.
+V: X什么X = X cái gì mà X. 什么X不X的 = X hay không không quan trọng. 不X白不X = không X thì phí. 站也不是，坐也不是 = đứng ngồi không yên.
+X: 急什么急，时间还早呢。|What's the rush? It's still early.|Vội gì mà vội, còn sớm mà.
+X: 什么贵不贵的，喜欢就买。|Never mind whether it's expensive. If you like it, buy it.|Đắt hay không gì chứ, thích thì mua.
+X: 免费的，不拿白不拿。|It's free; you'd be silly not to take one.|Miễn phí mà, không lấy thì phí.
+Q: 哭____哭，又不是你的错。|什么|怎么|不|也|X什么X.
+Q: 都是老朋友，什么谢____谢的。|不|也|就|白|什么X不X的.
+Q: 公司请客，不吃____不吃。|白|也|都|才|不X白不X.
+Q: 他紧张得站也不是，坐____不是。|也|就|还|都|X也不是，Y也不是.
+F: 看什么看，快做作业！|什么看看，快做作业！|看什么不看，快做作业！|The pattern is verb + 什么 + verb.
+# g70|5|Spoken patterns: X着也是X着, V什么是什么|Khẩu ngữ: X着也是X着, V什么是什么|闲着也是闲着; 有什么吃什么; 不管怎(么)样说; 真有你的
+E: X着也是X着 = since you're only X-ing anyway. 有什么吃什么 = eat whatever there is. 说什么就是什么 = whatever you say goes. 不管怎样说 = however you put it. 真有你的 = you're really something.
+V: X着也是X着 = đằng nào cũng đang X. 有什么吃什么 = có gì ăn nấy. 说什么就是什么 = nói gì là thế nấy. 不管怎样说 = dù nói thế nào. 真有你的 = bạn giỏi thật.
+X: 闲着也是闲着，我来帮你吧。|I'm only sitting here anyway, so let me help.|Đằng nào cũng đang rảnh, để tôi giúp.
+X: 别客气，家里有什么吃什么。|Don't be polite; we eat whatever we've got.|Đừng khách sáo, nhà có gì ăn nấy.
+X: 不管怎样说，安全是第一位的。|However you put it, safety comes first.|Dù nói gì đi nữa, an toàn là trên hết.
+Q: 在家坐着也是____，不如出去走走。|坐着|坐了|坐过|坐下|X着也是X着.
+Q: 客户要____我们就生产什么。|什么|怎么|哪儿|谁|V什么…V什么.
+Q: 这么难的问题你都解决了，真有____！|你的|你|你们家|自己|真有你的.
+Q: 不管怎样____，他已经尽力了。|说|看到|做完|着|不管怎样说.
+F: 你想买什么就买什么。|你想买什么就买那。|什么你想买就买什么。|Repeat 什么 in both halves.
+# g71|5|舍不得, 用不着, …得不得了|舍不得, 用不着, …得不得了|verb + 得 / 不得; 用不着 + verb; adjective + 得不得了
+E: Verb + 不得 = must not or can't: 动不得, 急不得. 舍不得 = hate to part with. 用不着 = no need to. Adjective + 得不得了 = terribly.
+V: Động từ + 不得 = không được, không thể: 动不得, 急不得. 舍不得 = không nỡ. 用不着 = không cần. Tính từ + 得不得了 = vô cùng.
+X: 这件事急不得，要慢慢来。|This can't be rushed; take it slowly.|Việc này không vội được, phải từ từ.
+X: 她舍不得离开工作了八年的公司。|She hates to leave the company she has worked at for eight years.|Cô ấy không nỡ rời công ty làm tám năm.
+X: 收到奖金，大家高兴得不得了。|Everyone was delighted to get the bonus.|Nhận thưởng, mọi người vui khôn tả.
+Q: 路不远，____打车。|用不着|舍不得|不得了|急不得|No need: 用不着.
+Q: 这儿的冬天冷得____。|不得了|用不着|舍不得|不得|Adjective + 得不得了.
+Q: 这种蘑菇有毒，吃____。|不得|不了得|得了|得不得了|Must not: verb + 不得.
+Q: 旧手机还能用，我____扔。|舍不得|用不得|不得了|动不得|Can't bear to: 舍不得.
+F: 你用不着这么客气。|你用不得这么客气。|你不用着这么客气。|用不着 + verb phrase.
+# g72|5|下来, 下去, 起来, 过来, 过去 with states|下来, 下去, 起来, 过来, 过去 chỉ trạng thái|adjective / verb + 下来 / 下去 / 起来 / 过来 / 过去
+E: 起来 = a new state begins (忙起来). 下来 = settles, from strong to calm (安静下来). 下去 = goes on or gets worse (坚持下去, 瘦下去). 过来 = back to normal (醒过来). 过去 = lose consciousness (晕过去).
+V: 起来 = bắt đầu trạng thái mới (忙起来). 下来 = lắng xuống (安静下来). 下去 = tiếp tục, xấu dần (坚持下去). 过来 = trở lại bình thường (醒过来). 过去 = mất ý thức (晕过去).
+X: 到了年底，工厂又忙起来了。|At year-end the factory got busy again.|Cuối năm nhà máy lại bận lên.
+X: 老师一进来，教室就安静下来了。|The classroom went quiet as soon as the teacher came in.|Thầy vừa vào, lớp liền yên xuống.
+X: 只要坚持下去，就会有收获。|Keep going and you'll be rewarded.|Chỉ cần kiên trì tiếp sẽ có thu hoạch.
+Q: 经过抢救，病人醒____了。|过来|过去|下去|起来|Back to consciousness: 过来.
+Q: 天气一天天热____了。|起来|下来|过去|过来|A new state begins: 起来.
+Q: 再这样瘦____，身体会垮的。|下去|起来|过来|下来|Continues and gets worse: 下去.
+Q: 听到这个消息，他晕____了。|过去|过来|起来|下去|Lose consciousness: 过去.
+F: 他慢慢地冷静下来了。|他慢慢地冷静起来过了。|他慢慢地冷静过去了。|Strong to calm: 下来.
+# g73|5|得 with longer results: 忙得没时间吃饭|得 với kết quả dài: 忙得没时间吃饭|verb / adjective + 得 + verb phrase / clause / set phrase
+E: After 得 you can put a whole phrase showing the result: 累得说不出话, 笑得肚子疼, 打扫得干干净净.
+V: Sau 得 có thể là cả cụm chỉ kết quả: 累得说不出话 = mệt không nói nổi, 笑得肚子疼 = cười đau cả bụng.
+X: 他忙得连吃饭的时间都没有。|He's so busy that he has no time even to eat.|Anh ấy bận đến không có cả thời gian ăn.
+X: 大家笑得肚子都疼了。|Everyone laughed until their stomachs hurt.|Mọi người cười đau cả bụng.
+X: 会议室打扫得干干净净。|The meeting room has been cleaned spotless.|Phòng họp được quét sạch bong.
+Q: 他激动____说不出话来。|得|的|地|了|Result after an adjective: 得.
+Q: 她急得____。|哭了起来|哭了的|很哭|哭哭地|After 得 comes the result phrase.
+Q: 行李收拾得____。|整整齐齐|整齐很|很整整齐齐|整齐齐地|AABB needs no 很.
+Q: 天冷得____。|手都伸不出来|手都不伸出来了的|伸手很冷|手伸|得 + clause for the result.
+F: 他累得坐在椅子上就睡着了。|他累的坐在椅子上就睡着了。|他坐在椅子上就睡着了得累。|Use 得 between the adjective and its result.
+# g74|5|有着, 写有, and 大我三岁|有着, 写有 và 大我三岁|subject + 有着 + abstract noun; place + verb + 有 + thing; A + adjective + B + amount
+E: 有着 goes with abstract nouns (历史, 关系). Verb + 有 shows what's on something: 印有, 写有. A大B三岁 is a short way to say A比B大三岁.
+V: 有着 đi với danh từ trừu tượng (历史, 关系). Động từ + 有 chỉ vật có trên bề mặt: 印有 = in có. A大B三岁 = A比B大三岁.
+X: 中越两国有着悠久的贸易历史。|China and Vietnam have a long history of trade.|Hai nước Trung – Việt có lịch sử giao thương lâu đời.
+X: 纸箱上印有公司的标志。|The company's logo is printed on the carton.|Trên thùng có in logo công ty.
+X: 他大我三岁，像哥哥一样。|He's three years older than me, like a big brother.|Anh ấy hơn tôi ba tuổi, như anh trai.
+Q: 这两件事有____密切的关系。|着|了|过|的|有着 + abstract noun.
+Q: 门上写____“请勿进入”四个字。|有|是|到|过|Verb + 有.
+Q: 今年的产量高去年____。|两成|很多了比|更多|比较|A + adjective + B + amount.
+Q: 我____弟弟五岁。|大|比大|很大|大比|大 + person + amount, no 比.
+F: 她小我两岁。|她比小我两岁。|她小我比两岁。|This pattern has no 比.
+# g75|5|把: sudden actions and two objects|把: hành động đột ngột và hai tân ngữ|把 + thing + 一 + verb; 把 + A + verb + B
+E: 把 + thing + 一 + verb = one quick action, then the next thing happens. 把 A 当作 B, 把 A 交给 B, 把 A 分成 B: the verb links two objects.
+V: 把 + vật + 一 + động từ = một hành động nhanh rồi việc tiếp theo xảy ra. 把 A 当作 B, 把 A 交给 B, 把 A 分成 B: động từ nối hai tân ngữ.
+X: 他把门一关，就走了。|He shut the door and left.|Anh ấy đóng cửa cái rồi đi.
+X: 请把这批货分成三份。|Please divide this shipment into three.|Hãy chia lô hàng này thành ba phần.
+X: 我一直把他当作自己的老师。|I've always regarded him as my teacher.|Tôi luôn coi anh ấy như thầy mình.
+Q: 她把包____放，就开始工作了。|一|就|才|再|把 + thing + 一 + verb.
+Q: 请把美元换____人民币。|成|为了|到|给|Change into: 换成.
+Q: 别把客户的话____玩笑。|当作|认为|以为|觉得|Treat A as B: 把 A 当作 B.
+Q: 他把方案____了经理。|交给|交在|交成|交作|Hand to: 交给.
+F: 他把杯子一放，站了起来。|他一把杯子放，站了起来。|他把一放杯子，站了起来。|一 goes right before the verb.
+# g76|5|被…给…, linked verbs, and word order before the verb|被…给…, chuỗi động từ và trật tự trạng ngữ|被 / 叫 / 让 + doer + 给 + verb; time + place + manner + verb
+E: In speech, 给 may be added in passive sentences: 被雨给淋湿了. Two verbs in a row can show cause: 他生病住院了. Before the verb the usual order is time, place, manner, target.
+V: Khẩu ngữ thêm 给 trong câu bị động: 被雨给淋湿了. Hai động từ liền nhau có thể chỉ nguyên nhân: 他生病住院了. Trước động từ thường theo thứ tự: thời gian, nơi chốn, cách thức, đối tượng.
+X: 我的自行车叫弟弟给骑走了。|My brother rode off on my bike.|Xe đạp của tôi bị em trai lấy đi mất.
+X: 他下雨没带伞，感冒发烧了。|He got caught in the rain without an umbrella and caught a cold and fever.|Trời mưa không mang ô, anh ấy cảm sốt.
+X: 我们昨天在会议室跟客户认真地讨论了合同。|Yesterday in the meeting room we discussed the contract carefully with the client.|Hôm qua chúng tôi thảo luận kỹ hợp đồng với khách ở phòng họp.
+Q: 蛋糕让孩子____吃光了。|给|被|把|叫|让 + doer + 给 + verb.
+Q: 他____在公司跟老板谈了半个小时。|今天上午|认真地今天|半个小时|了|Time comes first.
+Q: 文件____雨水给弄湿了。|被|把|给|对|Passive marker: 被.
+Q: 她在图书馆____看书。|安静地|昨天|两个小时|了|Manner goes right before the verb.
+F: 他昨天在车站高兴地跟我打招呼。|他高兴地在车站昨天跟我打招呼。|他跟我打招呼昨天在车站高兴地。|Time, place, manner, then the target and verb.
+# g77|5|便 (written 就) and A的A，B的B|便 (= 就 văn viết) và 大的大，小的小|…，便…; A的A，B的B; X是它，Y也是它
+E: 便 is the written form of 就. A的A，B的B lists people or things doing different actions: 唱的唱，跳的跳. X也是它，Y也是它 = it's the same one in every case.
+V: 便 là dạng viết của 就. A的A，B的B liệt kê mỗi người một việc: 唱的唱，跳的跳 = người hát người múa.
+X: 他一毕业，便回到了家乡工作。|As soon as he graduated, he went back to work in his hometown.|Vừa tốt nghiệp anh ấy liền về quê làm việc.
+X: 晚会上，大家唱的唱，跳的跳，非常热闹。|At the party some sang and some danced; it was very lively.|Dạ hội người hát người nhảy, rất náo nhiệt.
+X: 成功也是它，失败也是它，关键看怎么用。|It can bring success or failure; what matters is how you use it.|Thành cũng nó, bại cũng nó, quan trọng là cách dùng.
+Q: 只要按时付款，____可以享受折扣。|便|才|却|还|Written 就: 便.
+Q: 房间里的东西坏____坏，丢的丢。|的|了|得|地|A的A，B的B.
+Q: 他看完信，____哭了起来。|便|则|而|才能|One thing right after another: 便.
+Q: 下班了，同事们走的走，聊____聊。|的|着|了|得|A的A，B的B.
+F: 他想了想，便同意了。|便他想了想，同意了。|他想了想，同意便了。|便 goes after the subject, before the verb.
+# g78|6|Word building: 超—, 多—, 无—, 准—, —化, —型, —性|Tạo từ: 超—, 多—, 无—, 准—, —化, —型, —性|超 / 多 / 反 / 无 / 亚 / 准 + word; word + 化 / 式 / 型 / 性
+E: Learn the pieces and you can read many new words. 超- super, 多- multi, 反- anti, 无- without, 亚- sub, 准- almost. -化 = to make or become, -型 = type, -式 = style, -性 = quality.
+V: Nắm các mảnh ghép là đọc được nhiều từ mới. 超- siêu, 多- đa, 反- phản, 无- không có, 亚- á, 准- chuẩn bị là. -化 = hóa, -型 = loại hình, -式 = kiểu, -性 = tính.
+X: 公司正在推进仓库的自动化。|The company is pushing ahead with warehouse automation.|Công ty đang đẩy mạnh tự động hóa kho.
+X: 这是一家劳动密集型企业。|This is a labour-intensive company.|Đây là doanh nghiệp thâm dụng lao động.
+X: 这项决定具有重要性和长期性。|This decision is important and long-term.|Quyết định này có tính quan trọng và lâu dài.
+Q: 随着城市____的发展，农村人口越来越少。|化|型|性|式|City + 化 = urbanisation.
+Q: 很多老人还不习惯____现金支付。|无|反|超|准|Without cash: 无现金.
+Q: 这是一家创新____公司。|型|化|性的|者|Type of company: 创新型.
+Q: 产品的安全____必须得到保证。|性|化|式|型|Safety as a quality: 安全性.
+F: 我们要实现管理现代化。|我们要实现管理现代性化。|我们要现代化型管理实现。|现代化 = modernisation.
+# g79|6|人家 and 番, 串, 滴, 卷|人家 và 番, 串, 滴, 卷|人家 = other people / he, she / I; 一番 + noun
+E: 人家 usually means other people or "he/she"; a girl may also say it for "I". 一番 = a full round of effort, talk or thought. 串 strings and keys, 滴 drops, 卷 rolls, 扇 doors.
+V: 人家 thường là người ta, anh ấy/cô ấy; con gái có khi tự xưng khi làm nũng. 一番 = một hồi, một phen (nỗ lực, nói chuyện). 串 chùm, 滴 giọt, 卷 cuộn, 扇 cánh cửa.
+X: 你看人家多认真，咱们也得努力。|Look how serious they are. We must work hard too.|Xem người ta nghiêm túc kìa, mình cũng phải cố.
+X: 经过一番努力，问题终于解决了。|After a great deal of effort, the problem was finally solved.|Sau một phen nỗ lực, vấn đề cuối cùng được giải quyết.
+X: 他从包里拿出一串钥匙。|He took a bunch of keys out of his bag.|Anh ấy lấy chùm chìa khóa trong túi ra.
+Q: 别老麻烦____，自己想想办法。|人家|本人|自己家|彼此|Other people: 人家.
+Q: 听了他的一____话，我改变了主意。|番|滴|串|扇|一番话 = what someone said at length.
+Q: 天上落下几____雨。|滴|串|卷|番|Drops: 滴.
+Q: 请给我一____胶带。|卷|扇|滴|番|A roll: 卷.
+F: 人家都同意了，你还犹豫什么？|人家们都同意了，你还犹豫什么？|都人家同意了，你还犹豫什么？|人家 takes no 们.
+# g80|6|较为, 异常, 特 and 净, 大都|较为, 异常, 特 và 净, 大都|较为 / 异常 / 特 + adjective; 净 + verb; 大都 + verb
+E: 较为 = relatively (written, before two-syllable words). 异常 = unusually. 特 = really (spoken). 净 = nothing but, all the time (often a complaint). 大都 = mostly.
+V: 较为 = tương đối (văn viết, trước từ hai âm tiết). 异常 = vô cùng, khác thường. 特 = cực (khẩu ngữ). 净 = toàn là, chỉ toàn (thường là chê). 大都 = phần lớn.
+X: 这个方案较为合理。|This plan is relatively reasonable.|Phương án này tương đối hợp lý.
+X: 别净说好听的，说点儿实际的。|Don't just say nice things; say something practical.|Đừng toàn nói lời hay, nói gì thực tế đi.
+X: 来参观的大都是外地客户。|Most of the visitors are clients from other places.|Khách tham quan phần lớn là khách tỉnh ngoài.
+Q: 今年的竞争____激烈。|异常|净|大都|仍旧地|Unusually: 异常.
+Q: 他整天____玩手机，不干活儿。|净|较为|特为|异常|Nothing but: 净.
+Q: 这里的员工____住在附近。|大都|较为|异常|特|Mostly: 大都.
+Q: 双方的看法____一致。|较为|净|大都是|全部地|Relatively + two-syllable adjective: 较为.
+F: 这道菜特好吃。|这道菜好吃特。|这道菜较为好吃得很。|特 goes before the adjective.
+# g81|6|一时, 不时, 一向, 依旧|一时, 不时, 一向, 依旧|一时 + 想不起来; 不时 + verb; 一向 + habit; 依旧 / 仍旧 + state
+E: 一时 = for the moment. 不时 = from time to time. 一向 = always has been. 依旧 and 仍旧 = still, as before. 一时…一时… = now… now….
+V: 一时 = nhất thời. 不时 = thỉnh thoảng. 一向 = xưa nay vẫn. 依旧, 仍旧 = vẫn như cũ. 一时…一时… = lúc thì… lúc thì….
+X: 我一时想不起他叫什么。|For the moment I can't remember his name.|Nhất thời tôi không nhớ anh ấy tên gì.
+X: 他一向说话算数。|He has always kept his word.|Anh ấy xưa nay nói lời giữ lời.
+X: 十年过去了，老街依旧热闹。|Ten years on, the old street is as lively as ever.|Mười năm trôi qua, phố cổ vẫn náo nhiệt.
+Q: 会议中，他____看手机。|不时|一向是|一时|依旧地|From time to time: 不时.
+Q: 我们公司____重视产品质量。|一向|一时|不时|忽然|Always has: 一向.
+Q: 资金____周转不过来，请给我们几天。|一时|一向|不时|依旧地|For the moment: 一时.
+Q: 虽然下着雪，他____坚持跑步。|依旧|一时|不时地是|曾经|Still: 依旧.
+F: 孩子一时哭，一时笑。|孩子一向哭，一向笑。|孩子哭一时，笑一时着。|一时…一时… = now… now….
+# g82|6|一再, 再三 and 不禁, 特地, 偷偷|一再, 再三 và 不禁, 特地, 偷偷|一再 / 再三 + verb; 不禁 + reaction; 特地 / 特意 + verb; 偷偷 (地) + verb
+E: 一再 and 再三 = again and again; only 再三 can follow the verb: 考虑再三. 不禁 = can't help doing. 特地, 特意 = on purpose, specially for you. 偷偷 = secretly. 赶忙 = in a hurry.
+V: 一再, 再三 = nhiều lần; chỉ 再三 đứng sau động từ được: 考虑再三. 不禁 = không kìm được. 特地, 特意 = cố ý, riêng vì. 偷偷 = lén lút. 赶忙 = vội vàng.
+X: 客户一再强调交货时间。|The client stressed the delivery date again and again.|Khách nhấn mạnh nhiều lần thời gian giao hàng.
+X: 看到家乡的照片，她不禁流下了眼泪。|Seeing photos of home, she couldn't help crying.|Nhìn ảnh quê hương, cô ấy không kìm được nước mắt.
+X: 我特地给你带了家乡的咖啡。|I brought you coffee from my hometown specially.|Tôi đặc biệt mang cà phê quê cho bạn.
+Q: 考虑____，我们决定接受这个价格。|再三|一再|特地|不禁|After the verb: 再三.
+Q: 听到这个笑话，大家____笑了起来。|不禁|特意|偷偷|一再地|Can't help: 不禁.
+Q: 他____从北京赶来参加婚礼。|特地|不禁|再三|偷偷了|Specially: 特地.
+Q: 他趁没人注意，____离开了会场。|偷偷地|不禁地|再三地|一再|Secretly: 偷偷.
+F: 他再三向我道歉。|他向我道歉一再。|他不禁再三地特意道歉向我。|一再 can't go after the verb.
+# g83|6|未必, 恰好, 倒是, 明明, 总算, 干脆|未必, 恰好, 倒是, 明明, 总算, 干脆|未必 / 恰好 / 倒是 / 明明 / 总算 / 干脆 + verb phrase
+E: 未必 = not necessarily. 恰好 = just by chance. 倒是 = a soft contrast. 明明 = clearly (but someone acts otherwise). 总算 = at last. 干脆 = just, simply do it.
+V: 未必 = chưa chắc. 恰好 = vừa khéo. 倒是 = lại (tương phản nhẹ). 明明 = rõ ràng (mà lại…). 总算 = cuối cùng cũng. 干脆 = dứt khoát, luôn cho xong.
+X: 价格高的产品未必质量好。|High-priced products aren't necessarily good.|Hàng giá cao chưa chắc chất lượng tốt.
+X: 他明明知道，却说不知道。|He clearly knows, yet he says he doesn't.|Anh ấy rõ ràng biết mà nói không biết.
+X: 修不好了，干脆换一台新的吧。|It can't be fixed. Let's just get a new one.|Không sửa được, thôi thay cái mới luôn.
+Q: 等了一个月，货____到了。|总算|未必|明明|干脆|At last: 总算.
+Q: 你说的方法____有用，试试看吧。|未必|总算|干脆|恰好是|Not necessarily: 未必.
+Q: 我去找他的时候，他____在家。|恰好|未必要|干脆|总算地|By chance: 恰好.
+Q: 房间不大，光线____不错。|倒是|干脆|总算是要|未必会|A soft contrast: 倒是.
+F: 我明明把钥匙放在这儿了，怎么不见了？|我把钥匙明明放在这儿了，不见怎么了？|我干脆把钥匙放在这儿了，怎么不见了？|明明 goes before the 把 phrase.
+# g84|6|于, 至于, 因, 除|于, 至于, 因, 除|verb + 于 + time / place; 至于 + new topic; 因 + reason; 除 + A + 外
+E: 于 = in, at, on (written): 成立于2010年. 至于 = as for (moves to another point). 因 = because of. 除 A 外 = except / besides A.
+V: 于 = ở, vào (văn viết): 成立于2010年. 至于 = còn về (chuyển ý). 因 = vì. 除 A 外 = ngoài A ra.
+X: 本公司成立于二零一零年。|Our company was founded in 2010.|Công ty chúng tôi thành lập năm 2010.
+X: 数量可以商量，至于价格，不能再低了。|The quantity is open to discussion; as for the price, it can't go lower.|Số lượng thương lượng được, còn giá thì không thể thấp hơn.
+X: 因天气原因，航班取消了。|The flight was cancelled because of the weather.|Vì lý do thời tiết, chuyến bay bị hủy.
+Q: 这批货产____越南北宁。|于|因|除|至于|Verb + 于 + place.
+Q: 我只负责采购，____付款的事，请问财务。|至于|于|因|除|As for: 至于.
+Q: ____身体原因，他提前退休了。|因|于|至于|除|Because of: 因.
+Q: ____周日外，每天都营业。|除|于|因|至于|除…外.
+F: 会议将于下周一举行。|会议将举行于下周一在。|会议将至于下周一举行。|于 + time goes before 举行.
+# g85|6|所 + verb, and 也好, 嘛, 啦|所 + động từ, và 也好, 嘛, 啦|(subject) + 所 + verb + 的 + noun; A也好，B也好，都…; …嘛
+E: 所 before a verb makes "what… does": 我所了解的情况 = what I know. A也好，B也好 = whether A or B. 嘛 shows something is obvious. 啦 = 了 + 啊.
+V: 所 trước động từ = "điều mà": 我所了解的情况 = tình hình tôi biết. A也好，B也好 = A cũng được, B cũng được. 嘛 = tỏ ý hiển nhiên. 啦 = 了 + 啊.
+X: 据我所知，他们的工厂在平阳。|As far as I know, their factory is in Binh Duong.|Theo tôi biết, nhà máy của họ ở Bình Dương.
+X: 你来也好，不来也好，都要告诉我一声。|Whether you come or not, let me know.|Bạn đến hay không cũng báo tôi một tiếng.
+X: 别着急嘛，慢慢说。|Don't worry, take your time.|Đừng vội mà, cứ từ từ nói.
+Q: 这正是我们____担心的问题。|所|于|因|也|所 + verb.
+Q: 坐船____，坐火车也好，都比飞机便宜。|也好|所好|嘛好|都好也|A也好，B也好.
+Q: 朋友____，就应该互相帮助。|嘛|啦了|所|吗的|Something obvious: 嘛.
+Q: 他所____的话，我都记下来了。|说|说过了的|说着|被说|所 + verb + 的.
+F: 我所了解的情况就是这样。|我了解所的情况就是这样。|所我了解的情况就是这样。|所 stands between the subject and the verb.
+# g86|6|好不容易, 那倒是, 算了, 得了|好不容易, 那倒是, 算了, 得了|好(不)容易 + 才 + verb; 那倒(也)是; 算了 / 得了
+E: 好不容易 and 好容易 both mean "with great difficulty". 那倒也是 = that's true, I admit. 算了 = forget it. 得了 = that's enough, or OK.
+V: 好不容易 và 好容易 đều nghĩa "khó khăn lắm mới". 那倒也是 = ừ cũng đúng. 算了 = thôi bỏ đi. 得了 = thôi đủ rồi, được rồi.
+X: 我好不容易才买到这张票。|I had such trouble getting this ticket.|Khó khăn lắm tôi mới mua được vé này.
+X: 算了，别跟他吵了。|Forget it; don't argue with him.|Thôi, đừng cãi với anh ta nữa.
+X: 甲：现在走太早了吧？ 乙：那倒也是，再等等。|A: Isn't it too early to go? B: True, let's wait a bit.|A: Giờ đi sớm quá? B: Ừ cũng đúng, đợi thêm chút.
+Q: 他____才找到一份满意的工作。|好不容易|那倒是|得了|不容易好|With difficulty: 好不容易…才.
+Q: ____，既然你不想去，我自己去吧。|算了|好容易|那倒是得|好不容易|Giving up: 算了.
+Q: 甲：便宜没好货啊。 乙：____，还是买贵一点儿的吧。|那倒也是|好不容易|算得了|好容易|Agreeing: 那倒也是.
+Q: ____，别客气了，快进来坐。|得了|好容易|不得了|那倒|That's enough: 得了.
+F: 她好容易才睡着。|她才好容易睡着了没。|她好容易就睡不着。|好容易 + 才 + result.
+# g87|6|A这A那, 左A右B, 东一A西一A|A这A那, 左A右B, 东一A西一A|问这问那; 左思右想; 东一句，西一句
+E: These patterns mean "all sorts of" or "again and again": 问这问那 = ask about everything. 左思右想 = think it over and over. 东一句，西一句 = talk with no order.
+V: Các mẫu này nghĩa là đủ thứ hoặc hết lần này đến lần khác: 问这问那 = hỏi đủ thứ. 左思右想 = nghĩ tới nghĩ lui. 东一句，西一句 = nói lung tung.
+X: 孩子对什么都好奇，总是问这问那。|Children are curious about everything and always asking questions.|Trẻ tò mò mọi thứ, luôn hỏi đủ điều.
+X: 他左等右等，车还是没来。|He waited and waited, but the car still didn't come.|Anh ấy đợi mãi, xe vẫn không đến.
+X: 他东一句，西一句，我没听明白。|He jumped from one thing to another, and I didn't follow.|Anh ấy nói lung tung, tôi không hiểu.
+Q: 别怕这怕____，大胆试试。|那|这|什么|它|A这A那.
+Q: 她左思____想，睡不着觉。|右|前|又|后|左A右B.
+Q: 玩具东一个，____一个，到处都是。|西|东|南|又|东一A，西一A.
+Q: 逛超市时，她总是买____买那。|这|那|东|左|买这买那.
+F: 他说这说那，就是不说重点。|他说那说这个，就是不说重点。|他这说那说，就是不说重点。|The verb comes first: 说这说那.
+# g88|6|到…为止, A一口B一口, 不X不…一X…|到…为止, 不X不…一X…|到 + time + 为止; 不 X 不知道，一 X + surprise
+E: 到…为止 = up to. 不看不知道，一看吓一跳 = I had no idea until I looked. A一+量+B一+量 = by turns: 你一句，我一句.
+V: 到…为止 = tính đến. 不看不知道，一看吓一跳 = không xem không biết, xem rồi giật mình. 你一句，我一句 = người một câu, tôi một câu.
+X: 到目前为止，已有二十家公司报名。|So far twenty companies have signed up.|Đến nay đã có hai mươi công ty đăng ký.
+X: 不算不知道，一算真惊人。|You don't realise until you work it out; the figure is astonishing.|Không tính không biết, tính ra mới kinh ngạc.
+X: 大家你一句，我一句，讨论得很热烈。|Everyone chipped in, and the discussion was lively.|Mỗi người một câu, bàn luận rất sôi nổi.
+Q: 到昨天____，我们一共收到八百份申请。|为止|以来|来看|结束了|到…为止.
+Q: 不比不知道，____比吓一跳。|一|不|再|就|不X不…，一X….
+Q: 两个人你一____，我一口，把蛋糕吃完了。|口|句|番|眼|Eating by turns: 一口.
+Q: ____今天为止，货款还没有到账。|到|从|自|由|到…为止.
+F: 到现在为止，一切顺利。|从现在为止，一切顺利。|到现在以来，一切顺利。|为止 pairs with 到.
+# g89|6|X归X, X了就X了, 早不X晚不X|X归X, X了就X了, 早不X晚不X|X归X，Y归Y; X了就X了，没什么; 早不X，晚不X，偏偏…; 放着 X 不 Y
+E: X归X = X is X, but that's a separate matter. X了就X了 = it's done, never mind. 早不来，晚不来 = of all times, now! 放着…不… = has it but doesn't use it.
+V: X归X = X là X, chuyện khác tính riêng. X了就X了 = lỡ rồi thì thôi. 早不来，晚不来 = không sớm không muộn, đúng lúc này. 放着…不… = có mà không dùng.
+X: 朋友归朋友，生意归生意。|Friends are friends, and business is business.|Bạn là bạn, làm ăn là làm ăn.
+X: 丢了就丢了，再买一个吧。|If it's lost, it's lost. Just buy another.|Mất thì thôi, mua cái khác.
+X: 他早不来，晚不来，偏偏开会的时候来。|Of all the times to come, he came during the meeting.|Sớm không đến, muộn không đến, lại đến đúng lúc họp.
+Q: 玩笑____玩笑，工作还是要认真做。|归|是不|就|了|X归X.
+Q: 输了就输____，下次再努力。|了|的|过|着|X了就X了.
+Q: 你怎么放着地铁不____，非要开车？|坐|坐着|坐过|在坐|放着 X 不 V.
+Q: 电梯早不坏，____不坏，搬家那天坏了。|晚|再|又|后|早不X，晚不X.
+F: 说归说，做归做，两回事。|说归做，做归说，两回事。|说了归说了，做两回事。|Repeat the same word on both sides of 归.
+# g90|6|看把你X得, 好你个X, 看你X的, X到Y头上来了|看把你X得, 好你个X, 看你X的, X到Y头上来了|看 / 瞧 + 把 + person + adjective + 得; 好你个 + name; 看你 + adjective + 的
+E: 看把他高兴得！ = look how happy he is! 好你个小王！ = well, you rascal! 看你急的 = look how worried you are. 骗到我头上来了 = you dare trick me!
+V: 看把他高兴得！ = xem anh ấy vui chưa kìa! 好你个小王！ = giỏi lắm cậu Vương! 看你急的 = xem bạn cuống kìa. 骗到我头上来了 = dám lừa đến cả tôi!
+X: 看把孩子累得，快让他歇歇。|Look how tired the child is. Let him rest.|Xem thằng bé mệt kìa, cho nó nghỉ đi.
+X: 好你个小李，有好消息也不告诉我！|Well, Xiao Li, good news and you didn't tell me!|Giỏi lắm Tiểu Lý, có tin vui mà không báo!
+X: 居然骗到我头上来了，真是胆子不小。|Trying to trick me, of all people! What nerve!|Dám lừa đến cả tôi, gan thật.
+Q: 看____你高兴得，中奖了吗？|把|被|给|叫|看把你…得.
+Q: 好你____老张，躲在这儿喝茶！|个|的|是|了|好你个 + name.
+Q: 看你急____，时间还早呢。|的|了吗|着|过|看你 + adjective + 的.
+Q: 他的生意都做到咱们____上来了。|头|脸|手|眼|X到Y头上来了.
+F: 瞧把他吓得，脸都白了。|瞧把他得吓，脸都白了。|瞧他把吓得，脸都白了。|把 + person + adjective/verb + 得.
+# g91|6|凡是…都…, 除非…才 / 否则…|凡是…都…, 除非…才 / 否则…|凡是 + noun，都…; 除非 A，才 B; 除非 A，否则 / 不然 B
+E: 凡是…都 = every single one that. 除非…才 = only if. 除非…否则 = unless… otherwise. 虽…，但… is the short written form of 虽然…但是….
+V: 凡是…都 = hễ là… đều. 除非…才 = chỉ khi… mới. 除非…否则 = trừ khi… nếu không. 虽…，但… là dạng viết ngắn của 虽然…但是….
+X: 凡是新员工，都要参加安全培训。|All new staff must take the safety training.|Hễ là nhân viên mới đều phải học an toàn.
+X: 除非价格合适，我们才会签合同。|We'll sign only if the price is right.|Chỉ khi giá hợp lý chúng tôi mới ký.
+X: 除非下大雨，否则比赛照常进行。|Unless it rains heavily, the match goes ahead.|Trừ khi mưa to, không thì trận đấu vẫn diễn ra.
+Q: ____质量不合格的产品，都要退回。|凡是|除非|虽然是|否则|Every one that: 凡是…都.
+Q: 除非你亲自去，____他不会答应。|否则|才|都|也|Unless… otherwise: 否则.
+Q: 除非提前付款，我们____能打折。|才|否则|就不|都不|Only if: 除非…才.
+Q: 他____年轻，但经验丰富。|虽|凡|除|非|Short for 虽然: 虽…但….
+F: 凡是他说的，我都相信。|凡是他说的，我才相信。|他说的凡是，我都相信。|凡是 goes first and pairs with 都.
+# g92|6|要么…要么…, 就算…也…, …以便…, 不料|要么…要么…, 就算…也…, …以便…, 不料|要么 A，要么 B; 就算 A，也 B; A，以便 B; A，不料 B
+E: 要么…要么 = either… or (choose one). 就算…也 = even if. 以便 = so that (makes it easier to). 不料 = unexpectedly.
+V: 要么…要么 = hoặc… hoặc (chọn một). 就算…也 = cho dù… cũng. 以便 = để tiện cho. 不料 = không ngờ.
+X: 要么今天发货，要么取消订单。|Either ship today or cancel the order.|Hoặc hôm nay giao, hoặc hủy đơn.
+X: 就算成本上涨，我们也不会降低质量。|Even if costs rise, we won't lower quality.|Dù chi phí tăng chúng tôi cũng không hạ chất lượng.
+X: 请写清楚地址，以便我们及时送货。|Please write the address clearly so we can deliver on time.|Xin ghi rõ địa chỉ để chúng tôi giao kịp.
+Q: 请留下电话，____我们跟您联系。|以便|不料|就算|要么|So that: 以便.
+Q: 他本来想帮忙，____越帮越忙。|不料|以便|要么|除非|Unexpectedly: 不料.
+Q: ____你去，要么我去，总得有人去。|要么|就算|以便|不料|要么…要么.
+Q: ____他道歉，我也不会原谅他。|就算|以便|要么|凡是|Even if: 就算…也.
+F: 就算没有奖金，我也愿意参加。|就算没有奖金，我才愿意参加。|没有奖金就算，我也愿意参加。|就算 pairs with 也.
+# g93|6|…透了 and 把 with things that cause feelings|…透了 và 把 với tác nhân gây cảm xúc|adjective + 透 + 了; thing + 把 + person + verb / adjective + 得…
+E: 透了 = through and through, usually bad: 糟透了. In 把 sentences the subject can be a thing: 这个消息把他高兴坏了. The person after 把 feels or does the action.
+V: 透了 = hết mức, thường là xấu: 糟透了 = tệ hết chỗ nói. Trong câu 把 chủ ngữ có thể là vật: 这个消息把他高兴坏了. Người sau 把 là người có cảm xúc hoặc hành động.
+X: 今天的天气糟透了。|The weather today is awful.|Thời tiết hôm nay tệ hết sức.
+X: 这几箱货把工人累坏了。|These boxes wore the workers out.|Mấy thùng hàng này làm công nhân mệt lử.
+X: 一场大雨把大家淋得全身都湿了。|A heavy rain soaked everyone to the skin.|Trận mưa lớn làm mọi người ướt sũng.
+Q: 衣服都湿____了，快去换吧。|透|完得|够|死着|Through and through: 透了.
+Q: 这个好消息____他高兴得跳了起来。|把|被|对|给了|Thing + 把 + person + 得….
+Q: 这道题把学生____难住了。|都|被|很|让|都 comes after the person, before the verb.
+Q: 我对他失望____了。|透|过|着|来|失望透了 = totally disappointed.
+F: 这个问题把我难住了。|这个问题把我很难了。|我把这个问题难住了。|The thing is the subject; the person follows 把.
+# g94|7|Word building: 亲—, 后—, —界, —坛, —观, —制|Tạo từ: 亲—, 后—, —界, —坛, —观, —制|亲 / 后 + word; word + 界 / 坛 / 观 / 鬼 / 制 / 为 / 然
+E: 亲- = pro-, in person. 后- = post-. -界 = circles, world of (商界). -坛 = world of an art or sport (文坛, 足坛). -观 = view (价值观). -鬼 = a person with a bad habit (酒鬼). -制 = system (会员制).
+V: 亲- = thân, đích thân. 后- = hậu. -界 = giới (商界). -坛 = đàn, làng (文坛, 足坛). -观 = quan (价值观). -鬼 = kẻ nghiện, có tật xấu (酒鬼). -制 = chế độ (会员制).
+X: 他在商界享有很高的声誉。|He enjoys a high reputation in business circles.|Ông có danh tiếng cao trong giới kinh doanh.
+X: 不同的价值观会影响人们的消费方式。|Different values affect the way people spend.|Giá trị quan khác nhau ảnh hưởng cách tiêu dùng.
+X: 这家超市实行会员制。|This supermarket runs on a membership system.|Siêu thị này áp dụng chế độ hội viên.
+Q: 这位年轻作家很快成为文____的新星。|坛|制|观|鬼|The literary world: 文坛.
+Q: 公司实行八小时工作____。|制|界|坛|观|A system: 工作制.
+Q: 学历史有助于形成正确的世界____。|观|界|制|坛|A view of the world: 世界观.
+Q: 他是个有名的酒____，天天喝得大醉。|鬼|坛|界|制|A drunkard: 酒鬼.
+F: 教育界对此十分关注。|教育坛对此十分关注。|教育观对此十分关注。|Education circles = 教育界.
+# g95|7|巴不得, 恨不得, 犯不着, 免不了|巴不得, 恨不得, 犯不着, 免不了|巴不得 / 恨不得 / 犯不着 / 免不了 + verb phrase
+E: 巴不得 = would love it (and it can happen). 恨不得 = wish you could, but you can't. 犯不着 = not worth it. 免不了 = can't be avoided.
+V: 巴不得 = mong còn chẳng được (có thể xảy ra). 恨不得 = chỉ hận không thể (thường không thể). 犯不着 = không đáng. 免不了 = khó tránh khỏi.
+X: 听到母亲住院的消息，她恨不得马上飞回家。|Hearing her mother was in hospital, she wished she could fly home at once.|Nghe tin mẹ nằm viện, cô ấy chỉ muốn bay ngay về nhà.
+X: 你要是愿意接手，我巴不得呢。|If you're willing to take over, I'd love it.|Bạn chịu tiếp quản thì tôi mong còn chẳng được.
+X: 为这点儿小事生气，犯不着。|It isn't worth getting angry over something so small.|Vì chuyện nhỏ này mà giận thì không đáng.
+Q: 刚到新岗位，____会遇到一些困难。|免不了|巴不得|犯不着|恨不得|Can't be avoided: 免不了.
+Q: 他热得____跳进河里。|恨不得|犯不着|免不了|用不着|A strong wish that isn't real: 恨不得.
+Q: 你____为他的错误道歉。|犯不着|巴不得|恨不得|免不了|Not worth it: 犯不着.
+Q: 放假取消了？他____多挣点儿加班费呢。|巴不得|犯不着|免不了|来不及|He'd be glad to: 巴不得.
+F: 我恨不得把所有时间都用来学习。|我犯不得把所有时间都用来学习。|我恨不着把所有时间都用来学习。|The fixed words are 恨不得 and 犯不着.
+# g96|7|可谓, 所谓, 有所, 予以, 并非|可谓, 所谓, 有所, 予以, 并非|可谓 + judgement; 有所 + two-syllable verb; 予以 + two-syllable verb; 并非 + …
+E: Written words. 可谓 = can be called. 有所 + verb = to some extent. 予以 + verb = give, do (formal): 予以支持. 并非 = is not in fact.
+V: Từ văn viết. 可谓 = có thể nói là. 有所 + động từ = có phần. 予以 + động từ = dành cho, thực hiện (trang trọng): 予以支持. 并非 = hoàn toàn không phải.
+X: 今年的出口形势有所好转。|The export situation has improved somewhat this year.|Tình hình xuất khẩu năm nay có phần khởi sắc.
+X: 对违规企业，将予以严肃处理。|Companies that break the rules will be dealt with severely.|Doanh nghiệp vi phạm sẽ bị xử lý nghiêm.
+X: 事情并非你想的那么简单。|Things aren't in fact as simple as you think.|Sự việc không hề đơn giản như bạn nghĩ.
+Q: 三年来，公司的规模____扩大。|有所|予以|可谓|并非|To some extent: 有所.
+Q: 希望贵公司对此____配合。|予以|有所谓|可谓|并非|Give (formal): 予以配合.
+Q: 他二十岁就获得博士学位，____天才。|可谓|予以|有所|并非要|Can be called: 可谓.
+Q: 成功____偶然，而是长期努力的结果。|并非|可谓|有所|予以|Is not… but…: 并非…而是….
+F: 我们将对优秀员工予以奖励。|我们将予以奖励对优秀员工。|我们将对优秀员工予以奖。|予以 needs a two-syllable verb after it.
+# g97|7|何, 此, 彼, 若干 in formal writing|何, 此, 彼, 若干 trong văn viết|何 + noun / verb; 若干 + noun; 此…彼…
+E: 何 = what, why, how: 何时 when, 何种 what kind, 有何建议 any suggestions. 若干 = a number of. 此起彼伏 = one after another.
+V: 何 = gì, nào, sao: 何时 = khi nào, 何种 = loại nào, 有何建议 = có góp ý gì. 若干 = một số, bao nhiêu. 此起彼伏 = hết đợt này đến đợt khác.
+X: 对于这个方案，各位有何看法？|What do you all think of this plan?|Các vị có ý kiến gì về phương án này?
+X: 会议讨论了若干重要问题。|The meeting discussed a number of important issues.|Cuộc họp bàn một số vấn đề quan trọng.
+X: 不知何时才能再见面。|Who knows when we'll meet again.|Không biết bao giờ mới gặp lại.
+Q: 请问贵公司____时可以发货？|何|若干|彼|兹|When: 何时.
+Q: 合同签订后，双方又补充了____条款。|若干|何|哪|此|A number of: 若干.
+Q: 台下的掌声此起____伏。|彼|若|何|其|此起彼伏.
+Q: 无论采取____种方式，都要保证安全。|何|若干|此|兹|Whatever kind: 何种.
+F: 您对我们的服务有何建议？|您对我们的服务何有建议？|您对我们的服务有若干建议吗何？|有何 + noun.
+# g98|7|Formal measure words: 则, 枚, 幢, 宗, 摊, 人次|Lượng từ: 则, 枚, 幢, 宗, 摊, 人次|一则消息; 一枚硬币; 一幢楼; 一宗交易; 三万人次
+E: 则 news items, notices. 枚 coins, medals, stamps. 幢 buildings. 宗 deals, cases. 摊 stalls, pools of liquid. 缕 wisps of light or smoke. 截 a length cut off. 一通 = a round of talking or scolding. 人次 counts visits, not people.
+V: 则 mẩu tin, thông báo. 枚 đồng xu, huy chương, tem. 幢 tòa nhà. 宗 vụ giao dịch, vụ việc. 摊 sạp, vũng. 缕 làn (khói, nắng). 截 khúc. 一通 = một trận nói, mắng. 人次 = lượt người.
+X: 早上我看到一则关于港口的新闻。|This morning I saw a news item about the port.|Sáng nay tôi đọc một mẩu tin về cảng.
+X: 这是今年最大的一宗交易。|This is the biggest deal of the year.|Đây là vụ giao dịch lớn nhất năm nay.
+X: 展会三天共接待观众五万人次。|Over three days, the fair received 50,000 visits.|Ba ngày hội chợ đón 50.000 lượt khách.
+Q: 她在比赛中获得了两____金牌。|枚|则|幢|宗|Medals: 枚.
+Q: 公司后面新建了一____办公楼。|幢|枚|则|缕|Buildings: 幢.
+Q: 他被老板骂了一____。|通|枚|宗|截|A round of scolding: 一通.
+Q: 一____阳光照进了房间。|缕|幢|宗|则|A ray of light: 一缕.
+F: 博物馆去年接待游客十万人次。|博物馆去年接待游客十万人次个。|博物馆去年接待十万游客人次。|人次 follows the number and takes no other measure word.
+# g99|7|颇, 略, 万分, 尤为, 愈加, 大为|颇, 略, 万分, 尤为, 愈加, 大为|颇 / 略 / 尤为 / 愈加 + adjective; adjective + 万分; 大为 + verb
+E: 颇 = quite. 略 or 略微 = slightly. 尤为 = especially. 愈加, 越发 = even more. 大为 + verb = greatly. 万分 follows a feeling: 感激万分.
+V: 颇 = khá. 略, 略微 = hơi. 尤为 = đặc biệt là. 愈加, 越发 = càng thêm. 大为 + động từ = rất nhiều. 万分 đứng sau cảm xúc: 感激万分 = vô cùng cảm kích.
+X: 这份报告颇有参考价值。|This report is quite useful for reference.|Báo cáo này khá có giá trị tham khảo.
+X: 价格略有上涨，但仍在预算之内。|The price has risen slightly but is still within budget.|Giá hơi tăng nhưng vẫn trong ngân sách.
+X: 在跨国合作中，沟通尤为重要。|In international cooperation, communication is especially important.|Trong hợp tác xuyên quốc gia, giao tiếp đặc biệt quan trọng.
+Q: 得到您的帮助，我们感激____。|万分|颇|尤为|略|After a feeling: 万分.
+Q: 改进以后，产品质量____提高。|大为|万分|颇是|尤为是|大为 + verb.
+Q: 经过这件事，两人的关系____密切了。|愈加|万分|略是|大体|Even more: 愈加.
+Q: 他对中国历史____有研究。|颇|万分|越|愈是|颇有 + noun.
+F: 夜深了，街上显得愈加安静。|夜深了，街上显得安静愈加。|夜深了，街上显得安静万分愈加。|愈加 goes before the adjective.
+# g100|7|均, 皆, 一概, 统统, 唯独, 无非|均, 皆, 一概, 统统, 唯独, 无非|均 / 皆 / 一概 / 统统 + verb; 唯独 + exception; 无非 (是) + …
+E: 均 and 皆 = all (written). 一概 = without exception. 统统 = every one (spoken). 唯独 = only, the one exception. 无非 = nothing more than.
+V: 均, 皆 = đều (văn viết). 一概 = nhất loạt. 统统 = tất tần tật (khẩu ngữ). 唯独 = chỉ riêng. 无非 = chẳng qua chỉ là.
+X: 以上产品均已通过质量检验。|All the above products have passed quality inspection.|Các sản phẩm trên đều đã qua kiểm định chất lượng.
+X: 大家都到了，唯独他没来。|Everyone has arrived; only he hasn't.|Mọi người đến đủ, chỉ riêng anh ấy không đến.
+X: 他打电话来，无非是想催我们付款。|He called just to press us for payment.|Anh ấy gọi chẳng qua là giục trả tiền.
+Q: 逾期申请，____不予受理。|一概|唯独|无非|大体是|Without exception: 一概.
+Q: 两家公司的报价____包含运费。|均|唯独是|无非|概|Both / all (written): 均.
+Q: 别的都好说，____价格不能再降。|唯独|统统|均|皆|The one exception: 唯独.
+Q: 把旧文件____搬到仓库去。|统统|唯独|无非|颇|Every one: 统统.
+F: 所有费用均由我方承担。|均所有费用由我方承担。|所有费用由我方均承担着。|均 follows the noun it counts.
+# g101|7|即, 尚, 历来, 随即, 届时, 暂且|即, 尚, 历来, 随即, 届时, 暂且|即 / 尚 / 历来 / 随即 / 届时 / 暂且 + verb; 一经…，即…
+E: 尚 = still, yet. 历来, 向来 = always, all along. 随即 = right after that. 届时 = when the time comes. 暂且, 姑且 = for the time being. 一经 A，即 B = as soon as A, B.
+V: 尚 = còn, vẫn chưa. 历来, 向来 = xưa nay. 随即 = ngay sau đó. 届时 = đến lúc đó. 暂且, 姑且 = tạm thời. 一经 A，即 B = hễ A là B.
+X: 具体方案尚在讨论之中。|The detailed plan is still under discussion.|Phương án cụ thể vẫn đang bàn.
+X: 发布会定于周五举行，届时欢迎光临。|The launch is on Friday; you're welcome to attend.|Buổi ra mắt vào thứ sáu, kính mời đến dự.
+X: 一经发现假货，即取消合作资格。|Once fake goods are found, the partnership is cancelled at once.|Hễ phát hiện hàng giả là hủy tư cách hợp tác.
+Q: 事故的原因____不清楚。|尚|随即|届时|历来|Still: 尚.
+Q: 他接完电话，____离开了会议室。|随即|届时|历来|尚|Right after that: 随即.
+Q: 我们公司____重视人才培养。|历来|随即|暂且|届时|All along: 历来.
+Q: 这个问题____放一放，先谈付款方式。|暂且|历来|即|届时|For now: 暂且.
+F: 合同尚未签订。|合同未尚签订。|合同尚签订未。|尚 + 未 = not yet.
+# g102|7|屡次, 时而, 一连, 一个劲儿, 相继|屡次, 时而, 一连, 一个劲儿, 相继|屡次 / 相继 / 再度 + verb; 一连 + amount; 时而 A，时而 B; 一个劲儿地 + verb
+E: 屡次, 屡屡 = time after time. 相继 = one after another. 再度 = once again. 一连 + amount = in a row. 时而…时而… = sometimes… sometimes…. 一个劲儿 = nonstop (spoken).
+V: 屡次, 屡屡 = nhiều lần. 相继 = lần lượt nối nhau. 再度 = một lần nữa. 一连 + số lượng = liền mấy. 时而…时而… = lúc… lúc…. 一个劲儿 = liên tục không ngừng (khẩu ngữ).
+X: 多家外资企业相继在此设厂。|Many foreign firms have set up plants here one after another.|Nhiều doanh nghiệp nước ngoài lần lượt mở nhà máy tại đây.
+X: 他一连打了五个电话，都没人接。|He made five calls in a row, and nobody answered.|Anh ấy gọi liền năm cuộc không ai nghe.
+X: 山路时而平坦，时而陡峭。|The mountain road is flat at times and steep at others.|Đường núi lúc bằng phẳng, lúc dốc đứng.
+Q: 他____劝我留下，我还是决定离开。|屡次|一连|时而|相继|Time after time: 屡次.
+Q: 雨____下了三天，路都淹了。|一连|屡次|时而|再度地|Three days in a row: 一连.
+Q: 她____地道歉，弄得我不好意思。|一个劲儿|相继|一连|时而|Nonstop: 一个劲儿地.
+Q: 去年夺冠后，今年他____获得第一名。|再度|时而|相继|一连|Once again: 再度.
+F: 两家分店相继开业。|两家分店开业相继。|一家分店相继开业了一次。|相继 needs more than one subject and goes before the verb.
+# g103|7|擅自, 刻意, 毅然, 竭力, 趁机, 尽情|擅自, 刻意, 毅然, 竭力, 趁机, 尽情|manner adverb + verb
+E: 擅自, 私自 = without permission. 刻意 = on purpose, with effort. 毅然 = firmly, bravely. 竭力 = with all one's strength. 趁机 = seizing the chance. 尽情 = to your heart's content.
+V: 擅自, 私自 = tự ý. 刻意 = cố tình, dụng công. 毅然 = kiên quyết. 竭力 = dốc hết sức. 趁机 = nhân cơ hội. 尽情 = thỏa thích.
+X: 未经批准，不得擅自更改设计。|Do not change the design without approval.|Chưa được duyệt, không được tự ý sửa thiết kế.
+X: 他毅然放弃高薪，回乡创业。|He firmly gave up a high salary to start a business at home.|Anh ấy kiên quyết bỏ lương cao về quê khởi nghiệp.
+X: 假期里，孩子们尽情地玩耍。|In the holidays the children play to their hearts' content.|Kỳ nghỉ, bọn trẻ chơi thỏa thích.
+Q: 员工不得____离开工作岗位。|擅自|毅然|尽情|竭力|Without permission: 擅自.
+Q: 对手失误，他____得分。|趁机|刻意|擅自|私自|Seizing the chance: 趁机.
+Q: 我们会____满足客户的需求。|竭力|擅自|趁机|私自|With all our strength: 竭力.
+Q: 他说话很自然，没有____讨好别人。|刻意|毅然|尽情地|竭力着|On purpose: 刻意.
+F: 他竭力反对这个计划。|他反对竭力这个计划。|他竭力地反对了很这个计划。|The manner adverb goes right before the verb.
+# g104|7|如期, 日趋, 一举, 一并, 特此, 不由得|如期, 日趋, 一举, 一并, 特此, 不由得|如期 / 日趋 / 一举 / 一并 / 特此 / 不由得 + verb
+E: 如期 = on schedule. 日趋 = day by day (+ adjective). 一举 = at one stroke. 一并 = together, in one go. 特此 = hereby (letters). 不由得 = can't help. 按理(说) = by rights.
+V: 如期 = đúng hẹn. 日趋 = ngày càng (+ tính từ). 一举 = một lần là được. 一并 = gộp luôn. 特此 = nay (công văn). 不由得 = bất giác. 按理(说) = lẽ ra.
+X: 所有订单均已如期交付。|All orders were delivered on schedule.|Mọi đơn hàng đều giao đúng hẹn.
+X: 请将发票与合同一并寄回。|Please send the invoice back together with the contract.|Xin gửi lại hóa đơn cùng hợp đồng.
+X: 自下月起调整价格，特此通知。|Prices will change from next month. Notice is hereby given.|Từ tháng sau điều chỉnh giá, nay xin thông báo.
+Q: 国际合作____密切。|日趋|一举|特此|一并|Day by day + adjective: 日趋.
+Q: 凭借这部电影，他____成名。|一举|日趋|如期地|一并|At one stroke: 一举成名.
+Q: 听到这个故事，我____想起了童年。|不由得|特此|一并|如期|Can't help: 不由得.
+Q: 本店明日休息，____公告。|特此|一举|日趋|不由得|Hereby: 特此.
+F: 按理说，货早该到了。|按理说货，早该到了吗的。|货按早理说该到了。|按理说 opens the sentence.
+# g105|7|不见得, 无从, 无须, 勿, 绝不|不见得, 无从, 无须, 勿, 绝不|不见得 / 无从 / 无须 / 勿 / 绝不 + verb
+E: 不见得 = not necessarily (spoken). 无从 + verb = have no way to. 无须 = no need to. 勿 = do not (signs). 绝不 = by no means, a strong will.
+V: 不见得 = chưa chắc (khẩu ngữ). 无从 + động từ = không biết từ đâu, không có cách. 无须 = không cần. 勿 = chớ (biển báo). 绝不 = quyết không.
+X: 贵的不见得适合你。|What's expensive doesn't necessarily suit you.|Đắt chưa chắc đã hợp với bạn.
+X: 资料太多，让人无从下手。|There's so much material that you don't know where to start.|Tài liệu nhiều quá, không biết bắt đầu từ đâu.
+X: 办理会员卡无须交费。|There's no charge for a membership card.|Làm thẻ hội viên không cần đóng phí.
+Q: 请____在车厢内吸烟。|勿|无须|不见得|无从|Do not: 请勿.
+Q: 我们____向客户隐瞒质量问题。|绝不|勿|无从|不见得|A strong will: 绝不.
+Q: 他没留下地址，我们____联系他。|无从|无须|勿|绝不|No way to: 无从.
+Q: 都是老同事了，____这么客气。|无须|无从|勿得|不见得|No need: 无须.
+F: 他说的不见得是真的。|他说的是不见得真的。|他不说得见是真的。|不见得 goes before the verb phrase.
+# g106|7|不妨, 何必, 未免, 务必, 势必|不妨, 何必, 未免, 务必, 势必|不妨 / 务必 / 势必 + verb; 何必 + verb + 呢; 未免 + 太 + adjective
+E: 不妨 = might as well, a gentle suggestion. 何必…呢 = why bother. 未免 = rather too, polite criticism. 务必 = must, be sure to. 势必 = is bound to.
+V: 不妨 = cứ thử… xem (gợi ý nhẹ). 何必…呢 = việc gì phải. 未免 = e là hơi quá (chê lịch sự). 务必 = nhất thiết phải. 势必 = ắt sẽ.
+X: 如果有疑问，不妨直接问客户。|If you have doubts, you might as well ask the client directly.|Nếu thắc mắc, cứ hỏi thẳng khách.
+X: 路这么近，何必开车呢？|It's so close. Why bother driving?|Gần thế, việc gì phải lái xe?
+X: 出口货物务必提前办理报关手续。|Be sure to clear customs for export goods in advance.|Hàng xuất khẩu nhất thiết phải làm hải quan trước.
+Q: 成本不断上升，____影响利润。|势必|不妨|何必|未免|Is bound to: 势必.
+Q: 他这样说话，____太不礼貌了。|未免|务必|势必|不妨|Rather too: 未免太….
+Q: 大家都是朋友，____为小事争吵呢？|何必|务必|势必|未免|Why bother: 何必…呢.
+Q: 你____换个角度想一想。|不妨|未免|何必|势必|A gentle suggestion: 不妨.
+F: 请务必准时参加。|请准时务必参加呢。|请势必准时参加。|An instruction uses 务必, not 势必.
+# g107|7|偏偏, 竟, 莫非, 难怪, 幸亏, 索性|偏偏, 竟, 莫非, 难怪, 幸亏, 索性|偏偏 / 竟 / 莫非 / 难怪 / 幸亏 / 索性 + clause
+E: 偏偏 = of all things, against one's wish. 竟 = to one's surprise. 莫非 = can it be that. 难怪, 怪不得 = no wonder. 幸亏, 好在 = luckily. 索性 = simply, might as well go all the way.
+V: 偏偏 = lại cứ, trớ trêu. 竟 = lại, không ngờ. 莫非 = chẳng lẽ. 难怪, 怪不得 = thảo nào. 幸亏, 好在 = may mà. 索性 = dứt khoát, làm luôn cho xong.
+X: 我正急着出门，车偏偏坏了。|I was in a hurry to leave, and of all times the car broke down.|Đang vội ra cửa thì xe lại hỏng.
+X: 原来他在中国住过五年，难怪中文这么好。|So he lived in China for five years. No wonder his Chinese is so good.|Hóa ra anh ấy sống ở Trung Quốc năm năm, thảo nào tiếng Trung giỏi thế.
+X: 睡不着，她索性起来工作。|Unable to sleep, she simply got up and worked.|Không ngủ được, cô ấy dậy làm việc luôn.
+Q: ____你提醒我，不然我就忘了。|幸亏|偏偏|莫非|索性|Luckily: 幸亏…不然.
+Q: 他今天没来，____是生病了？|莫非|难怪|幸亏|索性|Can it be that: 莫非.
+Q: 这么简单的题，他____做错了。|竟|莫非|难怪|索性|To my surprise: 竟.
+Q: 外面零下十度，____这么冷。|怪不得|偏偏|幸亏|莫非|No wonder: 怪不得.
+F: 好在损失不大。|损失好在不大了吗。|好在损失不大不然。|好在 opens a clause with good news.
+# g108|7|本着, 基于, 鉴于, 经, 依, 当着|本着, 基于, 鉴于, 经, 依, 当着|本着 + principle; 基于 + basis; 鉴于 + situation; 经 + process; 依 + rule; 当着 + person + 的面
+E: 本着 = in the spirit of. 基于 = based on. 鉴于 = in view of (opens the sentence). 经 = after, through. 依 = according to (law). 就 + topic = on, about. 当着…的面 = in front of.
+V: 本着 = trên tinh thần. 基于 = dựa trên. 鉴于 = xét thấy (mở đầu câu). 经 = qua, sau khi. 依 = theo (luật). 就 + chủ đề = về. 当着…的面 = trước mặt.
+X: 双方本着互利的原则进行谈判。|The two sides negotiated in a spirit of mutual benefit.|Hai bên đàm phán trên nguyên tắc cùng có lợi.
+X: 鉴于目前的市场情况，我们决定推迟上市。|In view of the present market, we've decided to delay the launch.|Xét tình hình thị trường, chúng tôi quyết định hoãn ra mắt.
+X: 经双方协商，合同有效期延长一年。|After talks between both sides, the contract was extended by a year.|Qua thỏa thuận, hợp đồng gia hạn một năm.
+Q: 双方____付款方式交换了意见。|就|经|本着|鉴于|About a topic: 就.
+Q: ____专家鉴定，这幅画是真品。|经|就|当着|本着|After a process: 经.
+Q: 他____大家的面承认了错误。|当着|基于|经|鉴于|In front of: 当着…的面.
+Q: 我们____诚信的原则与客户合作。|本着|当着|经|就|In the spirit of: 本着…原则.
+F: 这个结论是基于大量数据得出的。|这个结论是当着大量数据得出的。|基于这个结论是大量数据得出的。|基于 + basis goes before the verb.
+# g109|7|免得, 以防, 况且, 倘若, 加之, 乃至|免得, 以防, 况且, 倘若, 加之, 乃至|A，免得 / 以防 B; A，况且 B; 倘若 A，B; A，加之 B; A 乃至 B
+E: 免得 = so as not to (avoid trouble). 以防 = in case, to guard against. 况且 = besides. 倘若, 若 = if (written). 加之 = added to this. 乃至 = and even.
+V: 免得 = để khỏi. 以防 = để phòng. 况且 = hơn nữa. 倘若, 若 = nếu như (văn viết). 加之 = cộng thêm. 乃至 = thậm chí.
+X: 出门前再检查一遍，免得忘带东西。|Check again before you go so that you don't forget anything.|Kiểm lại trước khi đi để khỏi quên đồ.
+X: 重要文件要备份，以防丢失。|Back up important files in case they're lost.|Tài liệu quan trọng phải sao lưu phòng mất.
+X: 这个品牌在全国乃至全世界都很有名。|This brand is famous across the country and even the world.|Thương hiệu này nổi tiếng cả nước, thậm chí cả thế giới.
+Q: 时间太晚了，____又下着雨，明天再去吧。|况且|免得|倘若|乃至|Besides: 况且.
+Q: ____贵方无法按期付款，请提前通知。|倘若|况且|加之|乃至|If (written): 倘若.
+Q: 你给他打个电话吧，____他担心。|免得|况且|倘若|乃至|So that he won't: 免得.
+Q: 原料涨价，____人工成本上升，利润越来越少。|加之|免得|倘若|以防|Added to this: 加之.
+F: 带上雨伞，以防下雨。|带上雨伞，以防不下雨。|以防带上雨伞，下雨。|以防 already means "against", so no 不.
+# g110|7|罢了, 也罢 and 爱A不A|罢了, 也罢 và 爱A不A|(不过 / 只是) …罢了; A也罢，B也罢，…; 爱 A 不 A
+E: …罢了 = that's all, nothing more. A也罢，B也罢 = whether A or B. 爱A不A shows you don't care or complains about a cold manner: 爱来不来, 爱理不理.
+V: …罢了 = chỉ thế thôi. A也罢，B也罢 = A cũng thôi, B cũng thôi. 爱A不A tỏ ý mặc kệ hoặc chê thái độ hờ hững: 爱来不来 = thích đến thì đến, 爱理不理 = hờ hững.
+X: 别生气，我只是开个玩笑罢了。|Don't be angry, I was only joking.|Đừng giận, tôi chỉ đùa thôi mà.
+X: 成功也罢，失败也罢，尽力就好。|Whether you succeed or fail, doing your best is enough.|Thành công hay thất bại, cố hết sức là được.
+X: 那个售货员对顾客爱理不理的。|That shop assistant hardly bothers with the customers.|Nhân viên đó hờ hững với khách.
+Q: 这不过是小事____，不必放在心上。|罢了|也罢|而是|不理|That's all: 不过…罢了.
+Q: 你信也____，不信也罢，这是事实。|罢|了|好了|吧|A也罢，B也罢.
+Q: 我把话说清楚了，他爱听____听。|不|没|也|就|爱 A 不 A.
+Q: 他____运气好罢了。|不过是|也罢|爱不|无论|不过是…罢了.
+F: 他只是不想说罢了。|他罢了只是不想说。|他只是罢了不想说。|罢了 closes the sentence.
+# g111|7|半A半B, 不A不B, 时A时B, 忽A忽B|半A半B, 不A不B, 时A时B, 忽A忽B|半信半疑; 不慌不忙; 时好时坏; 忽冷忽热
+E: 半A半B = half… half…. 不A不B = neither (two near words) or just right: 不多不少. 时A时B and 忽A忽B = changing back and forth. 或A或B = either.
+V: 半A半B = nửa… nửa…. 不A不B = không… không…, hoặc vừa vặn: 不多不少. 时A时B, 忽A忽B = lúc… lúc…. 或A或B = hoặc… hoặc.
+X: 对他的话，我半信半疑。|I only half believe what he says.|Lời anh ấy tôi nửa tin nửa ngờ.
+X: 他不慌不忙地回答了所有的问题。|He calmly answered every question.|Anh ấy bình tĩnh trả lời mọi câu hỏi.
+X: 网络信号时好时坏，会议中断了几次。|The network was on and off, and the meeting broke off several times.|Mạng lúc được lúc không, họp bị ngắt mấy lần.
+Q: 最近天气忽冷____热，要注意身体。|忽|半|不|时|忽A忽B.
+Q: 这箱水果____多不少，正好十公斤。|不|半|时|忽|Just right: 不多不少.
+Q: 他半推____就地收下了礼物。|半|不|时|或|半推半就 = pretending to refuse.
+Q: 收音机的声音时大____小。|时|或者|半|不|时A时B.
+F: 她的病时好时坏。|她的病时好和时坏。|她的病半好时坏。|Repeat the same frame word on both sides.
+# g112|7|无A不B, 可A可B, 七A八B, 连A带B|无A不B, 可A可B, 七A八B, 连A带B|无奇不有; 可有可无; 七嘴八舌; 连说带笑
+E: 无A不B = every, all: 无所不知. 可A可B = either is fine: 可大可小. 七A八B = messy or many at once. 连A带B = both together. 东A西B = here and there. 自A自B = by oneself: 自言自语.
+V: 无A不B = không gì không: 无所不知 = biết hết. 可A可B = thế nào cũng được: 可大可小. 七A八B = lộn xộn, nhao nhao. 连A带B = vừa… vừa…. 东A西B = chỗ này chỗ kia. 自A自B = tự… tự….
+X: 世界之大，无奇不有。|The world is so big that every strange thing exists.|Thế giới rộng lớn, chuyện lạ gì cũng có.
+X: 大家七嘴八舌地讨论起来。|Everyone started talking at once.|Mọi người nhao nhao bàn tán.
+X: 他连说带笑地讲了旅行的经历。|Talking and laughing, he told us about his trip.|Anh ấy vừa nói vừa cười kể chuyện du lịch.
+Q: 这份工作对他来说可有____无。|可|不|无|带|Doesn't matter either way: 可有可无.
+Q: 桌上的文件被翻得乱____八糟。|七|五|三|九|乱七八糟 = in a mess.
+Q: 小偷吓得连滚____爬地跑了。|带|和|七|不|连滚带爬.
+Q: 他东奔____跑，终于凑够了资金。|西|南|八|不|东奔西跑 = rush about.
+F: 她总是自言自语。|她总是自言他语。|她总是连自带语。|自A自B repeats 自.
+# g113|7|Summing up: 换句话说, 归根到底, 总而言之|Tổng kết: 换句话说, 归根到底, 总而言之|换句话说，…; 归根到底，…; 综上所述，…; 简而言之，…
+E: Use these to guide the reader. 换句话说 = in other words. 归根到底 = in the final analysis. 综上所述 = to sum up all the above (essays). 简而言之 = in short. 概括来说 = broadly speaking.
+V: Dùng để dẫn dắt người đọc. 换句话说 = nói cách khác. 归根到底 = suy cho cùng. 综上所述 = tóm lại những điều trên (bài luận). 简而言之 = nói ngắn gọn. 概括来说 = khái quát lại.
+X: 订单减少了一半，换句话说，我们必须寻找新客户。|Orders have halved; in other words, we must find new clients.|Đơn giảm một nửa, nói cách khác, phải tìm khách mới.
+X: 企业之间的竞争，归根到底是人才的竞争。|Competition between firms is, in the final analysis, competition for talent.|Cạnh tranh giữa doanh nghiệp suy cho cùng là cạnh tranh nhân tài.
+X: 综上所述，该项目具有可行性。|To sum up, the project is feasible.|Tóm lại, dự án này khả thi.
+Q: ____，本文提出的三点建议值得进一步研究。|综上所述|不瞒你说|你看你|说真的|Closing an essay: 综上所述.
+Q: 他没有拒绝，____，他还在考虑。|换句话说|综上所述|归根到底是|概括|In other words: 换句话说.
+Q: 问题很多，但____是沟通不够。|归根到底|换句话|综上|简而|In the final analysis: 归根到底.
+Q: ____，就是八个字：质量第一，客户至上。|简而言之|换句说话|归根|不瞒你说地|In short: 简而言之.
+F: 总而言之，我们不能放弃。|总而言，我们不能放弃之。|总言而之，我们不能放弃。|The fixed phrase is 总而言之.
+# g114|7|Talking naturally: 话说回来, 不瞒你说, 你看你|Nói tự nhiên: 话说回来, 不瞒你说, 你看你|话又说回来，…; 不瞒你说，…; 说真的，…; 你看你，…; 这样一来，…
+E: 话说回来 = but then again. 不瞒你说 = to be frank. 说真的, 老实说 = honestly. 你看你 = look at you (mild blame). 这样一来 = that way, as a result. 退一步说 = even granting that. 可不是嘛 = exactly.
+V: 话说回来 = nhưng nói đi cũng phải nói lại. 不瞒你说 = không giấu gì bạn. 说真的, 老实说 = nói thật. 你看你 = xem bạn kìa (trách nhẹ). 这样一来 = như thế thì. 退一步说 = lùi một bước mà nói. 可不是嘛 = chứ còn gì nữa.
+X: 工作是累，不过话又说回来，能学到很多东西。|The work is tiring, but then again you learn a lot.|Công việc mệt thật, nhưng nói đi cũng phải nói lại, học được nhiều.
+X: 不瞒你说，我也是第一次做。|To be frank, it's my first time too.|Không giấu gì bạn, tôi cũng làm lần đầu.
+X: 你看你，又忘了带钥匙。|Look at you, you've forgotten your keys again.|Xem bạn kìa, lại quên chìa khóa.
+Q: 甲：今天真热！ 乙：____！我都不想出门了。|可不是嘛|你看你|这样一来|话说回来|Exactly: 可不是嘛.
+Q: 我们改用铁路运输，____，成本就降下来了。|这样一来|不瞒你说|你看你|可不是嘛|As a result: 这样一来.
+Q: 他有错，不过____，你的态度也不好。|话又说回来|可不是嘛|这样一来|综上所述|But then again: 话说回来.
+Q: ____，就算失败了，我们也没什么损失。|退一步说|你看你|可不是嘛|这样一来|Even granting that: 退一步说.
+F: 说真的，这个价格很合理。|真的说，这个价格很合理。|说的真，这个价格很合理。|The fixed phrase is 说真的.
+# g115|7|莫过于, 不亚于, 仅次于, 别提多…了, …得要命|莫过于, 不亚于, 仅次于, 别提多…了, …得要命|最…的莫过于…; 不亚于 + B; 仅次于 + B; 别提 (有) 多 + adjective + 了
+E: 莫过于 = nothing is more… than. 不亚于 = no less than. 仅次于 = second only to. 别提有多高兴了 = you can't imagine how happy. …得要命 = terribly. 到这个地步 = to this point.
+V: 莫过于 = không gì bằng. 不亚于 = không kém. 仅次于 = chỉ sau. 别提有多高兴了 = vui khỏi phải nói. …得要命 = kinh khủng. 到这个地步 = đến nước này.
+X: 最让人遗憾的，莫过于错过了机会。|Nothing is more regrettable than a missed chance.|Đáng tiếc nhất không gì bằng lỡ cơ hội.
+X: 这家小厂的技术不亚于大公司。|This small factory's technology is no less than a big company's.|Kỹ thuật nhà máy nhỏ này không kém công ty lớn.
+X: 接到录取通知，她别提有多高兴了。|You can't imagine how happy she was with the offer.|Nhận giấy báo, cô ấy vui khỏi phải nói.
+Q: 他的成绩在全班____班长，排第二。|仅次于|莫过于|不亚于|高于|Second only to: 仅次于.
+Q: 对父母来说，最大的幸福____孩子健康。|莫过于|仅次于|不亚于|别提|Nothing more than: 莫过于.
+Q: 昨晚牙疼得____。|要命|地步|莫过于|多了|…得要命 = terribly.
+Q: 事情已经到了这个____，后悔也没用。|地步|要命|步骤|脚步|To this point: 到…地步.
+F: 那里的风景别提多美了。|那里的风景别提美多了。|别提那里的风景美了多。|别提 + 多 + adjective + 了.
+# g116|7|动不动就, 看个够, 没什么好说的, 有什么看头儿|动不动就, 看个够, 没什么好说的, 有什么看头儿|动不动就 + verb; verb + 个 + result; 没什么好 + verb + 的; 看在…的面子上
+E: 动不动就 = at the slightest thing. Verb + 个够 / 个不停 = do it fully or nonstop. 没什么好说的 = there's nothing to say. 有什么看头儿 = what's worth seeing? 看在…的面子上 = for someone's sake.
+V: 动不动就 = hơi tí là. Động từ + 个够 / 个不停 = cho thỏa, không ngừng. 没什么好说的 = chẳng có gì để nói. 有什么看头儿 = có gì đáng xem? 看在…的面子上 = nể mặt.
+X: 他动不动就发脾气。|He loses his temper at the slightest thing.|Anh ấy hơi tí là nổi cáu.
+X: 事实很清楚，没什么好争的。|The facts are clear; there's nothing to argue about.|Sự thật rõ ràng, chẳng có gì phải cãi.
+X: 看在老朋友的面子上，我再便宜你一百块。|For an old friend's sake, I'll take off another hundred.|Nể tình bạn cũ, tôi bớt cho bạn 100 tệ nữa.
+Q: 孩子们高兴得说____不停。|个|得|了|着|Verb + 个不停.
+Q: 她____就哭，真让人没办法。|动不动|动一动|不动|动着|At the slightest thing: 动不动就.
+Q: 这种电影有什么看____？|头儿|个|子|法|What's worth seeing: 有什么看头儿.
+Q: 看在孩子的____上，你们别吵了。|面子|地步|头儿|脸色|For the child's sake: 看在…的面子上.
+F: 今天我们要吃个够。|今天我们要吃够个。|今天我们要个吃够。|个 sits between the verb and the result.
+# g117|7|视…而定, 谈何, 何至于, 因…而…, 无非…罢了|视…而定, 谈何, 何至于, 因…而…, 无非…罢了|视 + factor + 而定; 谈何 + verb; 何至于 + result; 因 + cause + 而 + result
+E: 视…而定 = depends on. 谈何容易 = easier said than done. 何至于 = it wouldn't come to this. 因 A 而 B = B because of A. 无非是…罢了 = it's only.
+V: 视…而定 = tùy vào. 谈何容易 = nói thì dễ. 何至于 = đâu đến nỗi. 因 A 而 B = B vì A. 无非是…罢了 = chẳng qua là… mà thôi.
+X: 交货时间视订单数量而定。|Delivery time depends on the order quantity.|Thời gian giao tùy số lượng đơn.
+X: 白手起家谈何容易！|Starting from nothing is easier said than done!|Tay trắng làm nên đâu có dễ!
+X: 比赛因大雨而取消。|The match was cancelled because of heavy rain.|Trận đấu bị hủy vì mưa lớn.
+Q: 价格____市场行情而定。|视|因|对|何|Depends on: 视…而定.
+Q: 早点儿准备的话，____这么忙？|何至于|谈何|视|因而|It wouldn't come to this: 何至于.
+Q: 一年之内收回投资，____容易！|谈何|何至于|因何而|视何|Easier said than done: 谈何容易.
+Q: 许多人因压力过大____失眠。|而|视|何|罢|因…而….
+F: 他因工作出色而获奖。|他而工作出色因获奖。|他因获奖而工作出色了因。|Cause after 因, result after 而.
+# g118|7|在…之余, 值此…之际, 向…致以|在…之余, 值此…之际, 向…致以|(在) + work + 之余; 值此 + occasion + 之际; 向 + people + 致以 + greeting
+E: 之余 = in the time left after. 值此…之际 opens a formal speech = on the occasion of. 向…致以 = extend (thanks, greetings) to. 想客户之所想 = think what the client thinks.
+V: 之余 = lúc rảnh ngoài. 值此…之际 mở đầu diễn văn = nhân dịp. 向…致以 = gửi tới (lời chào, cảm ơn). 想客户之所想 = nghĩ điều khách nghĩ.
+X: 工作之余，他坚持学习中文。|Outside work, he keeps up his Chinese.|Ngoài giờ làm, anh ấy kiên trì học tiếng Trung.
+X: 值此新春佳节来临之际，祝各位客户生意兴隆。|On the occasion of the New Year, we wish all our clients thriving business.|Nhân dịp năm mới, chúc quý khách làm ăn phát đạt.
+X: 我谨代表公司向大家致以诚挚的感谢。|On behalf of the company, I extend sincere thanks to you all.|Tôi thay mặt công ty gửi lời cảm ơn chân thành.
+Q: 高兴之____，他也有些担心。|余|际|所|以|之余 = beyond, after.
+Q: 值此公司成立十周年之____，我们举行了庆祝活动。|际|余|所|而|值此…之际.
+Q: 我们向奋斗在一线的员工____崇高的敬意。|致以|予以了|给以致|视为|向…致以….
+Q: 我们要想客户之____想，急客户之所急。|所|际|余|而|想…之所想.
+F: 向您致以亲切的问候。|致以亲切的问候向您。|向您致亲切的问候以。|向 + person + 致以 + noun.
+# g119|7|Comparing with 于 and 过: 高于, 难于, 胜过|So sánh với 于 và 过: 高于, 难于, 胜过|A + adjective + 于 / 过 + B
+E: In written Chinese you can compare with adjective + 于: 高于 = higher than, 低于 = lower than, 大于, 少于, 优于. 胜过, 强过 = better than. Don't add 比.
+V: Văn viết so sánh bằng tính từ + 于: 高于 = cao hơn, 低于 = thấp hơn, 大于, 少于, 优于. 胜过, 强过 = hơn. Không thêm 比.
+X: 实际产量高于预期。|Actual output is higher than expected.|Sản lượng thực tế cao hơn dự kiến.
+X: 报名人数不得少于二十人。|The number of applicants must be no fewer than twenty.|Số người đăng ký không dưới hai mươi.
+X: 行动胜过千言万语。|Actions are worth more than a thousand words.|Hành động hơn ngàn lời nói.
+Q: 今年的利润低____去年。|于|过了|比|到|低于 = lower than.
+Q: 我们的服务优____同行。|于|比|过着|上|优于 = better than.
+Q: 每箱重量不得大____二十五公斤。|于|比|多|过到|大于 = more than.
+Q: 真诚的关心胜____昂贵的礼物。|过|比|了|到|胜过 = worth more than.
+F: 质量远重于数量。|质量远比重于数量。|质量于数量远重。|Adjective + 于 + B, without 比.
+# g120|7|一来…二来…, 所谓…就是…, 或…或…|一来…二来…, 所谓…就是…, 或…或…|一来 A，二来 B; 一则 A，二则 B; 所谓 X，就是 Y; 或 A 或 B
+E: 一来…二来… (spoken) and 一则…二则… (written) list reasons. 所谓 X，就是 Y explains a term. 或 A，或 B = some… some…, either… or….
+V: 一来…二来… (khẩu ngữ), 一则…二则… (văn viết) liệt kê lý do. 所谓 X，就是 Y giải thích thuật ngữ. 或 A，或 B = hoặc… hoặc….
+X: 我选这家供应商，一来价格合理，二来交货准时。|I chose this supplier first because the price is fair and second because they deliver on time.|Tôi chọn nhà cung cấp này, một là giá hợp lý, hai là giao đúng hẹn.
+X: 所谓“零库存”，就是尽量减少仓库里的存货。|"Zero inventory" means keeping stock in the warehouse as low as possible.|"Tồn kho bằng 0" nghĩa là giảm tối đa hàng trong kho.
+X: 周末人们或逛街，或在家休息。|At weekends people either shop or rest at home.|Cuối tuần người ta hoặc đi phố hoặc nghỉ ở nhà.
+Q: 我去上海，一来看朋友，____了解市场。|二来|再来|后来|从来|一来…二来….
+Q: ____“双赢”，就是双方都能得到好处。|所谓|可谓|无非|或是|Explaining a term: 所谓.
+Q: 每个人____多____少都会遇到挫折。|或，或|一，二|所，所|来，来|或多或少 = more or less.
+Q: 他不去，一则路远，____身体不好。|二则|二来是则|或则|否则|一则…二则….
+F: 所谓“加班”，就是在规定时间以外工作。|加班的所谓，就是在规定时间以外工作。|所谓就是“加班”，在规定时间以外工作。|所谓 + term，就是 + meaning.
+# g121|7|Making choices: 宁可…也不…, 与其…不如…|Lựa chọn: 宁可…也不…, 与其…不如…|宁可 / 宁愿 A，也不 B; 与其 A，不如 B; 与其 A，宁可 B
+E: 宁可 A，也不 B = would rather A than B (you choose A). 与其 A，不如 B = rather than A, better B (you choose B). 宁可 A，也要 B = do A in order to get B.
+V: 宁可 A，也不 B = thà A chứ không B (chọn A). 与其 A，不如 B = thay vì A, chi bằng B (chọn B). 宁可 A，也要 B = thà A cũng phải B.
+X: 我宁可少赚一点儿，也不卖假货。|I'd rather earn less than sell fakes.|Tôi thà lãi ít chứ không bán hàng giả.
+X: 与其在这儿等，不如先去仓库看看。|Rather than wait here, we'd better go and look at the warehouse.|Thay vì đợi ở đây, chi bằng ra kho xem.
+X: 他宁可不睡觉，也要把方案做完。|He'd go without sleep to finish the plan.|Anh ấy thà không ngủ cũng phải làm xong phương án.
+Q: 与其抱怨，____想办法解决。|不如|也不|宁可是不|才|与其…不如….
+Q: 她____走路，也不坐他的车。|宁可|与其|不如|即便是|宁可…也不….
+Q: 我宁愿现在辛苦，____不愿将来后悔。|也|就|才|而是|宁愿…也不….
+Q: ____花钱修，不如买新的。|与其|宁可|宁愿|哪怕|The option you reject: 与其.
+F: 与其求人，不如求己。|宁可求人，不如求己。|与其求人，也不求己。|与其 pairs with 不如.
+# g122|7|X是X, 别看, 虽说: agreeing, then turning|X是X, 别看, 虽说: đồng ý rồi chuyển ý|X 是 X，不过…; 别看 A，(却) B; 虽说 A，但 / 可 B
+E: 好是好，不过… = it is good, but…. 别看 A = don't be misled by A. 虽说 = although it's true that. All admit one thing and then make the main point.
+V: 好是好，不过… = tốt thì tốt nhưng…. 别看 A = đừng thấy A mà. 虽说 = tuy nói là. Đều thừa nhận một điều rồi nêu ý chính.
+X: 这台机器好是好，就是太贵了。|This machine is good all right, but it's too expensive.|Máy này tốt thì tốt, chỉ là đắt quá.
+X: 别看他年纪小，经验却很丰富。|Don't be fooled by his age; he's very experienced.|Đừng thấy anh ấy trẻ, kinh nghiệm lại dày.
+X: 虽说合同签了，但细节还要再谈。|Although the contract is signed, the details still need talks.|Tuy đã ký hợp đồng nhưng chi tiết còn phải bàn.
+Q: 衣服漂亮____漂亮，可是不适合我。|是|归是|就|也|X是X，可是….
+Q: ____这家店小，生意可好了。|别看|别提|虽然说是|难怪|Don't be misled: 别看.
+Q: ____是周末，路上还是很堵。|虽说|别提|与其|宁可|Although: 虽说.
+Q: 去是可以____，不过得早点儿回来。|去|来|到|走了|V是可以V，不过….
+F: 他认识是认识，但不太熟。|他是认识认识，但不太熟。|他认识是，但不太熟认识。|Repeat the word around 是.
+# g123|7|Conditions: 无论…与否, 凡…均…, 倘使, 纵使…也…|Điều kiện: 无论…与否, 凡…均…, 假使, 纵使…也…|无论 + verb + 与否，都…; 凡…者，均…; 假使…; 幸亏…，否则…; 纵使…，也…
+E: 无论同意与否 = whether they agree or not. 凡…者，均… = all those who… (rules). 假使, 假若 = if. 纵使, 纵然 = even if. 幸亏…，否则… = luckily…, otherwise….
+V: 无论同意与否 = bất kể đồng ý hay không. 凡…者，均… = phàm ai… đều (quy định). 假使, 假若 = giả như. 纵使, 纵然 = dẫu cho. 幸亏…，否则… = may mà…, nếu không….
+X: 无论成功与否，这次尝试都很有意义。|Whether it succeeds or not, the attempt is worthwhile.|Dù thành công hay không, lần thử này đều có ý nghĩa.
+X: 凡年满十八周岁者，均可报名。|Anyone aged eighteen or over may apply.|Người đủ 18 tuổi đều có thể đăng ký.
+X: 纵使困难重重，我们也不会退缩。|Even if there are many difficulties, we won't draw back.|Dẫu muôn vàn khó khăn, ta cũng không lùi bước.
+Q: 无论客户接受____，我们都要如实说明。|与否|也否|是否则|还是|Whether or not: …与否.
+Q: ____违反规定者，均须承担责任。|凡|纵|幸|即|All those who: 凡…者，均….
+Q: ____发现得早，否则后果不堪设想。|幸亏|纵使|假使|凡是|Luckily… otherwise: 幸亏…否则.
+Q: ____他亲自来求我，我也不会答应。|纵使|幸亏|无论|凡是|Even if: 纵使…也.
+F: 假使没有你的帮助，我不可能成功。|假使没有你的帮助，否则我不可能成功。|没有假使你的帮助，我不可能成功。|假使 opens the condition and doesn't go with 否则.
+# g124|7|故, 以至于, 尚且…何况…, 更不用说|故, 以至于, 尚且…何况…, 更不用说|(因) A，故 B; A，以至于 B; A 尚且…，何况 B; 连 A 都…，更不用说 B
+E: 故 = therefore (written). 以至于 = so much that. A尚且…，何况B = even A…, let alone B. 更不用说 = to say nothing of. …不说，还… = not only…, but also….
+V: 故 = vì thế (văn viết). 以至于 = đến mức. A尚且…，何况B = A còn…, huống hồ B. 更不用说 = khỏi phải nói. …不说，还… = đã… lại còn….
+X: 因台风影响，故航班推迟。|Because of the typhoon, flights are delayed.|Vì ảnh hưởng của bão nên chuyến bay hoãn.
+X: 他工作太投入，以至于忘了吃饭。|He was so absorbed in work that he forgot to eat.|Anh ấy mải làm đến quên ăn.
+X: 大公司尚且感到压力，何况我们这样的小企业。|Even big firms feel the pressure, let alone small ones like ours.|Công ty lớn còn thấy áp lực, huống hồ doanh nghiệp nhỏ như ta.
+Q: 他连汉字都不认识，____写文章了。|更不用说|以至于|尚且|故而是|To say nothing of: 更不用说.
+Q: 声音太小，____后面的人都听不见。|以至于|何况|尚且|别说|So much that: 以至于.
+Q: 老师尚且不会，____学生呢？|何况|以至于|故|更是说|尚且…何况….
+Q: 坐飞机贵____，还不一定准点。|不说|别说|何况|尚且|…不说，还….
+F: 别说一百块，就是十块我也没有。|别说十块，就是一百块我也没有。|就是十块别说，一百块我也没有。|The smaller, more basic thing comes after 就是.
+# g125|7|为…起见, 以…, 非得…才…, 任…也…|为…起见, 以…, 非得…才…, 任…也…|为 (了) + purpose + 起见，…; …，以 + purpose; 非得 A 才 B; 任 + clause，也…
+E: 为安全起见 = for safety's sake. …，以 + verb = in order to (written). 非得…才 = only by… will. 任你怎么说，也… = no matter what you say.
+V: 为安全起见 = để cho an toàn. …，以 + động từ = nhằm (văn viết). 非得…才 = phải… mới. 任你怎么说，也… = mặc bạn nói thế nào cũng….
+X: 为安全起见，请戴好安全帽。|For safety's sake, please wear your helmet.|Để an toàn, xin đội mũ bảo hộ.
+X: 公司引进了新设备，以提高生产效率。|The company brought in new equipment to raise efficiency.|Công ty nhập thiết bị mới nhằm nâng hiệu suất.
+X: 这件事非得经理签字才行。|This can only go ahead with the manager's signature.|Việc này phải có quản lý ký mới được.
+Q: 为方便客户____，我们延长了营业时间。|起见|之际|而定|以来|为…起见.
+Q: 请尽快回复，____便我们安排生产。|以|为|因|任|以便 / 以 + purpose.
+Q: 他这个人，非得吃了亏____肯听劝。|才|就|也|都|非得…才….
+Q: ____别人怎么劝，他也不听。|任|为|以|非|No matter: 任…也….
+F: 我们应增加投入，以改善服务质量。|我们应以增加投入，改善服务质量为。|以我们应增加投入，改善服务质量起见。|以 starts the purpose clause.
+# g126|7|Reading long sentences with several links|Đọc câu dài nhiều tầng|由于 A，再加上 B，因此 C，但只要 D，就 E
+E: Long sentences have layers. First find the big joint (often 但, 因此, 而), then read each half on its own. Look at the pairs: 虽然…但…, 只要…就…, 不仅…而且….
+V: Câu dài có nhiều tầng. Trước hết tìm chỗ nối lớn (thường 但, 因此, 而), rồi đọc từng nửa. Chú ý các cặp: 虽然…但…, 只要…就…, 不仅…而且….
+X: 虽然原料价格上涨，加之运费提高，但只要我们优化流程，就能保持利润。|Although raw materials cost more and freight has risen, we can keep our profit as long as we improve the process.|Tuy nguyên liệu tăng giá, cộng cước tăng, nhưng chỉ cần tối ưu quy trình là giữ được lợi nhuận.
+X: 他不仅按时完成了任务，而且提出了改进建议，因此受到了表扬。|He not only finished on time but also suggested improvements, so he was praised.|Anh ấy không chỉ hoàn thành đúng hạn mà còn đề xuất cải tiến nên được khen.
+X: 如果对方不同意降价，那么我们要么减少数量，要么更换供应商。|If they won't lower the price, we must either cut the quantity or change supplier.|Nếu bên kia không giảm giá thì ta hoặc giảm số lượng hoặc đổi nhà cung cấp.
+Q: 尽管天气恶劣，且道路受阻，____救援队仍按时到达。|但|因此|于是|从而|The big joint after 尽管: 但.
+Q: 只要大家齐心，即使困难再大，____能克服。|也|才|却|则|即使 pairs with 也.
+Q: 因为资金不足，____项目没有停止，而是缩小了规模。|但|所以|从而|因此|The next part goes against the reason: 但.
+Q: 他既懂技术，又会管理，____被任命为厂长。|因此|但是|否则|反而|Result of both points: 因此.
+F: 只有提高质量，才能赢得客户，进而扩大市场。|只有提高质量，就能赢得客户，进而扩大市场。|只要提高质量，才能赢得客户，进而扩大市场。|只有 pairs with 才, 只要 with 就.
+# g127|7|Linking sentences into a text|Nối câu thành đoạn văn|首先…其次…最后…; 与此同时; 相比之下; 至于…; 由此可见
+E: Order by time (起初…后来…最终…), place (左边…对面…), or logic (原因→结果). Change topic with 至于 or 说到. Once the subject is clear, drop it: Chinese texts leave out repeated subjects.
+V: Sắp xếp theo thời gian (起初…后来…最终…), không gian (左边…对面…) hoặc logic (nguyên nhân → kết quả). Đổi chủ đề bằng 至于, 说到. Khi chủ ngữ đã rõ thì lược bỏ, tiếng Trung không lặp chủ ngữ.
+X: 起初，公司只有五个人；后来业务不断扩大，最终成为行业领先者。|At first the company had five people; then it grew and finally led the industry.|Ban đầu công ty chỉ năm người; sau mở rộng dần, cuối cùng dẫn đầu ngành.
+X: 南方多雨，相比之下，北方则较为干燥。|The south is rainy; by comparison, the north is rather dry.|Miền Nam mưa nhiều, so ra miền Bắc khô hơn.
+X: 产品方面没有问题。至于包装，还需要改进。|The product is fine. As for the packaging, it still needs work.|Sản phẩm không vấn đề. Còn bao bì thì cần cải tiến.
+Q: 线上销售增长了三成，____，实体店的客流却在减少。|与此同时|由此可见|首先|至于|At the same time: 与此同时.
+Q: 首先要调查市场，____要制定计划，最后才是投入生产。|其次|然而|起初|反之|首先…其次…最后….
+Q: 十次试验九次成功，____，这个方法是有效的。|由此可见|与此同时|至于|相比之下|Drawing a conclusion: 由此可见.
+Q: 质量已经谈妥了。____价格，明天再谈。|至于|由于|鉴于|基于|Changing topic: 至于.
+F: 他走进办公室，打开电脑，开始写报告。|他走进办公室，他打开电脑，他开始写报告。|走进办公室他，打开电脑，开始写报告。|Drop the subject once it's clear.
