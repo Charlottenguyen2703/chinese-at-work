@@ -1,0 +1,238 @@
+你好！|Hello!|Xin chào!
+老师，您好！|Hello, teacher!|Em chào thầy ạ!
+谢谢你们！|Thank you all!|Cảm ơn các bạn!
+不客气，再见！|You're welcome. Goodbye!|Không có gì, tạm biệt!
+对不起，我来晚了。|Sorry, I'm late.|Xin lỗi, tôi đến muộn.
+没关系，我们还有时间。|It's OK, we still have time.|Không sao, chúng ta vẫn còn thời gian.
+没事，我很好。|It's nothing. I'm fine.|Không sao đâu, tôi ổn.
+我很好，你呢？|I'm fine. And you?|Tôi khỏe, còn bạn?
+老师再见，明天见！|Goodbye, teacher. See you tomorrow!|Em chào thầy, mai gặp lại ạ!
+你叫什么名字？|What's your name?|Bạn tên là gì?
+我叫小月，他叫小明。|My name is Xiaoyue and his is Xiaoming.|Tôi tên là Tiểu Nguyệt, anh ấy tên là Tiểu Minh.
+他是我们的老师吗？|Is he our teacher?|Thầy ấy là giáo viên của chúng ta à?
+她不是学生，是老师。|She is not a student. She's a teacher.|Cô ấy không phải học sinh mà là giáo viên.
+他是谁？|Who is he?|Anh ấy là ai?
+认识你很高兴。|Nice to meet you.|Rất vui được làm quen với bạn.
+我也很高兴认识您。|I'm glad to meet you too.|Tôi cũng rất vui được gặp anh.
+你认识她吗？|Do you know her?|Bạn có quen cô ấy không?
+我不认识那个人。|I don't know that person.|Tôi không quen người đó.
+你是哪国人？|What nationality are you?|Bạn là người nước nào?
+我是越南人，他是中国人。|I'm Vietnamese and he's Chinese.|Tôi là người Việt Nam, anh ấy là người Trung Quốc.
+她们都是我的同学。|They are all my classmates.|Các bạn ấy đều là bạn học của tôi.
+我和朋友学习汉语。|My friend and I study Chinese.|Tôi và bạn tôi học tiếng Trung.
+你们是大学生吗？|Are you university students?|Các bạn là sinh viên đại học à?
+他们的中文非常好。|Their Chinese is very good.|Tiếng Trung của họ rất tốt.
+这是我的中国朋友。|This is my Chinese friend.|Đây là bạn người Trung Quốc của tôi.
+中国很大，人也很多。|China is big and has a lot of people.|Trung Quốc rất rộng, người cũng rất đông.
+我今年二十岁。|I'm twenty this year.|Năm nay tôi hai mươi tuổi.
+你女儿几岁了？|How old is your daughter?|Con gái bạn mấy tuổi rồi?
+我们 学校 有 八 百 个 学生。|Our school has 800 students.|Trường chúng tôi có 800 học sinh.
+我的房间是三零七号。|My room is number 307.|Phòng của tôi là phòng số 307.
+你们公司有多少人？|How many people are there in your company?|Công ty bạn có bao nhiêu người?
+他有两个儿子。|He has two sons.|Anh ấy có hai con trai.
+六个包子九块钱。|Six steamed buns cost nine yuan.|Sáu cái bánh bao giá chín tệ.
+这本书五十块钱。|This book is fifty yuan.|Quyển sách này 50 tệ.
+今天来了很多人。|A lot of people came today.|Hôm nay có rất nhiều người đến.
+一个星期有七天。|There are seven days in a week.|Một tuần có bảy ngày.
+你家有几口人？|How many people are in your family?|Nhà bạn có mấy người?
+我 家 有 四 口 人。|There are four people in my family.|Nhà tôi có bốn người.
+我有一个哥哥和一个妹妹。|I have an older brother and a younger sister.|Tôi có một anh trai và một em gái.
+我 没有 弟弟，只 有 一 个 姐姐。|I don't have a younger brother, only an older sister.|Tôi không có em trai, chỉ có một chị gái.
+爸爸和妈妈都很忙。|Dad and Mum are both busy.|Bố và mẹ đều rất bận.
+我爱我的家人。|I love my family.|Tôi yêu gia đình mình.
+这是你妹妹吗？真漂亮！|Is this your younger sister? She's so pretty!|Đây là em gái bạn à? Xinh thật!
+我弟弟是小学生。|My younger brother is a primary school pupil.|Em trai tôi là học sinh tiểu học.
+今天是几月几号？|What's the date today?|Hôm nay là ngày mấy tháng mấy?
+今天是十二月二十五日。|Today is 25 December.|Hôm nay là ngày 25 tháng 12.
+明天星期几？|What day is it tomorrow?|Mai là thứ mấy?
+昨天是星期天。|Yesterday was Sunday.|Hôm qua là Chủ nhật.
+星期日我们不上班。|We don't work on Sundays.|Chủ nhật chúng tôi không đi làm.
+我去年去中国了。|I went to China last year.|Năm ngoái tôi đã đi Trung Quốc.
+明年我想去中国学习。|Next year I want to go to China to study.|Sang năm tôi muốn sang Trung Quốc học.
+哥哥今年二十五岁。|My older brother is twenty-five this year.|Anh trai tôi năm nay hai mươi lăm tuổi.
+一年有十二个月。|A year has twelve months.|Một năm có mười hai tháng.
+现在 几 点？|What time is it now?|Bây giờ là mấy giờ?
+现在八点半。|It's half past eight.|Bây giờ là tám rưỡi.
+我 早上 六 点 起床。|I get up at six in the morning.|Tôi dậy lúc 6 giờ sáng.
+她晚上十一点睡觉。|She goes to bed at eleven at night.|Cô ấy đi ngủ lúc 11 giờ đêm.
+还有十分钟上课。|Class starts in ten minutes.|Còn mười phút nữa là vào học.
+我下午学习两个小时。|I study for two hours in the afternoon.|Buổi chiều tôi học hai tiếng.
+现在 九 点 二十 分。|It's 9:20.|Bây giờ là 9 giờ 20 phút.
+上午他在公司工作。|He works at the company in the morning.|Buổi sáng anh ấy làm việc ở công ty.
+中午我们去饭店吃饭。|At noon we go to a restaurant to eat.|Buổi trưa chúng tôi đi ăn ở nhà hàng.
+昨天我睡了五个小时。|I slept for five hours last night.|Hôm qua tôi ngủ năm tiếng.
+现在还早，再坐一下吧。|It's still early. Stay a little longer.|Vẫn còn sớm, ngồi thêm chút nữa đi.
+太晚了，我要回家了。|It's late. I have to go home.|Muộn quá rồi, tôi phải về nhà đây.
+这是什么？|What's this?|Đây là cái gì?
+那是我的手机。|That's my phone.|Kia là điện thoại của tôi.
+这个杯子是谁的？|Whose cup is this?|Cái cốc này của ai?
+你要哪个杯子？|Which cup do you want?|Bạn muốn cái cốc nào?
+这些书都是中文书。|These are all Chinese books.|Những quyển sách này đều là sách tiếng Trung.
+那些东西是小王的。|Those things are Xiao Wang's.|Những đồ kia là của Tiểu Vương.
+哪些书是你的？|Which books are yours?|Những quyển sách nào là của bạn?
+桌子上有三本书。|There are three books on the table.|Trên bàn có ba quyển sách.
+这些椅子是新的。|These chairs are new.|Mấy cái ghế này mới.
+我去商店买些东西。|I'm going to the shop to buy some things.|Tôi ra cửa hàng mua ít đồ.
+我有一些问题想问老师。|I have some questions to ask the teacher.|Tôi có vài câu muốn hỏi thầy cô.
+你想吃什么？|What do you want to eat?|Bạn muốn ăn gì?
+我想吃饺子和包子。|I'd like dumplings and steamed buns.|Tôi muốn ăn sủi cảo và bánh bao.
+我要一杯牛奶和一个面包。|I'd like a glass of milk and a bread roll.|Cho tôi một cốc sữa và một cái bánh mì.
+妈妈做的面条儿很好吃。|The noodles Mum makes are delicious.|Mì mẹ nấu rất ngon.
+我们喝茶吧。|Let's have some tea.|Mình uống trà đi.
+请给我一杯水。|Please give me a glass of water.|Cho tôi xin một cốc nước.
+早上我吃两个鸡蛋。|I eat two eggs in the morning.|Buổi sáng tôi ăn hai quả trứng.
+他不吃米饭，吃面条儿。|He doesn't eat rice. He eats noodles.|Anh ấy không ăn cơm, ăn mì.
+你 吃 饭 了 吗？|Have you eaten?|Bạn ăn cơm chưa?
+中国菜很好吃。|Chinese food is delicious.|Món Trung Quốc rất ngon.
+这个多少钱？|How much is this?|Cái này bao nhiêu tiền?
+苹果八块钱，太贵了！|The apples are eight yuan. Too expensive!|Táo tám tệ, đắt quá!
+便宜一点儿吧。|Make it a bit cheaper, please.|Rẻ hơn một chút đi.
+这 件 衣服 一 百 二十 元。|This piece of clothing is 120 yuan.|Cái áo này 120 tệ.
+这个手机两千块钱。|This phone is 2,000 yuan.|Chiếc điện thoại này 2.000 tệ.
+妈妈去超市买水果了。|Mum has gone to the supermarket to buy fruit.|Mẹ đi siêu thị mua hoa quả rồi.
+给你钱，谢谢！|Here's the money. Thank you!|Gửi bạn tiền, cảm ơn!
+你在哪儿？|Where are you?|Bạn ở đâu?
+我在这儿，他在那儿。|I'm here, and he's over there.|Tôi ở đây, anh ấy ở đằng kia.
+请问，医院在哪里？|Excuse me, where is the hospital?|Xin hỏi, bệnh viện ở đâu ạ?
+书店在学校里。|The bookshop is inside the school.|Hiệu sách ở trong trường.
+这里有一个大超市。|There's a big supermarket here.|Ở đây có một siêu thị lớn.
+那里的商店很多。|There are many shops there.|Ở đó có nhiều cửa hàng.
+这个饭店的菜不贵。|The food at this restaurant is not expensive.|Món ăn ở nhà hàng này không đắt.
+那个店卖水果。|That shop sells fruit.|Cửa hàng đó bán hoa quả.
+手机在桌子上。|The phone is on the table.|Điện thoại ở trên bàn.
+猫在椅子下。|The cat is under the chair.|Con mèo ở dưới ghế.
+房间 里 有 人 吗？|Is there anyone in the room?|Trong phòng có ai không?
+医院前有很多车。|There are many cars in front of the hospital.|Trước bệnh viện có rất nhiều xe.
+学校后有一个书店。|There is a bookshop behind the school.|Sau trường có một hiệu sách.
+外边很冷。|It's cold outside.|Bên ngoài lạnh lắm.
+它是我的狗。|It's my dog.|Nó là con chó của tôi.
+这两只猫很小，它们是我姐姐的。|These two cats are small. They belong to my older sister.|Hai con mèo này nhỏ, chúng là của chị gái tôi.
+请来这边坐。|Please come and sit over here.|Mời sang bên này ngồi.
+那边的人是谁？|Who are the people over there?|Người bên kia là ai?
+你怎么去学校？|How do you get to school?|Bạn đến trường bằng gì?
+我坐出租车去。|I go by taxi.|Tôi đi taxi.
+他开车上班。|He drives to work.|Anh ấy lái xe đi làm.
+我们坐火车去北京吧。|Let's go to Beijing by train.|Mình đi Bắc Kinh bằng tàu hỏa đi.
+飞机几点到？|What time does the plane arrive?|Mấy giờ máy bay đến?
+你 什么 时候 回 家？|When are you going home?|Khi nào bạn về nhà?
+她明天来我家。|She's coming to my home tomorrow.|Mai cô ấy đến nhà tôi.
+他开的是爸爸的车。|He's driving his dad's car.|Anh ấy đang lái xe của bố.
+你做什么工作？|What do you do for a living?|Bạn làm nghề gì?
+我在一家大公司工作。|I work at a big company.|Tôi làm ở một công ty lớn.
+姐姐九点上班，六点下班。|My older sister starts work at nine and finishes at six.|Chị tôi vào làm lúc 9 giờ, tan làm lúc 6 giờ.
+妹妹在上中学，是中学生。|My younger sister is at secondary school.|Em gái tôi đang học trung học.
+我哥哥是大学生。|My older brother is a university student.|Anh trai tôi là sinh viên.
+他在大学学习中文。|He studies Chinese at university.|Anh ấy học tiếng Trung ở đại học.
+我们的小学不大。|Our primary school is not big.|Trường tiểu học của chúng tôi không lớn.
+小学生下午四点下课。|Primary school pupils finish class at four.|Học sinh tiểu học tan học lúc 4 giờ chiều.
+我们几点上课？|What time is our class?|Mấy giờ chúng ta vào học?
+下课 了，我们 回 家 吧。|Class is over. Let's go home.|Tan học rồi, mình về nhà đi.
+今天下午没有课。|There's no class this afternoon.|Chiều nay không có tiết.
+我会写汉字。|I can write Chinese characters.|Tôi biết viết chữ Hán.
+这个字怎么读？|How do you read this character?|Chữ này đọc thế nào?
+孩子六岁上学。|Children start school at six.|Trẻ em 6 tuổi đi học.
+爸爸喜欢读书。|Dad likes reading.|Bố thích đọc sách.
+老师说，我们听。|The teacher speaks and we listen.|Thầy nói, chúng tôi nghe.
+请看这个字。|Please look at this character.|Mời nhìn chữ này.
+你能来吗？|Can you come?|Bạn đến được không?
+我可以坐这儿吗？|May I sit here?|Tôi ngồi đây được không?
+请问，现在几点了？|Excuse me, what time is it?|Cho hỏi mấy giờ rồi ạ?
+我想问您一个问题。|I'd like to ask you a question.|Em muốn hỏi thầy một câu ạ.
+我不知道他住在哪儿。|I don't know where he lives.|Tôi không biết anh ấy sống ở đâu.
+请 您 再 说 一下。|Please say that again.|Xin nói lại một lần nữa ạ.
+你听见了吗？有人在唱歌。|Did you hear that? Someone is singing.|Bạn nghe thấy không? Có người đang hát.
+我看见你哥哥了。|I saw your older brother.|Tôi nhìn thấy anh trai bạn rồi.
+上课的时候不要说话。|Don't talk during class.|Trong giờ học đừng nói chuyện.
+喂，你好，请问王老师在吗？|Hello, is Teacher Wang there, please?|A lô, xin chào, cho hỏi thầy Vương có ở đó không ạ?
+我正在打电话。|I'm on the phone.|Tôi đang gọi điện thoại.
+我在找我的书。|I'm looking for my book.|Tôi đang tìm sách của tôi.
+你今天忙吗？|Are you busy today?|Hôm nay bạn có bận không?
+你找我有什么事？|What did you want to see me about?|Bạn tìm tôi có việc gì?
+我们几点见？|What time shall we meet?|Mấy giờ chúng ta gặp nhau?
+我明天有时间。|I have time tomorrow.|Mai tôi có thời gian.
+你在做什么呢？|What are you doing?|Bạn đang làm gì thế?
+这是我家的电话。|This is my home phone number.|Đây là số điện thoại nhà tôi.
+今天天气怎么样？|What's the weather like today?|Hôm nay thời tiết thế nào?
+今天非常热。|It's very hot today.|Hôm nay rất nóng.
+外边下雨了。|It's raining outside.|Bên ngoài mưa rồi.
+昨天的雪真大。|It snowed heavily yesterday.|Hôm qua tuyết rơi nhiều thật.
+今天有点儿冷。|It's a bit cold today.|Hôm nay hơi lạnh.
+白天热，晚上冷。|It's hot in the day and cold at night.|Ban ngày nóng, ban đêm lạnh.
+这几天的雨太大了。|The rain has been too heavy these days.|Mấy hôm nay mưa to quá.
+你喜欢看电影吗？|Do you like watching films?|Bạn có thích xem phim không?
+我们去电影院看电影吧。|Let's go to the cinema to see a film.|Mình đi rạp xem phim đi.
+她唱的歌很好听。|The songs she sings are lovely.|Bài cô ấy hát rất hay.
+弟弟在玩电脑。|My younger brother is playing on the computer.|Em trai đang nghịch máy tính.
+我觉得这个电影很好看。|I think this film is really good.|Tôi thấy phim này rất hay.
+这里真好玩儿！|This place is so much fun!|Ở đây vui thật!
+晚上我们在家看电视。|In the evening we watch TV at home.|Buổi tối chúng tôi ở nhà xem tivi.
+这件衣服真好看。|This piece of clothing looks really nice.|Cái áo này đẹp thật.
+我想买一件新衣服。|I want to buy something new to wear.|Tôi muốn mua một cái áo mới.
+这件太大了，有小的吗？|This one is too big. Do you have a small one?|Cái này to quá, có cái nhỏ không?
+她今天穿了新衣服。|She is wearing new clothes today.|Hôm nay cô ấy mặc đồ mới.
+这个 店 卖 男 人 的 衣服 吗？|Does this shop sell men's clothes?|Cửa hàng này có bán quần áo nam không?
+那个女的是谁？|Who is that woman?|Người phụ nữ kia là ai?
+我们公司一半是男的，一半是女的。|In our company half are men and half are women.|Công ty tôi một nửa là nam, một nửa là nữ.
+今天来的人很少。|Few people came today.|Hôm nay ít người đến.
+你怎么了？生病了吗？|What's wrong? Are you ill?|Bạn sao thế? Ốm à?
+我的病好了。|I'm well again.|Tôi khỏi ốm rồi.
+我想去医院看病。|I want to go to the hospital to see a doctor.|Tôi muốn đi bệnh viện khám.
+医生说，你要多休息。|The doctor says you need to rest more.|Bác sĩ nói bạn cần nghỉ ngơi nhiều.
+我还没吃早饭。|I haven't had breakfast yet.|Tôi vẫn chưa ăn sáng.
+他住在三零二房间。|He is staying in room 302.|Anh ấy ở phòng 302.
+多喝水对你好。|Drinking more water is good for you.|Uống nhiều nước tốt cho bạn.
+不要喝冷水。|Don't drink cold water.|Đừng uống nước lạnh.
+这 是 我 第 一 天 上班。|This is my first day at work.|Đây là ngày đầu tiên tôi đi làm.
+这个小朋友几岁了？|How old is this child?|Bé này mấy tuổi rồi?
+我儿子五岁，女儿八岁。|My son is five and my daughter is eight.|Con trai tôi 5 tuổi, con gái 8 tuổi.
+他有女朋友了。|He has a girlfriend now.|Anh ấy có bạn gái rồi.
+她的男朋友是医生。|Her boyfriend is a doctor.|Bạn trai cô ấy là bác sĩ.
+王先生，您请坐。|Mr Wang, please have a seat.|Ông Vương, mời ngồi ạ.
+李女士是我们的老师。|Ms Li is our teacher.|Bà Lý là giáo viên của chúng tôi.
+大家好，我是新来的。|Hello everyone, I'm new here.|Chào mọi người, tôi là người mới.
+有的 人 喜欢 猫，有的 人 喜欢 狗。|Some people like cats and some like dogs.|Có người thích mèo, có người thích chó.
+有些字我不认识。|There are some characters I don't know.|Có một số chữ tôi không biết.
+孩子们在外边玩。|The children are playing outside.|Bọn trẻ đang chơi bên ngoài.
+午饭我吃面条儿。|I have noodles for lunch.|Bữa trưa tôi ăn mì.
+谁做晚饭？|Who's making dinner?|Ai nấu bữa tối?
+爸爸会做饭，他做的菜很好吃。|Dad can cook. His dishes are delicious.|Bố biết nấu ăn, món bố nấu rất ngon.
+我可以看一下吗？|May I have a look?|Tôi xem một chút được không?
+你想喝茶吗？|Would you like some tea?|Bạn muốn uống trà không?
+我哥哥在北京工作，他很忙。|My older brother works in Beijing. He's very busy.|Anh trai tôi làm việc ở Bắc Kinh, anh ấy rất bận.
+我和同学都喜欢唱歌。|My classmates and I all like singing.|Tôi và các bạn học đều thích hát.
+你会说汉语吗？|Can you speak Chinese?|Bạn biết nói tiếng Trung không?
+我会说一点儿汉语。|I can speak a little Chinese.|Tôi biết nói một chút tiếng Trung.
+这个 字 我 会 读，不 会 写。|I can read this character but I can't write it.|Chữ này tôi biết đọc, không biết viết.
+昨天下午我去书店买书了。|I went to the bookshop to buy books yesterday afternoon.|Chiều qua tôi đi hiệu sách mua sách.
+我们公司在医院前。|Our company is in front of the hospital.|Công ty tôi ở trước bệnh viện.
+今天晚上你做什么？|What are you doing this evening?|Tối nay bạn làm gì?
+我想在家休息，看看电视。|I want to rest at home and watch some TV.|Tôi muốn ở nhà nghỉ, xem tivi.
+你爸爸在哪儿工作？|Where does your father work?|Bố bạn làm việc ở đâu?
+他在医院工作，是一个医生。|He works at a hospital. He's a doctor.|Bố tôi làm ở bệnh viện, là bác sĩ.
+小狗在桌子下睡觉。|The little dog is sleeping under the table.|Con chó nhỏ đang ngủ dưới gầm bàn.
+我没有时间看电视。|I don't have time to watch TV.|Tôi không có thời gian xem tivi.
+你的汉语真好！学了几年了？|Your Chinese is so good! How many years have you studied?|Tiếng Trung của bạn tốt thật! Học mấy năm rồi?
+我学了一年了。|I've been learning for a year.|Tôi học được một năm rồi.
+明天有雨，不要去外边玩。|It will rain tomorrow. Don't go out to play.|Mai có mưa, đừng ra ngoài chơi.
+她每个星期天都来。|She comes every Sunday.|Chủ nhật nào cô ấy cũng đến.
+这些水果很便宜，我们多买一些吧。|This fruit is cheap. Let's buy some more.|Hoa quả này rẻ, mình mua nhiều một chút đi.
+请问，这儿有中文书吗？|Excuse me, are there any Chinese books here?|Xin hỏi, ở đây có sách tiếng Trung không?
+我不想吃饭，想睡觉。|I don't want to eat. I want to sleep.|Tôi không muốn ăn, muốn ngủ.
+老师，我有一个问题。|Teacher, I have a question.|Thưa thầy, em có một câu hỏi.
+昨天晚上十点我还在工作。|I was still working at ten last night.|Mười giờ tối qua tôi vẫn đang làm việc.
+你们大学有多少个学生？|How many students are there at your university?|Trường đại học của bạn có bao nhiêu sinh viên?
+我们大学有两千个学生。|Our university has 2,000 students.|Trường tôi có 2.000 sinh viên.
+看，外边下雪了！|Look, it's snowing outside!|Nhìn kìa, bên ngoài có tuyết!
+他 正在 开车，不 能 打电话。|He's driving, so he can't use the phone.|Anh ấy đang lái xe, không gọi điện được.
+今天太热了，我们喝点儿水吧。|It's too hot today. Let's drink some water.|Hôm nay nóng quá, mình uống chút nước đi.
+这个 苹果 很 大，我 只 能 吃 一半。|This apple is big. I can only eat half.|Quả táo này to, tôi chỉ ăn được một nửa.
+你家的猫叫什么名字？|What's your cat's name?|Con mèo nhà bạn tên là gì?
+我去问一下老师。|I'll go and ask the teacher.|Để tôi đi hỏi thầy.
+学校里有书店和超市。|There is a bookshop and a supermarket in the school.|Trong trường có hiệu sách và siêu thị.
+我的新工作很忙，我很高兴。|My new job is busy, and I'm happy.|Công việc mới của tôi bận, tôi rất vui.
+你什么时候有时间？|When do you have time?|Khi nào bạn có thời gian?
+星期三下午可以吗？|Is Wednesday afternoon OK?|Chiều thứ Tư được không?
+哪个房间是你的？|Which room is yours?|Phòng nào là của bạn?
+坐飞机去要三个小时。|It takes three hours by plane.|Đi máy bay mất ba tiếng.
+房间 外 有 人，你 去 看 一下。|There's someone outside the room. Go and have a look.|Ngoài phòng có người, bạn ra xem đi.
+医院 边 上 有 一 个 超市。|There's a supermarket beside the hospital.|Bên cạnh bệnh viện có một siêu thị.

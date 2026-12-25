@@ -1,19 +1,19 @@
-2|你叫什么名字？|What's your name?|我姓阮，叫阮小兰，你可以叫我小兰。|My surname is Ruan, full name Ruan Xiaolan. You can call me Xiaolan.
-2|你是哪国人？|What nationality are you?|我是越南人，我家在北宁。|I'm Vietnamese. My home is in Bac Ninh.
-2|你家有几口人？|How many people are in your family?|我家有四口人，爸爸、妈妈、弟弟和我。|There are four of us: Dad, Mum, my younger brother and me.
-2|你每天几点起床？|What time do you get up every day?|我每天早上六点半起床，七点吃早饭。|I get up at half past six and have breakfast at seven.
-2|你怎么去公司？|How do you get to work?|我坐公司的车去，要三十分钟。|I take the company bus. It takes thirty minutes.
-2|今天天气怎么样？|What's the weather like today?|今天天气很好，不冷也不热。|The weather is lovely today, not cold and not hot.
-2|你喜欢吃什么？|What do you like to eat?|我最喜欢吃妈妈做的鱼，也喜欢吃面条儿。|I like my mum's fish best, and I also like noodles.
-2|你周末做什么？|What do you do at weekends?|周末我在家休息，有时候和朋友去看电影。|At weekends I rest at home, and sometimes I go to the cinema with friends.
-2|你为什么学汉语？|Why are you learning Chinese?|因为我的工作要用汉语，我也喜欢看中国电影。|Because I need Chinese for work, and I like Chinese films too.
-2|你学汉语学了多长时间了？|How long have you been learning Chinese?|我学了一年多了，但是说得还不好。|I've been learning for over a year, but I don't speak well yet.
-2|你的生日是几月几号？|When is your birthday?|我的生日是八月十号，每年我都和家人一起过。|My birthday is 10 August. I spend it with my family every year.
-2|请问，地铁站怎么走？|Excuse me, how do I get to the metro station?|往前走，到路口往左走，地铁站就在银行旁边。|Go straight, turn left at the crossing, and the station is next to the bank.
-2|这件衣服你觉得怎么样？|What do you think of this top?|很好看，可是有点儿贵，便宜一点儿就买。|It looks nice, but it's a bit expensive. I'd buy it if it were cheaper.
-2|你去过哪些地方旅游？|Which places have you travelled to?|我去过河内和下龙湾，明年我想去中国。|I've been to Hanoi and Ha Long Bay. Next year I want to go to China.
-2|你现在忙吗？|Are you busy now?|有点儿忙，下午四点以后有时间，你有什么事？|A bit busy. I'm free after four. What is it?
-2|你喜欢猫还是狗？|Do you like cats or dogs?|我喜欢狗，因为狗跟人是好朋友。|I like dogs, because dogs are people's good friends.
+2|你叫什么名字？|What's your name?~Bạn tên là gì?|我姓阮，叫阮小兰，你可以叫我小兰。|My surname is Ruan, full name Ruan Xiaolan. You can call me Xiaolan.~Tôi họ Nguyễn, tên là Nguyễn Tiểu Lan, bạn gọi tôi là Tiểu Lan nhé.
+2|你是哪国人？|What nationality are you?~Bạn là người nước nào?|我是越南人，我家在北宁。|I'm Vietnamese. My home is in Bac Ninh.~Tôi là người Việt Nam, nhà ở Bắc Ninh.
+2|你家有几口人？|How many people are in your family?~Nhà bạn có mấy người?|我家有四口人，爸爸、妈妈、弟弟和我。|There are four of us: Dad, Mum, my younger brother and me.~Nhà tôi có bốn người: bố, mẹ, em trai và tôi.
+2|你每天几点起床？|What time do you get up every day?~Mỗi ngày bạn dậy lúc mấy giờ?|我每天早上六点半起床，七点吃早饭。|I get up at half past six and have breakfast at seven.~Sáng nào tôi cũng dậy lúc 6 rưỡi, 7 giờ ăn sáng.
+2|你怎么去公司？|How do you get to work?~Bạn đi làm bằng gì?|我坐公司的车去，要三十分钟。|I take the company bus. It takes thirty minutes.~Tôi đi xe công ty, mất ba mươi phút.
+2|今天天气怎么样？|What's the weather like today?~Hôm nay thời tiết thế nào?|今天天气很好，不冷也不热。|The weather is lovely today, not cold and not hot.~Hôm nay trời đẹp, không lạnh cũng không nóng.
+2|你喜欢吃什么？|What do you like to eat?~Bạn thích ăn gì?|我最喜欢吃妈妈做的鱼，也喜欢吃面条儿。|I like my mum's fish best, and I also like noodles.~Tôi thích nhất cá mẹ nấu, cũng thích ăn mì.
+2|你周末做什么？|What do you do at weekends?~Cuối tuần bạn làm gì?|周末我在家休息，有时候和朋友去看电影。|At weekends I rest at home, and sometimes I go to the cinema with friends.~Cuối tuần tôi nghỉ ở nhà, có lúc đi xem phim với bạn.
+2|你为什么学汉语？|Why are you learning Chinese?~Vì sao bạn học tiếng Trung?|因为我的工作要用汉语，我也喜欢看中国电影。|Because I need Chinese for work, and I like Chinese films too.~Vì công việc cần tiếng Trung, tôi cũng thích xem phim Trung Quốc.
+2|你学汉语学了多长时间了？|How long have you been learning Chinese?~Bạn học tiếng Trung bao lâu rồi?|我学了一年多了，但是说得还不好。|I've been learning for over a year, but I don't speak well yet.~Tôi học hơn một năm rồi nhưng nói vẫn chưa tốt.
+2|你的生日是几月几号？|When is your birthday?~Sinh nhật bạn là ngày nào?|我的生日是八月十号，每年我都和家人一起过。|My birthday is 10 August. I spend it with my family every year.~Sinh nhật tôi là 10 tháng 8, năm nào tôi cũng đón cùng gia đình.
+2|请问，地铁站怎么走？|Excuse me, how do I get to the metro station?~Xin hỏi, đến ga tàu điện ngầm đi thế nào?|往前走，到路口往左走，地铁站就在银行旁边。|Go straight, turn left at the crossing, and the station is next to the bank.~Đi thẳng, đến ngã tư rẽ trái, ga tàu ngay cạnh ngân hàng.
+2|这件衣服你觉得怎么样？|What do you think of this top?~Bạn thấy cái áo này thế nào?|很好看，可是有点儿贵，便宜一点儿就买。|It looks nice, but it's a bit expensive. I'd buy it if it were cheaper.~Đẹp lắm nhưng hơi đắt, rẻ hơn một chút thì tôi mua.
+2|你去过哪些地方旅游？|Which places have you travelled to?~Bạn từng đi du lịch những đâu?|我去过河内和下龙湾，明年我想去中国。|I've been to Hanoi and Ha Long Bay. Next year I want to go to China.~Tôi từng đi Hà Nội và vịnh Hạ Long, sang năm muốn đi Trung Quốc.
+2|你现在忙吗？|Are you busy now?~Bây giờ bạn có bận không?|有点儿忙，下午四点以后有时间，你有什么事？|A bit busy. I'm free after four. What is it?~Hơi bận, sau 4 giờ chiều tôi rảnh, bạn có việc gì?
+2|你喜欢猫还是狗？|Do you like cats or dogs?~Bạn thích mèo hay chó?|我喜欢狗，因为狗跟人是好朋友。|I like dogs, because dogs are people's good friends.~Tôi thích chó, vì chó là bạn tốt của người.
 3|请介绍一下你的工作。|Tell me about your job.|我在一家做包装的公司工作，每天要跟供应商和工厂联系。工作比较忙，但是我学到了很多东西。|I work at a packaging company and contact suppliers and the factory every day. It's quite busy, but I've learned a lot.
 3|你觉得学中文难不难？为什么？|Is learning Chinese hard? Why?|我觉得说比较容易，写汉字比较难，因为汉字太多了，很容易忘。不过每天练习就会越来越好。|I find speaking easier and writing characters harder, because there are so many and they're easy to forget. But with daily practice it gets better.
 3|你上班迟到了，怎么跟经理说？|You are late for work. What do you say to your manager?|经理，对不起，我迟到了。路上堵车堵得很厉害，下次我会早点儿出门。|I'm sorry I'm late. The traffic was terrible. I'll leave earlier next time.
@@ -104,3 +104,26 @@
 5|请谈谈你理想中的城市。|Describe your ideal city.|我理想的城市不需要很大，但是要方便行走。家附近有菜市场、公园和图书馆，孩子可以自己走路上学，老人有地方聊天儿。高楼多不多，我倒不在乎。|My ideal city needn't be big but should be walkable. There'd be a market, a park and a library near home, children could walk to school alone and old people would have places to chat. I don't mind how many tall buildings there are.
 5|如果项目失败了，你怎么向领导汇报？|How do you report a failed project to your boss?|我会先说结果，不找借口，然后用数据说明问题出在哪里，哪些是我的责任，最后提出补救的方案和需要的支持。隐瞒只会让损失更大。|I'd state the result first without excuses, use data to show where it went wrong and what was my responsibility, then propose a remedy and the support I need. Hiding it only increases the loss.
 5|你觉得现代人为什么越来越孤独？|Why are modern people lonelier?|我认为跟生活方式有关。我们搬家频繁，邻居互不相识，见面被发消息代替了。朋友圈里有几百个人，真正能半夜打电话的却没几个。所以我每个月都会约朋友当面吃一顿饭。|I think it's our way of life. We move often, neighbours don't know each other, and messages replace meetings. We have hundreds of contacts but few we could call at midnight. So I have a meal in person with friends every month.
+1|你好吗？|How are you?~Bạn khỏe không?|我很好，谢谢！你呢？|I'm fine, thank you! And you?~Tôi khỏe, cảm ơn! Còn bạn?
+1|你是哪国人？|What nationality are you?~Bạn là người nước nào?|我是越南人，我家在河内。|I'm Vietnamese. My home is in Hanoi.~Tôi là người Việt Nam, nhà ở Hà Nội.
+1|你今年多大？|How old are you?~Bạn bao nhiêu tuổi?|我今年二十二岁。|I'm twenty-two this year.~Năm nay tôi 22 tuổi.
+1|你家有几口人？|How many people are in your family?~Nhà bạn có mấy người?|我家有四口人，爸爸、妈妈、妹妹和我。|There are four of us: Dad, Mum, my younger sister and me.~Nhà tôi có bốn người: bố, mẹ, em gái và tôi.
+1|你做什么工作？|What do you do?~Bạn làm nghề gì?|我在一家公司上班，工作很忙。|I work at a company, and I'm very busy.~Tôi làm ở một công ty, công việc rất bận.
+1|今天星期几？|What day is it today?~Hôm nay là thứ mấy?|今天星期三，明天是星期四。|Today is Wednesday, and tomorrow is Thursday.~Hôm nay thứ Tư, mai là thứ Năm.
+1|你几点起床？几点睡觉？|What time do you get up and go to bed?~Bạn dậy lúc mấy giờ, đi ngủ lúc mấy giờ?|我早上六点起床，晚上十一点睡觉。|I get up at six and go to bed at eleven.~Tôi dậy lúc 6 giờ sáng, 11 giờ đêm đi ngủ.
+1|你喜欢吃什么？|What do you like to eat?~Bạn thích ăn gì?|我喜欢吃面条儿和水果。|I like noodles and fruit.~Tôi thích ăn mì và hoa quả.
+1|今天天气怎么样？|What's the weather like today?~Hôm nay thời tiết thế nào?|今天有点儿热，下午有雨。|It's a bit hot today, with rain in the afternoon.~Hôm nay hơi nóng, chiều có mưa.
+1|你会说汉语吗？|Can you speak Chinese?~Bạn biết nói tiếng Trung không?|会一点儿，我正在学习汉语。|A little. I'm learning Chinese now.~Biết một chút, tôi đang học tiếng Trung.
+1|你怎么去学校？|How do you get to school?~Bạn đến trường bằng gì?|我坐车去，要二十分钟。|I go by car. It takes twenty minutes.~Tôi đi xe, mất hai mươi phút.
+1|星期天你喜欢做什么？|What do you like doing on Sundays?~Chủ nhật bạn thích làm gì?|我喜欢在家看书、看电影，也喜欢睡觉。|I like staying at home to read and watch films. I like sleeping too.~Tôi thích ở nhà đọc sách, xem phim, cũng thích ngủ.
+1|你的房间里有什么？|What's in your room?~Trong phòng bạn có gì?|我的房间里有桌子、椅子、电脑和很多书。|There's a desk, a chair, a computer and a lot of books in my room.~Phòng tôi có bàn, ghế, máy tính và nhiều sách.
+1|你明天有时间吗？|Are you free tomorrow?~Mai bạn có thời gian không?|对不起，我明天很忙，星期六有时间。|Sorry, I'm busy tomorrow. I'm free on Saturday.~Xin lỗi, mai tôi bận, thứ Bảy thì rảnh.
+1|这件衣服怎么样？|What do you think of this top?~Bạn thấy cái áo này thế nào?|很漂亮，有点儿贵，便宜一点儿吧！|It's pretty but a bit expensive. Make it cheaper!~Đẹp lắm, hơi đắt, rẻ hơn chút đi!
+2|你为什么想去中国？|Why do you want to go to China?~Vì sao bạn muốn đi Trung Quốc?|因为我想去旅游，也想去看看我的中国朋友。|Because I want to travel, and to visit my Chinese friends.~Vì tôi muốn đi du lịch, cũng muốn thăm bạn người Trung Quốc.
+2|你喜欢什么运动？|What sport do you like?~Bạn thích môn thể thao nào?|我喜欢跑步和游泳，每个星期运动三次。|I like running and swimming. I exercise three times a week.~Tôi thích chạy bộ và bơi, mỗi tuần tập ba lần.
+2|你家离公司远吗？|Is your home far from the office?~Nhà bạn có xa công ty không?|不太远，坐地铁二十分钟，走路要一个小时。|Not too far. It's twenty minutes by metro or an hour on foot.~Không xa lắm, đi tàu điện ngầm hai mươi phút, đi bộ mất một tiếng.
+2|你跟家人谁最高？|Who's the tallest in your family?~Nhà bạn ai cao nhất?|我弟弟最高，他比爸爸高一点儿。|My younger brother is the tallest. He's a bit taller than Dad.~Em trai tôi cao nhất, em cao hơn bố một chút.
+2|你小时候喜欢做什么？|What did you like doing as a child?~Hồi nhỏ bạn thích làm gì?|我小时候喜欢画画，也喜欢跟朋友一起踢球。|As a child I liked drawing, and playing football with my friends.~Hồi nhỏ tôi thích vẽ, cũng thích đá bóng với bạn.
+2|昨天晚上你做什么了？|What did you do last night?~Tối qua bạn làm gì?|我吃完饭就上网看电影了，十二点才睡觉。|After dinner I went online to watch a film, and I didn't go to bed until twelve.~Ăn xong tôi lên mạng xem phim, 12 giờ mới ngủ.
+2|你觉得学汉语难不难？|Do you find Chinese hard?~Bạn thấy học tiếng Trung có khó không?|虽然汉字有点儿难，但是很有意思。|The characters are a bit hard, but it's really interesting.~Tuy chữ Hán hơi khó nhưng rất thú vị.
+2|过年的时候你们家做什么？|What does your family do at New Year?~Dịp Tết nhà bạn làm gì?|过年的时候大家都回家，一起吃饭，爷爷奶奶特别高兴。|At New Year everyone comes home and we eat together. My grandparents are especially happy.~Dịp Tết mọi người đều về nhà, cùng ăn cơm, ông bà vui lắm.

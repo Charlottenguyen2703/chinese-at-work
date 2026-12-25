@@ -1387,3 +1387,575 @@ Q: 首先要调查市场，____要制定计划，最后才是投入生产。|其
 Q: 十次试验九次成功，____，这个方法是有效的。|由此可见|与此同时|至于|相比之下|Drawing a conclusion: 由此可见.
 Q: 质量已经谈妥了。____价格，明天再谈。|至于|由于|鉴于|基于|Changing topic: 至于.
 F: 他走进办公室，打开电脑，开始写报告。|他走进办公室，他打开电脑，他开始写报告。|走进办公室他，打开电脑，开始写报告。|Drop the subject once it's clear.
+# g128|1|是: A is B|是: A là B|A 是 B / A 不是 B / A 是 B 吗？
+E: 是 links two nouns: who or what something is. Put 不 before 是 for "is not". Add 吗 at the end for a yes/no question. The word order never changes.
+V: 是 nối hai danh từ: ai/cái gì LÀ ai/cái gì. Phủ định: 不 trước 是. Muốn hỏi có/không thì thêm 吗 ở cuối câu, trật tự từ giữ nguyên.
+X: 我是学生。|I am a student.|Tôi là học sinh.
+X: 他不是老师。|He is not a teacher.|Anh ấy không phải giáo viên.
+X: 你是越南人吗？|Are you Vietnamese?|Bạn là người Việt Nam à?
+Q: 她____我的同学。|是|很|有|在|A = B, so 是.~A là B thì dùng 是.
+Q: 我____是老师，我是学生。|不|没|吗|很|是 is made negative with 不.~Phủ định của 是 dùng 不.
+Q: 你是中国人____？|吗|呢|吧了|的|吗 turns a sentence into a yes/no question.~吗 ở cuối biến câu kể thành câu hỏi có/không.
+Q: 那____我的手机。|是|叫|很|都有|That = my phone.~Kia là điện thoại của tôi: dùng 是.
+F: 他不是我哥哥。|他是不我哥哥。|不他是我哥哥。|不 stands right before 是.~不 đứng ngay trước 是.
+# g129|1|我, 你, 他 and 们|我, 你, 他 và 们|我 / 你 / 您 / 他 / 她 / 它 + 们
+E: Add 们 to make people plural: 我们, 你们, 他们. 您 is the polite "you". 他, 她 and 它 sound the same (tā) but mean he, she and it. Do not use 们 after a number.
+V: Thêm 们 để thành số nhiều (người): 我们 chúng tôi, 你们 các bạn, 他们 họ. 您 là "bạn" lịch sự (ông, bà, anh, chị). 他, 她, 它 đọc giống nhau (tā) nhưng là anh ấy, cô ấy, nó. Sau số đếm không dùng 们.
+X: 我们都是大学生。|We are all university students.|Chúng tôi đều là sinh viên.
+X: 老师，您好！|Hello, teacher!|Em chào thầy ạ!
+X: 她们是我的朋友。|They are my friends.|Họ là bạn của tôi.
+Q: 王老师，____好！|您|你们的|它|我|Polite "you" for a teacher.~Chào thầy cô thì dùng 您 cho lịch sự.
+Q: 我和小月是同学，____都学中文。|我们|他|您|它|小月 and I = we.~Tôi và Tiểu Nguyệt = chúng tôi: 我们.
+Q: 这是我的猫，____两岁了。|它|他|她|您|An animal is 它.~Con vật dùng 它.
+Q: 爸爸很忙，____在公司。|他|她|它|你|Dad is male: 他.~Bố là nam: 他.
+F: 我有三个朋友。|我有三个朋友们。|我有三朋友们。|No 们 after a number.~Đã có số đếm thì không thêm 们.
+# g130|1|的: my, your, his|的: của|A 的 B
+E: 的 works like 's: 我的书 = my book. The owner comes first. With family and close people 的 is often dropped: 我妈妈, 我朋友.
+V: 的 nghĩa là "của", nhưng thứ tự ngược tiếng Việt: chủ sở hữu đứng TRƯỚC. 我的书 = sách của tôi. Với người thân thường bỏ 的: 我妈妈, 我朋友.
+X: 这是我的书。|This is my book.|Đây là sách của tôi.
+X: 我妈妈是医生。|My mum is a doctor.|Mẹ tôi là bác sĩ.
+X: 那个杯子是谁的？|Whose cup is that?|Cái cốc kia của ai?
+Q: 这是小王____手机。|的|是|们|吗|小王 + 的 + thing.~小王 + 的 + đồ vật.
+Q: 这本书是____？|谁的|谁是|什么的是|哪的人|Whose: 谁的.~Của ai: 谁的.
+Q: ____是老师。|我姐姐|姐姐我|姐姐的我|我是姐姐的|Owner first: 我姐姐.~Người sở hữu đứng trước: 我姐姐.
+Q: 那些东西是我____。|的|吗|个|很|"are mine": 我的.~"là của tôi": 我的.
+F: 他的名字叫小明。|名字他的叫小明。|他名字的叫小明。|Owner + 的 + thing.~Chủ sở hữu + 的 + sự vật.
+# g131|1|什么, 谁, 哪: question words|什么, 谁, 哪: từ để hỏi|Question word = same place as the answer
+E: Put the question word where the answer would be. Do not move it to the front and do not add 吗. 他是老师 → 他是谁？
+V: Từ để hỏi đứng đúng chỗ của câu trả lời, giống tiếng Việt. Đã có từ để hỏi thì KHÔNG thêm 吗. 他是老师 → 他是谁？
+X: 你叫什么名字？|What's your name?|Bạn tên là gì?
+X: 那个人是谁？|Who is that person?|Người kia là ai?
+X: 你是哪国人？|What nationality are you?|Bạn là người nước nào?
+Q: 你想吃____？|什么|谁|哪|吗|Asking about a thing: 什么.~Hỏi vật: 什么.
+Q: ____是你们的老师？|谁|什么|哪|吗|Asking about a person: 谁.~Hỏi người: 谁.
+Q: 你要____个杯子？|哪|什么|谁|吗|"Which one": 哪个.~"Cái nào": 哪个.
+Q: 你在看什么书____？|呢|吗|的|是|There is already 什么, so no 吗.~Đã có 什么 thì không dùng 吗.
+F: 他叫什么名字？|什么名字他叫？|他叫什么名字吗？|No 吗 with a question word.~Có từ để hỏi thì không thêm 吗.
+# g132|1|也 and 都|也 và 都|Subject + 也 / 都 + verb or adjective
+E: 也 = also, 都 = all or both. Both go after the subject and before the verb. Together the order is 也都. 都 looks back at what came before it.
+V: 也 = cũng, 都 = đều. Cả hai đứng sau chủ ngữ, trước động từ. Dùng cùng nhau thì là 也都 (cũng đều). 都 chỉ cho phần đứng trước nó.
+X: 我也是学生。|I'm a student too.|Tôi cũng là học sinh.
+X: 我们都喜欢中国菜。|We all like Chinese food.|Chúng tôi đều thích món Trung Quốc.
+X: 他们也都很忙。|They are all busy too.|Họ cũng đều rất bận.
+Q: 他很高兴，我____很高兴。|也|都|吗|的|"also": 也.~"cũng": 也.
+Q: 爸爸和妈妈____在家。|都|也有|很|个|Both of them: 都.~Cả hai: 都.
+Q: 你去，我____去。|也|都|很|是|"I'm going too".~"Tôi cũng đi".
+Q: 这些书____是我的。|都|也们|很|个|All of these books.~Tất cả số sách này.
+F: 我也喜欢喝茶。|也我喜欢喝茶。|我喜欢也喝茶。|也 comes after the subject.~也 đứng sau chủ ngữ.
+# g133|1|Numbers, and 二 or 两|Số đếm, và 二 hay 两|两 + measure word; 二 in numbers
+E: 11 is 十一, 20 is 二十, 21 is 二十一, 100 is 一百, 1,000 is 一千. Use 两 before a measure word: 两个, 两本. Use 二 when counting and inside numbers: 十二, 二十. In 101 say 零: 一百零一.
+V: 11 = 十一, 20 = 二十, 21 = 二十一, 100 = 一百, 1.000 = 一千. Trước lượng từ dùng 两: 两个, 两本. Khi đếm và trong số lớn dùng 二: 十二, 二十. Số 101 đọc có 零: 一百零一.
+X: 我有两个姐姐。|I have two older sisters.|Tôi có hai chị gái.
+X: 今天是十二号。|Today is the 12th.|Hôm nay là ngày 12.
+X: 这里有一百零五个学生。|There are 105 students here.|Ở đây có 105 học sinh.
+Q: 我要____个包子。|两|二|零|几百|Before a measure word: 两.~Trước lượng từ: 两.
+Q: 他今年____岁。(22)|二十二|两十二|二十两|两十两|22 = 二十二.~22 = 二十二.
+Q: 我们学校有一百____三个学生。(103)|零|十|两|个|A gap in the number is read 零.~Có số 0 ở giữa thì đọc 零.
+Q: 现在是下午____点。(2:00)|两|二|零|第|Two o'clock is 两点.~Hai giờ là 两点.
+F: 我买了两本书。|我买了二本书。|我买了两书。|两 + measure word + noun.~两 + lượng từ + danh từ.
+# g134|1|有 and 没有|有 và 没有|A 有 B / A 没有 B / A 有 B 吗？
+E: 有 = to have. The negative is always 没有, never 不有. 没 alone also works in speech: 我没有时间 = 我没时间.
+V: 有 = có. Phủ định luôn là 没有, KHÔNG nói 不有. Khi nói có thể rút gọn thành 没: 我没时间.
+X: 我有一个弟弟。|I have a younger brother.|Tôi có một em trai.
+X: 他没有女朋友。|He doesn't have a girlfriend.|Anh ấy không có bạn gái.
+X: 你明天有时间吗？|Do you have time tomorrow?|Mai bạn có thời gian không?
+Q: 我____有钱，不能买。|没|不|很|也不|有 is negated with 没.~Phủ định của 有 là 没.
+Q: 你家____几口人？|有|是|在|叫|Having family members: 有.~Nhà có mấy người: 有.
+Q: 她有两个孩子，我____孩子。|没有|不有|不是|没是|没有, never 不有.~没有, không nói 不有.
+Q: 你有中文书____？|吗|什么|几|没|Yes/no question: 吗.~Câu hỏi có/không: 吗.
+F: 我没有哥哥。|我不有哥哥。|我不是有哥哥。|没有 is the only negative of 有.~没有 là cách phủ định duy nhất của 有.
+# g135|1|Measure words|Lượng từ|Number / 这 / 那 / 几 + measure word + noun
+E: Between a number and a noun you need a measure word. 个 is the general one. Also: 本 for books, 件 for clothes and matters, 口 for family members, 只 for small animals, 杯 for cups, 块 for money, 家 for companies and shops.
+V: Giữa số và danh từ phải có lượng từ, giống tiếng Việt (hai CUỐN sách). 个 dùng chung. 本 cho sách, 件 cho quần áo và sự việc, 口 cho người trong nhà, 只 cho con vật nhỏ, 杯 cho cốc, 块 cho tiền, 家 cho công ty, cửa hàng.
+X: 桌子上有三本书。|There are three books on the table.|Trên bàn có ba quyển sách.
+X: 这件衣服很贵。|This piece of clothing is expensive.|Cái áo này đắt.
+X: 我家有五口人。|There are five people in my family.|Nhà tôi có năm người.
+Q: 我想买两____书。|本|个人|口|件|Books take 本.~Sách dùng 本.
+Q: 这____衣服真漂亮。|件|本|口|只|Clothes take 件.~Quần áo dùng 件.
+Q: 你家有几____人？|口|本|件|杯|Family members take 口.~Người trong nhà dùng 口.
+Q: 请给我一____水。|杯|件|本|口人|A glass of water.~Một cốc nước.
+F: 我有三个中国朋友。|我有三中国朋友。|我有个三中国朋友。|Number + measure word + noun.~Số + lượng từ + danh từ.
+# g136|1|Dates and age|Ngày tháng và tuổi|年 → 月 → 日 / 号 → 星期
+E: Go from big to small: year, month, day, weekday. 号 is spoken, 日 is written. 几 asks for a small number: 几月几号. No 是 is needed for age: 我二十岁.
+V: Nói từ lớn đến nhỏ: năm, tháng, ngày, thứ (ngược tiếng Việt). 号 dùng khi nói, 日 dùng khi viết. 几 hỏi số nhỏ: 几月几号. Nói tuổi không cần 是: 我二十岁. Thứ Hai là 星期一, thứ Ba là 星期二, Chủ nhật là 星期天.
+X: 今天是五月八号，星期六。|Today is Saturday 8 May.|Hôm nay là thứ Bảy, ngày 8 tháng 5.
+X: 你今年多大？|How old are you?|Bạn năm nay bao nhiêu tuổi?
+X: 我女儿六岁了。|My daughter is six.|Con gái tôi sáu tuổi rồi.
+Q: 今天是八月____。(3)|三号|三月|三年|三点|A day of the month: 号.~Ngày trong tháng: 号.
+Q: 明天____几？|星期|年|月|分|Which weekday: 星期几.~Hỏi thứ: 星期几.
+Q: 你儿子____岁了？|几|多少个|什么|哪|A small child's age: 几岁.~Hỏi tuổi trẻ nhỏ: 几岁.
+Q: 星期五、星期六、____。|星期天|星期七|星期零|星期八|Sunday is 星期天 or 星期日.~Chủ nhật là 星期天 hoặc 星期日, không phải 星期七.
+F: 今天是二月十四号。|今天是十四号二月。|今天是十四二月号。|Month first, then the day.~Tháng trước, ngày sau.
+# g137|1|Telling the time|Nói giờ|Subject + time + verb; 点, 分, 半
+E: 点 = o'clock, 分 = minutes, 半 = half past. 早上, 上午, 中午, 下午 and 晚上 come before the hour. The time goes before the verb, not at the end of the sentence.
+V: 点 = giờ, 分 = phút, 半 = rưỡi. Buổi đứng trước giờ: 早上七点. Quan trọng: thời gian đứng TRƯỚC động từ, không để cuối câu như tiếng Việt.
+X: 现在 下午 三 点 十 分。|It's 3:10 in the afternoon.|Bây giờ là 3 giờ 10 phút chiều.
+X: 我早上七点半上班。|I start work at half past seven in the morning.|Tôi vào làm lúc 7 rưỡi sáng.
+X: 你晚上几点睡觉？|What time do you go to bed?|Buổi tối mấy giờ bạn đi ngủ?
+Q: 现在七点____。(7:30)|半|分|点|号|Half past seven.~Bảy rưỡi.
+Q: 我____起床。|六点|点六|六分点|半六点|Hour + 点, before the verb.~Số + 点, đứng trước động từ.
+Q: 我们____三点上课。|下午|分钟|岁|号|Part of the day before the hour.~Buổi đứng trước giờ.
+Q: 现在九点二十____。|分|半|号|个|Minutes: 分.~Phút: 分.
+F: 我八点去学校。|我去学校八点。|去学校我八点。|Time before the verb.~Thời gian đứng trước động từ.
+# g138|1|这, 那 and 哪|这, 那 và 哪|这 / 那 / 哪 + 个 (measure word) + noun; 这些 / 那些 / 哪些
+E: 这 = this (near), 那 = that (far), 哪 = which. A measure word follows: 这个人, 那本书. For more than one use 这些, 那些, 哪些 with no measure word. Careful: 那 nà (4th tone) and 哪 nǎ (3rd tone).
+V: 这 = này, 那 = kia/đó, 哪 = nào. Theo sau là lượng từ: 这个人, 那本书. Số nhiều dùng 这些, 那些, 哪些 và không cần lượng từ. Chú ý: 那 nà (thanh 4) khác 哪 nǎ (thanh 3).
+X: 这个字怎么读？|How do you read this character?|Chữ này đọc thế nào?
+X: 那本书是谁的？|Whose book is that?|Quyển sách kia của ai?
+X: 这些苹果很好吃。|These apples are delicious.|Mấy quả táo này ngon lắm.
+Q: ____个是你的？|哪|那些|什么|谁|"Which one is yours?"~"Cái nào là của bạn?"
+Q: ____些东西是我的。|这|哪个|几|什么|These things.~Những thứ này.
+Q: 那____书很好看。|本|些个|口|的|That (one) book: 那本书.~Quyển sách kia: 那本书.
+Q: 你认识____个人吗？|那|哪里|什么|谁|"that person".~"người kia".
+F: 这三本书都是新的。|这三书都是新的。|三本这书都是新的。|这 + number + measure word + noun.~这 + số + lượng từ + danh từ.
+# g139|1|很 + adjective|很 + tính từ|Subject + 很 / 不 + adjective
+E: Do not use 是 before an adjective. Say 她很漂亮. Here 很 often just links and is not strong. In the negative use 不: 不贵.
+V: Trước tính từ KHÔNG dùng 是. Nói 她很漂亮 (cô ấy xinh). 很 ở đây thường chỉ để nối, không nhất thiết là "rất". Phủ định dùng 不: 不贵 (không đắt).
+X: 今天很热。|It's hot today.|Hôm nay nóng.
+X: 这个菜不贵。|This dish isn't expensive.|Món này không đắt.
+X: 你爸爸忙吗？|Is your dad busy?|Bố bạn có bận không?
+Q: 她的衣服____漂亮。|很|是|有|个|Adjective needs 很, not 是.~Tính từ đi với 很, không dùng 是.
+Q: 那个饭店____贵，我们去吧。|不|没|是不|没有|Negative of an adjective: 不.~Phủ định tính từ: 不.
+Q: 你今天____吗？|忙|是忙|很是忙|有忙|Adjective + 吗.~Tính từ + 吗.
+Q: 我们学校____大。|很|是|叫|都是|School + 很 + big.~Trường + 很 + to.
+F: 天气很好。|天气是好。|天气是很好的吗好。|No 是 before an adjective.~Không dùng 是 trước tính từ.
+# g140|1|太…了, 非常, 真, 有点儿|太…了, 非常, 真, 有点儿|太 + adj + 了; 非常 / 真 / 有点儿 + adj; adj + 一点儿
+E: 太贵了 = too expensive. 非常好 = extremely good. 真漂亮 = really pretty (said with feeling). 有点儿冷 = a bit cold (not quite nice). 一点儿 goes after: 便宜一点儿 = a bit cheaper.
+V: 太贵了 = đắt quá. 非常好 = vô cùng tốt. 真漂亮 = đẹp thật (cảm thán). 有点儿冷 = hơi lạnh (thường là không vừa ý). 一点儿 đứng SAU tính từ: 便宜一点儿 = rẻ hơn một chút.
+X: 这件衣服太大了。|This piece of clothing is too big.|Cái áo này to quá.
+X: 今天有点儿冷。|It's a bit cold today.|Hôm nay hơi lạnh.
+X: 能便宜一点儿吗？|Could it be a bit cheaper?|Rẻ hơn một chút được không?
+Q: 太贵____！|了|吗|的|呢|太 usually pairs with 了.~太 thường đi với 了.
+Q: 我今天____忙，明天可以吗？|有点儿|一点儿|点儿一|太了|Before an adjective: 有点儿.~Trước tính từ: 有点儿.
+Q: 这个太贵了，便宜____吧。|一点儿|有点儿|太|非常|After the adjective: 一点儿.~Sau tính từ: 一点儿.
+Q: 你女儿____漂亮！|真|一点儿|很是|太了|Exclamation: 真.~Cảm thán: 真.
+F: 今天有点儿热。|今天一点儿热。|今天热有点儿。|有点儿 + adjective.~有点儿 + tính từ.
+# g141|1|想 and 要|想 và 要|想 / 要 + verb; 要 + noun; 不想; 不要
+E: 想 + verb = would like to. 要 + verb = want to, going to (stronger). 要 + noun = I want this. "Don't want to" is 不想. 不要 + verb means "don't!".
+V: 想 + động từ = muốn (nhẹ nhàng). 要 + động từ = muốn, sẽ (quyết tâm hơn). 要 + danh từ = cần, lấy. "Không muốn" là 不想. 不要 + động từ nghĩa là "đừng".
+X: 我想喝水。|I'd like to drink some water.|Tôi muốn uống nước.
+X: 我要两个包子。|I'd like two steamed buns.|Cho tôi hai cái bánh bao.
+X: 我今天不想做饭。|I don't want to cook today.|Hôm nay tôi không muốn nấu cơm.
+Q: 你____喝什么？|想|是|有|很|"would like to".~"muốn".
+Q: 我____一杯茶。|要|会|是|能|Ordering something: 要 + noun.~Gọi món: 要 + danh từ.
+Q: 我不____去，太晚了。|想|有|是|的|Not wanting to: 不想.~Không muốn: 不想.
+Q: 上课的时候____说话。|不要|不有|没要|不是|Telling someone not to: 不要.~Bảo người khác đừng làm: 不要.
+F: 我想去中国。|我去想中国。|想我去中国。|想 goes before the main verb.~想 đứng trước động từ chính.
+# g142|1|Prices and 给|Giá tiền và 给|多少钱？ number + 块 / 元; 给 + person + thing
+E: Ask 多少钱. Say 块 when speaking and write 元. 给 takes two objects: first the person, then the thing: 给我一杯水.
+V: Hỏi giá: 多少钱. Khi nói dùng 块, khi viết dùng 元. 给 (đưa, cho) có hai tân ngữ: người trước, vật sau: 给我一杯水 = cho tôi một cốc nước.
+X: 这个苹果多少钱？|How much is this apple?|Quả táo này bao nhiêu tiền?
+X: 这本书二十五块钱。|This book is twenty-five yuan.|Quyển sách này 25 tệ.
+X: 请给我一杯茶。|Please give me a cup of tea.|Cho tôi xin một cốc trà.
+Q: 这件衣服____钱？|多少|几个|什么|怎么|Asking a price: 多少钱.~Hỏi giá: 多少钱.
+Q: 三个面包十五____。|块|个|本|号|Money: 块.~Tiền: 块.
+Q: 妈妈____我一百块钱。|给|对|和|在|To give someone something: 给.~Cho ai cái gì: 给.
+Q: 请给____。|我两个包子|两个包子我|包子两个我|我包子两个的|Person first, then the thing.~Người trước, vật sau.
+F: 他给我一本书。|他给一本书我。|他一本书给我了吗书。|给 + person + thing.~给 + người + vật.
+# g143|1|在: where things are, where you do things|在: ở đâu, làm gì ở đâu|A 在 place; A 在 place + verb
+E: 在 + place says where someone or something is. To say where an action happens, 在 + place goes before the verb: 我在家吃饭. It does not go at the end.
+V: 在 + nơi chốn = ở đâu. Muốn nói làm gì Ở ĐÂU thì 在 + nơi chốn đứng TRƯỚC động từ: 我在家吃饭 (tôi ăn cơm ở nhà). Không để cuối câu như tiếng Việt.
+X: 我的手机在哪儿？|Where's my phone?|Điện thoại của tôi ở đâu?
+X: 妈妈不在家。|Mum isn't at home.|Mẹ không có nhà.
+X: 我姐姐在医院工作。|My older sister works at a hospital.|Chị tôi làm việc ở bệnh viện.
+Q: 你爸爸____哪儿工作？|在|是|有|去是|Where an action happens: 在.~Nơi làm việc: 在.
+Q: 我____。|在学校学习汉语|学习汉语在学校|学习在学校汉语|在学习学校汉语|在 + place before the verb.~在 + nơi chốn đứng trước động từ.
+Q: 小狗____桌子下。|在|是在有|有|叫|Location: 在.~Vị trí: 在.
+Q: 他现在____在公司。|不|没是|吗|很|Not here now: 不在.~Không ở đây: 不在.
+F: 我们在饭店吃饭。|我们吃饭在饭店。|在饭店我们吃饭在。|Place before the action.~Nơi chốn đứng trước hành động.
+# g144|1|上, 下, 里, 外, 前, 后|上, 下, 里, 外, 前, 后|Noun + 上 / 下 / 里 / 前 / 后; place + 有 + thing
+E: The position word follows the noun: 桌子上 = on the table, 房间里 = in the room. To say "there is", use place + 有 + something: 桌子上有一本书. For a known thing, use thing + 在 + place.
+V: Từ chỉ vị trí đứng SAU danh từ (ngược tiếng Việt): 桌子上 = trên bàn, 房间里 = trong phòng. "Ở đâu có cái gì": nơi chốn + 有 + vật: 桌子上有一本书. Vật đã biết: vật + 在 + nơi chốn.
+X: 房间里有两个人。|There are two people in the room.|Trong phòng có hai người.
+X: 你的书在椅子上。|Your book is on the chair.|Sách của bạn ở trên ghế.
+X: 学校前是一个超市。|In front of the school is a supermarket.|Trước trường là một siêu thị.
+Q: 杯子____有水。|里|在里|里在|有里|In the cup: 杯子里.~Trong cốc: 杯子里.
+Q: 桌子上____三个苹果。|有|在|是在|和|"There are": place + 有.~"Có": nơi chốn + 有.
+Q: 猫在____。|椅子下|下椅子|下的椅子|椅子的下在|Noun first, then 下.~Danh từ trước, 下 sau.
+Q: 我的手机____桌子上。|在|有|叫|很|A known thing + 在 + place.~Vật đã biết + 在 + nơi chốn.
+F: 书店里有很多人。|里书店有很多人。|书店里在很多人。|Place + 里 + 有.~Nơi chốn + 里 + 有.
+# g145|1|Going somewhere to do something|Đi đâu để làm gì, đi bằng gì|去 / 来 + place + verb; 坐 / 开 + vehicle + 去
+E: Verbs follow the order of events. First go, then do: 我去超市买水果. The way of travelling comes first too: 我坐火车去北京 (sit on a train, then go).
+V: Động từ xếp theo thứ tự xảy ra. Đi trước, làm sau: 我去超市买水果. Phương tiện cũng đứng trước: 我坐火车去北京 (đi tàu hỏa rồi mới tới Bắc Kinh), ngược với "đi Bắc Kinh bằng tàu".
+X: 我去书店买书。|I'm going to the bookshop to buy a book.|Tôi đi hiệu sách mua sách.
+X: 他开车去公司。|He drives to the office.|Anh ấy lái xe đến công ty.
+X: 你来我家吃饭吧。|Come to my home for a meal.|Bạn đến nhà tôi ăn cơm nhé.
+Q: 我们____看电影吧。|去电影院|电影院去|去在电影院|在去电影院|去 + place + verb.~去 + nơi chốn + động từ.
+Q: 我____去学校。|坐车|车坐|在坐车了|坐的车|Means of travel before 去.~Phương tiện đứng trước 去.
+Q: 你____去北京？|怎么|什么|哪|几|"How" (by what means): 怎么.~Đi bằng gì: 怎么.
+Q: 妈妈去超市____。|买水果|水果买|在买水果去|的水果|Go first, then buy.~Đi trước, mua sau.
+F: 我坐飞机去中国。|我去中国坐飞机的。|我去坐飞机中国。|Vehicle, then 去 + place.~Phương tiện trước, 去 + nơi chốn sau.
+# g146|1|会, 能, 可以|会, 能, 可以|会 / 能 / 可以 + verb
+E: 会 = know how to (you learned it): 我会开车. 能 = be able to (the situation allows it): 我明天能来. 可以 = may, be allowed to: 我可以坐这儿吗？
+V: 会 = biết làm (nhờ học): 我会开车. 能 = có thể (điều kiện cho phép): 我明天能来. 可以 = được phép: 我可以坐这儿吗？ Tiếng Việt đều có thể dịch là "được", nên phải nhớ hoàn cảnh.
+X: 我会说一点儿汉语。|I can speak a little Chinese.|Tôi biết nói một chút tiếng Trung.
+X: 我今天很忙，不能去。|I'm busy today, so I can't go.|Hôm nay tôi bận, không đi được.
+X: 我可以看一下吗？|May I have a look?|Tôi xem một chút được không?
+Q: 她五岁，____写字了。|会|是|很|有|A learned skill: 会.~Kỹ năng học được: 会.
+Q: 老师，我____问您一个问题吗？|可以|会|是|很|Asking permission: 可以.~Xin phép: 可以.
+Q: 他生病了，今天不____上班。|能|叫|是|有|His condition stops him: 不能.~Hoàn cảnh không cho phép: 不能.
+Q: 你____开车吗？——会，我去年学的。|会|可以|能|要|The answer is 会.~Câu trả lời là 会 nên hỏi bằng 会.
+F: 我不会写这个字。|我会不写这个字。|我没会写这个字。|不 goes before 会.~不 đứng trước 会.
+# g147|1|了: something has happened|了: việc đã xảy ra|Verb + 了 + object; 没 (有) + verb
+E: 了 after a verb shows that the action was completed: 我买了两本书. For "did not" use 没 or 没有 and drop 了: 我没买书. To ask, add 吗 or 没有 at the end.
+V: 了 sau động từ cho biết việc đã làm xong: 我买了两本书. Phủ định dùng 没 hoặc 没有 và BỎ 了: 我没买书. Hỏi: thêm 吗 hoặc 没有 ở cuối.
+X: 我买了三个面包。|I bought three bread rolls.|Tôi mua ba cái bánh mì.
+X: 他昨天没来上课。|He didn't come to class yesterday.|Hôm qua anh ấy không đến lớp.
+X: 你吃早饭了吗？|Have you had breakfast?|Bạn ăn sáng chưa?
+Q: 昨天我看____一个电影。|了|的|吗|吧|A finished action with a counted object.~Việc đã xong: 了.
+Q: 我____吃午饭，现在很想吃饭。|没|不了|没了|不是|"haven't": 没 + verb, no 了.~"chưa": 没 + động từ, bỏ 了.
+Q: 妹妹喝了____牛奶。|一杯|杯一|一个的|多少了|Verb + 了 + number + measure word + noun.~Động từ + 了 + số + lượng từ + danh từ.
+Q: 你给妈妈打电话了____？|没有|不|呢了|的|Yes/no question about the past.~Hỏi đã làm hay chưa.
+F: 我昨天没去学校。|我昨天没去学校了。|我昨天不去了学校。|没 and 了 do not go together here.~Đã có 没 thì bỏ 了.
+# g148|1|了: a change|了: có sự thay đổi|Sentence + 了
+E: 了 at the end of a sentence says that things are different now: 下雨了 (it has started raining), 我二十岁了 (I'm twenty now). 不…了 = not any more.
+V: 了 ở CUỐI câu báo tình hình đã thay đổi: 下雨了 (mưa rồi), 我二十岁了 (tôi 20 tuổi rồi). 不…了 = không … nữa. Giống chữ "rồi" trong tiếng Việt.
+X: 下雨了，我们回家吧。|It's raining now. Let's go home.|Mưa rồi, mình về nhà đi.
+X: 他有女朋友了。|He has a girlfriend now.|Anh ấy có bạn gái rồi.
+X: 我不想吃了。|I don't want to eat any more.|Tôi không muốn ăn nữa.
+Q: 现在十一点____，睡觉吧。|了|的|吗|很|It has become eleven.~Đã 11 giờ rồi.
+Q: 天气冷____，多穿衣服。|了|吗|的|过|The weather has changed.~Thời tiết đã thay đổi.
+Q: 我不喝____，谢谢。|了|呢|吗|的|Not any more: 不…了.~Không … nữa: 不…了.
+Q: 我的病好____。|了|吗|的|很|I was ill and now I'm well.~Trước ốm, giờ khỏi rồi.
+F: 我儿子会说话了。|我儿子了会说话。|我儿子会了说话了吗的。|Change 了 goes at the end.~了 chỉ thay đổi đặt cuối câu.
+# g149|1|在, 正在…呢: happening now|在, 正在…呢: đang làm gì|Subject + 在 / 正在 + verb (+ 呢)
+E: Put 在 or 正在 before the verb for an action going on now. 呢 at the end is optional and sounds natural. The negative is 没在 or just 没.
+V: Đặt 在 hoặc 正在 trước động từ để nói việc ĐANG diễn ra. 呢 ở cuối có thể có hoặc không, nghe tự nhiên hơn. Phủ định: 没在 hoặc 没.
+X: 我正在打电话。|I'm on the phone.|Tôi đang gọi điện thoại.
+X: 你在做什么呢？|What are you doing?|Bạn đang làm gì thế?
+X: 孩子睡觉呢。|The child is sleeping.|Em bé đang ngủ.
+Q: 爸爸____看电视。|在|是|很|有|Going on now: 在 + verb.~Đang diễn ra: 在 + động từ.
+Q: 他们正在上课____。|呢|吗的|了吗|吧|正在…呢.~正在…呢.
+Q: 你听，姐姐____唱歌。|正在|昨天|明天|有的|Listen, right now.~Nghe kìa, ngay lúc này.
+Q: 我____在看书，我在写字。|没|不是有|吗|很|Not doing it now: 没在.~Không phải đang làm: 没在.
+F: 妈妈正在做饭。|正在妈妈做饭。|妈妈做饭正在。|正在 stands before the verb.~正在 đứng trước động từ.
+# g150|1|Asking with A 不 A and 呢|Hỏi bằng A 不 A và 呢|Verb 不 verb; 有没有; Noun + 呢？
+E: You can ask yes/no by saying the verb twice with 不: 你去不去？ 你是不是学生？ With 有 it is 有没有. Do not add 吗. Noun + 呢 asks "and what about…?" or "where is…?".
+V: Hỏi có/không bằng cách lặp động từ với 不: 你去不去？ 你是不是学生？ Với 有 thì là 有没有. Khi đó KHÔNG thêm 吗. Danh từ + 呢 = "còn … thì sao?" hoặc "… đâu rồi?".
+X: 你喝不喝茶？|Do you want some tea or not?|Bạn có uống trà không?
+X: 你有没有中文书？|Do you have any Chinese books?|Bạn có sách tiếng Trung không?
+X: 我很好，你呢？|I'm fine. And you?|Tôi khỏe, còn bạn?
+Q: 你____他的女朋友？|是不是|是吗|不是是|是没|是不是, no 吗.~是不是, không cần 吗.
+Q: 你家____狗？|有没有|有不有|不有|没是有|有没有, never 有不有.~有没有, không nói 有不有.
+Q: 我去超市，你____？|呢|吗|的|吧了|"What about you?"~"Còn bạn thì sao?"
+Q: 这个菜好吃____？|不好吃|没好吃|吗不|是不|Adjective: 好吃不好吃.~Tính từ: 好吃不好吃.
+F: 你会不会开车？|你会不会开车吗？|你会开不车？|A 不 A already asks, so no 吗.~A 不 A đã là câu hỏi, không thêm 吗.
+# g151|1|怎么 and 怎么样|怎么 và 怎么样|怎么 + verb; noun + 怎么样？
+E: 怎么 + verb asks how to do something: 怎么去？ 怎么读？ 怎么了 = what's wrong. 怎么样 comes at the end and asks what something is like, or makes a suggestion.
+V: 怎么 + động từ = làm thế nào: 怎么去？ 怎么读？ 怎么了 = sao thế, có chuyện gì. 怎么样 đứng cuối câu, hỏi "thế nào" hoặc đề nghị "… được không?".
+X: 这个字怎么写？|How do you write this character?|Chữ này viết thế nào?
+X: 今天天气怎么样？|What's the weather like today?|Hôm nay thời tiết thế nào?
+X: 你怎么了？|What's wrong?|Bạn sao thế?
+Q: 你____去医院？——我坐车去。|怎么|怎么样|什么|哪|How to get there: 怎么 + verb.~Đi bằng cách nào: 怎么 + động từ.
+Q: 你的新工作____？|怎么样|怎么|什么|几|What is it like: 怎么样 at the end.~Thế nào: 怎么样 ở cuối câu.
+Q: 你____了？生病了吗？|怎么|什么|哪儿|多少|"What's wrong?": 怎么了.~"Sao thế?": 怎么了.
+Q: 我们明天去看电影，____？|怎么样|怎么|什么样吗|谁|Making a suggestion.~Đưa ra đề nghị.
+F: 这个菜怎么做？|怎么这个菜做？|这个菜做怎么样吗？|怎么 goes right before the verb.~怎么 đứng ngay trước động từ.
+# g152|1|吧, 一下, 请, 不要: asking politely|吧, 一下, 请, 不要: nói cho lịch sự|请 + verb; verb + 一下; … 吧; 不要 + verb
+E: 吧 at the end makes a suggestion (let's…) or a guess. Verb + 一下 makes a request softer: "just a moment". 请 + verb = please. 不要 + verb = don't.
+V: 吧 ở cuối: rủ rê, đề nghị (… đi, nhé) hoặc đoán (chắc là …). Động từ + 一下 làm câu nhẹ hơn (… một chút). 请 + động từ = xin mời. 不要 + động từ = đừng.
+X: 我们回家吧。|Let's go home.|Mình về nhà đi.
+X: 请您看一下。|Please have a look.|Mời anh xem qua ạ.
+X: 不要在这里打电话。|Don't make phone calls here.|Đừng gọi điện thoại ở đây.
+Q: 太晚了，我们回家____。|吧|吗|呢|的|A suggestion: 吧.~Đề nghị: 吧.
+Q: 我可以问____吗？|一下|一点儿|一个|一些的|Verb + 一下.~Động từ + 一下.
+Q: ____坐，喝点儿茶吧。|请|叫|想|会|Inviting someone: 请.~Mời: 请.
+Q: 你是中国人____？|吧|的吧吗|了呢|不|A guess: 吧.~Đoán: 吧 (chắc là).
+F: 你休息一下吧。|你一下休息吧。|吧你休息一下。|Verb + 一下 + 吧.~Động từ + 一下 + 吧.
+# g153|1|和, 对 and 还|和, 对 và 还|A 和 B; 对 + person + adjective / verb; 还 + verb
+E: 和 joins nouns only: 我和你. It does not join two sentences. 对 = to, towards: 对你很好. 还 = still, or "also" when you add more: 我还想买水果.
+V: 和 chỉ nối danh từ: 我和你. KHÔNG dùng 和 để nối hai câu. 对 = đối với: 对你很好 (tốt với bạn). 还 = vẫn còn, hoặc "còn … nữa" khi thêm ý: 我还想买水果.
+X: 我和妹妹都喜欢猫。|My younger sister and I both like cats.|Tôi và em gái đều thích mèo.
+X: 老师对我们很好。|The teacher is good to us.|Cô giáo rất tốt với chúng tôi.
+X: 他还在公司。|He is still at the office.|Anh ấy vẫn ở công ty.
+Q: 桌子上有一本书____一个手机。|和|也|都|还是有|Joining two nouns: 和.~Nối hai danh từ: 和.
+Q: 他____朋友非常好。|对|给的|是|在|Good to friends: 对.~Tốt với bạn bè: 对.
+Q: 现在十点了，姐姐____没起床。|还|都也|和|再|Still not: 还没.~Vẫn chưa: 还没.
+Q: 我买了牛奶，____买了面包。|还|和|都|很|Adding one more action: 还.~Thêm một việc nữa: 还.
+F: 爸爸和妈妈在家。|爸爸在家和妈妈在家。|和爸爸妈妈在家。|和 between two nouns.~和 đứng giữa hai danh từ.
+# g154|1|Words that split: 睡觉, 上课, 生病|Từ ly hợp: 睡觉, 上课, 生病|睡觉 → 睡了八个小时; 上课 → 上了两个小时课
+E: Some verbs are really verb + noun: 睡觉, 上课, 上班, 生病, 看病, 说话, 做饭, 打电话. 了 or a length of time goes in the middle: 睡了八个小时. They take no other object after them.
+V: Một số động từ thực ra là động từ + danh từ: 睡觉, 上课, 上班, 生病, 看病, 说话, 做饭, 打电话. 了 hoặc khoảng thời gian chen vào GIỮA: 睡了八个小时. Phía sau không thêm tân ngữ khác nữa.
+X: 昨天我睡了八个小时。|I slept eight hours last night.|Hôm qua tôi ngủ tám tiếng.
+X: 他生病了，去医院看病了。|He's ill and has gone to the hospital.|Anh ấy ốm, đi bệnh viện khám rồi.
+X: 我们上了两个小时课。|We had class for two hours.|Chúng tôi học hai tiếng.
+Q: 你昨天睡了____？|几个小时|小时几个|几个点了|多少岁|Time goes after 睡了.~Khoảng thời gian đứng sau 睡了.
+Q: 我给妈妈____。|打了电话|电话打了|打电话妈妈|电话打妈妈|给 + person + 打电话.~给 + người + 打电话.
+Q: 明天我不____班。|上|做|是|开|上班: to go to work.~上班: đi làm.
+Q: 他在房间里____觉。|睡|做|打|上|睡觉: to sleep.~睡觉: ngủ.
+F: 我们上课上了一个小时。|我们上课了一个小时课。|我们一个小时上课了课。|Repeat the verb, then the time.~Lặp lại động từ rồi mới nói thời gian.
+# g155|1|第一, 有的…有的…, and dropping the noun|第一, 有的…有的…, và lược danh từ|第 + number + measure word; 有的 A，有的 B; adjective / verb + 的
+E: 第 makes order numbers: 第一天, 第二个. 有的…有的… = some… others…. After 的 you can leave out a known noun: 大的 = the big one, 我的 = mine.
+V: 第 tạo số thứ tự: 第一天 (ngày đầu tiên), 第二个 (cái thứ hai). 有的…有的… = có người/cái…, có người/cái…. Sau 的 có thể bỏ danh từ đã rõ: 大的 = cái to, 我的 = cái của tôi.
+X: 今天是我第一天上课。|Today is my first day of class.|Hôm nay là ngày đầu tiên tôi đi học.
+X: 有的同学喝茶，有的喝水。|Some classmates drink tea and others drink water.|Có bạn uống trà, có bạn uống nước.
+X: 这个杯子太大了，有小的吗？|This cup is too big. Do you have a small one?|Cái cốc này to quá, có cái nhỏ không?
+Q: 你是____个来的，请坐。|第一|一第|一个的第|首|The first one to arrive: 第一个.~Người đến đầu tiên: 第一个.
+Q: 学生很多，____在看书，有的在写字。|有的|有些人的是|有点儿|一下|有的…有的….~有的…有的….
+Q: 我不要新____，我要那个。|的|了|吗|个|"the new one": 新的.~"cái mới": 新的.
+Q: 那本中文书是____。|老师的|老师|的老师|老师了|The teacher's: 老师的.~Của thầy: 老师的.
+F: 我要第三个。|我要三第个。|我要第三的个。|第 + number + measure word.~第 + số + lượng từ.
+# g156|2|过: have done before|过: đã từng|Verb + 过; 没 (有) + verb + 过
+E: 过 after a verb says you have had the experience at least once. The negative is 没…过. Compare: 我去过北京 (I've been there before) and 我去北京了 (I went, or have gone).
+V: 过 sau động từ = đã từng làm việc đó ít nhất một lần. Phủ định: 没…过 (chưa từng). So sánh: 我去过北京 (từng đi rồi) và 我去北京了 (đã đi, đang ở đó hoặc vừa đi).
+X: 你去过中国吗？|Have you ever been to China?|Bạn từng đi Trung Quốc chưa?
+X: 我没吃过这个菜。|I've never eaten this dish.|Tôi chưa từng ăn món này.
+X: 这本书我看过两次。|I've read this book twice.|Quyển này tôi đọc hai lần rồi.
+Q: 我没坐____飞机。|过|了|着|的|Never done: 没…过.~Chưa từng: 没…过.
+Q: 你学____汉语吗？——学过。|过|着|得|地|The answer has 过.~Câu trả lời có 过.
+Q: 他去过三____北京。|次|个|本|件|Number of times: 次.~Số lần: 次.
+Q: 他____来过我家。|没|不|别|很|Negative of 过: 没.~Phủ định của 过: 没.
+F: 我没看过那个电影。|我不看过那个电影。|我没看那个电影过了。|没 + verb + 过.~没 + động từ + 过.
+# g157|2|着: a state that goes on|着: trạng thái kéo dài|Verb + 着; place + verb + 着 + thing
+E: 着 shows a state that stays: 门开着 = the door is open. Use it for what someone is wearing or holding: 她穿着一件白色的衣服. Place + verb + 着 describes a scene: 门上写着两个字.
+V: 着 chỉ trạng thái đang giữ nguyên: 门开着 = cửa đang mở. Dùng khi tả đang mặc, đang cầm gì: 她穿着一件白色的衣服. Nơi chốn + động từ + 着 để tả cảnh: 门上写着两个字.
+X: 门开着，请进。|The door is open. Come in, please.|Cửa đang mở, mời vào.
+X: 他手里拿着一本书。|He's holding a book.|Tay anh ấy đang cầm một quyển sách.
+X: 椅子上坐着一个小孩儿。|A small child is sitting on the chair.|Trên ghế có một đứa bé đang ngồi.
+Q: 她穿____一条红色的裤子。|着|过去|得|地|What she is wearing now: 着.~Đang mặc: 着.
+Q: 门上写____“休息”。|着|过|吗|得|Place + verb + 着.~Nơi chốn + động từ + 着.
+Q: 房间里的电视还开____呢。|着|过|完|得|Still on: 着.~Vẫn đang bật: 着.
+Q: 他笑____说：“没事。”|着|过|完|了的|Doing one thing while doing another: verb 1 + 着 + verb 2.~Vừa … vừa: động từ 1 + 着 + động từ 2.
+F: 桌子上写着他的名字。|桌子上着写他的名字。|桌子上写他的名字着。|着 goes right after the verb.~着 đứng ngay sau động từ.
+# g158|2|比: comparing|比: so sánh hơn|A 比 B + adjective (+ 一点儿 / 得多 / number)
+E: A 比 B + adjective = A is more … than B. Say how much after the adjective: 高一点儿, 高得多, 大三岁. Never use 很 or 非常 in this sentence.
+V: A 比 B + tính từ = A … hơn B. Mức chênh đặt SAU tính từ: 高一点儿 (một chút), 高得多 (nhiều), 大三岁 (3 tuổi). Câu có 比 KHÔNG dùng 很, 非常.
+X: 今天比昨天热。|Today is hotter than yesterday.|Hôm nay nóng hơn hôm qua.
+X: 坐地铁比坐公交车快得多。|The metro is much faster than the bus.|Đi tàu điện ngầm nhanh hơn xe buýt nhiều.
+X: 我哥哥比我大三岁。|My older brother is three years older than me.|Anh trai hơn tôi ba tuổi.
+Q: 这个包____那个包贵。|比|很|最|跟|Comparing two things: 比.~So sánh hai thứ: 比.
+Q: 他比我高____。|一点儿|很|非常|太|How much taller goes last.~Mức chênh đứng cuối.
+Q: 白色的比黑色的____。|好看|很好看|太好看|非常好看|No 很, 太 or 非常 with 比.~Có 比 thì không dùng 很, 太, 非常.
+Q: 姐姐比妹妹____。|大五岁|五岁大|很大五岁|大了吗五岁|Adjective + number.~Tính từ + số.
+F: 这条路比那条路长。|这条路比那条路很长。|这条路长比那条路。|A 比 B + adjective.~A 比 B + tính từ.
+# g159|2|没有: not as … as|没有: không bằng|A 没有 B (+ 这么 / 那么) + adjective
+E: A 没有 B + adjective = A is not as … as B. 这么 or 那么 can come before the adjective. It is the usual way to say "less".
+V: A 没有 B + tính từ = A không … bằng B. Có thể thêm 这么 hoặc 那么 trước tính từ. Đây là cách phủ định thường dùng của câu so sánh.
+X: 今天没有昨天热。|Today isn't as hot as yesterday.|Hôm nay không nóng bằng hôm qua.
+X: 弟弟没有我高。|My younger brother isn't as tall as me.|Em trai không cao bằng tôi.
+X: 这里的东西没有网上那么便宜。|Things here aren't as cheap as online.|Đồ ở đây không rẻ như trên mạng.
+Q: 我的汉语____他的那么好。|没有|不|不有|没比|Not as good as: 没有.~Không bằng: 没有.
+Q: 弟弟今年有我____高了。|这么|什么|怎么|多少|有 + B + 这么 + adjective.~有 + B + 这么 + tính từ.
+Q: 公交车没有地铁____。|快|很快|快得多了|最快|Just the adjective.~Chỉ cần tính từ.
+Q: 这个房间没有那个____大。|那么|怎么|多么了|什么|那么 for the thing farther away.~那么 cho vật ở xa.
+F: 我没有姐姐高。|我不姐姐高。|我没有高姐姐。|A 没有 B + adjective.~A 没有 B + tính từ.
+# g160|2|最, 好, 多: how much|最, 好, 多: mức độ|最 + adjective / verb; 好 + adjective; 多 + adjective？
+E: 最 = the most: 最高, 最喜欢. 好 before an adjective means "so": 好漂亮！ 多 + adjective asks how: 多高？ 多远？ 多长时间？
+V: 最 = nhất, đứng TRƯỚC tính từ (ngược tiếng Việt): 最高 = cao nhất, 最喜欢 = thích nhất. 好 trước tính từ = "… quá": 好漂亮！ 多 + tính từ để hỏi: 多高？ (cao bao nhiêu) 多远？ 多长时间？
+X: 我最喜欢绿色。|I like green best.|Tôi thích màu xanh lá nhất.
+X: 他是我们班最高的学生。|He's the tallest student in our class.|Cậu ấy cao nhất lớp tôi.
+X: 从你家到公司要多长时间？|How long does it take from your home to the office?|Từ nhà bạn đến công ty mất bao lâu?
+Q: 奶奶做的鱼____好吃。|最|比|没|多少|The most delicious: 最.~Ngon nhất: 最.
+Q: 机场离这儿____远？|多|几|什么|哪|How far: 多远.~Xa bao nhiêu: 多远.
+Q: 这个花____漂亮啊！|好|比|没有|几|Exclamation: 好漂亮.~Cảm thán: 好漂亮.
+Q: 你____喜欢吃什么水果？|最|比|太了|多|Like best: 最喜欢.~Thích nhất: 最喜欢.
+F: 这是最贵的手表。|这是贵最的手表。|这是最贵手表的。|最 + adjective + 的 + noun.~最 + tính từ + 的 + danh từ.
+# g161|2|得: how well something is done|得: làm thế nào, tốt hay kém|Verb + 得 + 很 + adjective
+E: To say how someone does something, put 得 after the verb, then the description: 他跑得很快. The negative goes after 得: 说得不好. With an object, say the verb twice or put the object first: 他说汉语说得很好 / 他汉语说得很好.
+V: Muốn nói làm việc gì NHƯ THẾ NÀO: động từ + 得 + mô tả: 他跑得很快 (chạy nhanh). Phủ định đặt sau 得: 说得不好. Nếu có tân ngữ thì lặp động từ hoặc đưa tân ngữ lên trước: 他说汉语说得很好 / 他汉语说得很好.
+X: 你汉语说得真好！|You speak Chinese really well!|Bạn nói tiếng Trung giỏi thật!
+X: 妹妹跑得没有我快。|My younger sister doesn't run as fast as me.|Em gái chạy không nhanh bằng tôi.
+X: 昨天我睡得很晚。|I went to bed late last night.|Hôm qua tôi ngủ rất muộn.
+Q: 他 唱歌 唱 ____ 很 好听。|得|的|地|着|Verb + 得 + how.~Động từ + 得 + mô tả.
+Q: 你今天来得____早！|真|没|过|比|得 + 真 + adjective.~得 + 真 + tính từ.
+Q: 老师说得____，我没听懂。|太快了|快太|很快吗的|不太了|得 + 太快了.~得 + 太快了.
+Q: 我汉字写得____好。|不|没|没有了|别|The negative goes after 得.~Phủ định đặt sau 得.
+F: 他做饭做得很好吃。|他做饭得很好吃。|他得做饭很好吃。|Repeat the verb before 得.~Lặp động từ trước 得.
+# g162|2|Results: 完, 懂, 错, 好, 到|Kết quả: 完, 懂, 错, 好, 到|Verb + 完 / 懂 / 错 / 好 / 会 (+ 了); 没 + verb + result
+E: A second word after the verb gives the result: 吃完 finish eating, 听懂 understand, 写错 write wrongly, 做好 do properly, 学会 learn how. Use 没 for the negative: 没听懂.
+V: Từ thứ hai sau động từ cho biết KẾT QUẢ: 吃完 ăn xong, 听懂 nghe hiểu, 写错 viết sai, 做好 làm xong/tốt, 学会 học được. Phủ định dùng 没: 没听懂.
+X: 我写完汉字了。|I've finished writing the characters.|Tôi viết xong chữ Hán rồi.
+X: 对不起，我没听懂。|Sorry, I didn't understand.|Xin lỗi, tôi nghe không hiểu.
+X: 这个字你写错了。|You wrote this character wrong.|Chữ này bạn viết sai rồi.
+Q: 这本书我看____了，给你吧。|完|错|懂过|坏的|Finished reading: 看完.~Đọc xong: 看完.
+Q: 他说得太快，我没听____。|懂|坏|会过|开|Understand by listening: 听懂.~Nghe hiểu: 听懂.
+Q: 我____听懂老师的问题。|没|不是|别|很|Result not reached: 没.~Chưa đạt kết quả: 没.
+Q: 对不起，我打____电话了。|错|完了|懂|开始|Wrong number: 打错.~Gọi nhầm: 打错.
+F: 我吃完饭了。|我吃饭完了。|我完吃饭了。|Verb + 完 + object.~Động từ + 完 + tân ngữ.
+# g163|2|Direction: 来, 去, 上, 下, 进, 出, 回|Hướng: 来, 去, 上, 下, 进, 出, 回|上 / 下 / 进 / 出 / 回 / 过 + 来 / 去; verb + direction
+E: 来 = towards the speaker, 去 = away. Combine: 上来, 下去, 进来, 出去, 回来, 过来. They can follow another verb: 走进来, 跑出去. A place goes in the middle: 回家去, 进教室来.
+V: 来 = về phía người nói, 去 = ra xa. Ghép lại: 上来 (lên đây), 下去 (xuống đó), 进来 (vào đây), 出去 (ra ngoài), 回来 (về đây), 过来 (lại đây). Có thể theo sau động từ khác: 走进来, 跑出去. Nơi chốn chen giữa: 回家去, 进教室来.
+X: 外面冷，快进来！|It's cold outside. Come in, quick!|Ngoài lạnh, vào nhanh đi!
+X: 他从楼上跑下来了。|He ran down from upstairs.|Anh ấy từ trên lầu chạy xuống.
+X: 爸爸什么时候回来？|When is Dad coming back?|Khi nào bố về?
+Q: 我在楼上，你____吧。|上来|上去|下来|出去|Up, towards me: 上来.~Lên phía tôi: 上来.
+Q: 妈妈不在家，她____了。|出去|进来|上来|起来|She has gone out: 出去.~Đi ra ngoài: 出去.
+Q: 你看，小狗跑____了！|过来|起床|回答|开始|Running over to us: 跑过来.~Chạy lại đây: 跑过来.
+Q: 八点了，快____！|起来|下去|过去|进去|Get up: 起来.~Dậy: 起来.
+F: 他回家去了。|他回去家了。|他家回去了。|The place goes between 回 and 去.~Nơi chốn đứng giữa 回 và 去.
+# g164|2|是…的: when, where, how it happened|是…的: nhấn mạnh khi nào, ở đâu, bằng cách nào|(是) + time / place / way / person + verb + 的
+E: When you both know that something happened and want to give the time, place, way or person, use 是…的: 我是坐飞机来的. 是 can be dropped, but not in 不是. Do not use 了 here.
+V: Khi việc đã xảy ra và muốn nhấn mạnh thời gian, nơi chốn, cách thức hoặc người làm thì dùng 是…的: 我是坐飞机来的 (tôi đến BẰNG MÁY BAY). Có thể bỏ 是, nhưng 不是 thì không bỏ. Không dùng 了.
+X: 你是什么时候来的？|When did you come?|Bạn đến từ khi nào?
+X: 我是在网上买的。|I bought it online.|Tôi mua trên mạng.
+X: 这个菜是我做的。|I'm the one who made this dish.|Món này là tôi nấu.
+Q: 他是昨天到____。|的|了|过|着|是 + time + verb + 的.~是 + thời gian + động từ + 的.
+Q: 你____怎么来的？——我是走路来的。|是|在|有|很|Asking how someone came.~Hỏi đến bằng cách nào.
+Q: 我不____坐地铁来的，是打车来的。|是|有|在|会|The negative is 不是…的.~Phủ định: 不是…的.
+Q: 这本书是在____买的？|哪儿|什么|谁|几|Asking where.~Hỏi ở đâu.
+F: 我是去年开始学汉语的。|我是去年开始学汉语了。|我去年是的开始学汉语。|是…的, not 了.~是…的, không dùng 了.
+# g165|2|因为…所以, 虽然…但是|因为…所以, 虽然…但是|因为 A，所以 B; 虽然 A，但是 B
+E: 因为 gives the reason and 所以 the result. 虽然 = although and 但是 = but. In Chinese you use both words of the pair. 但 is a shorter 但是.
+V: 因为 (vì) nêu lý do, 所以 (nên) nêu kết quả. 虽然 (tuy) … 但是 (nhưng). Tiếng Trung thường dùng ĐỦ CẶP, giống tiếng Việt. 但 là dạng ngắn của 但是.
+X: 因为下雨，所以我没去跑步。|I didn't go running because it was raining.|Vì trời mưa nên tôi không đi chạy.
+X: 虽然很累，但是我很快乐。|Although I'm tired, I'm happy.|Tuy mệt nhưng tôi rất vui.
+X: 我想去，但没有时间。|I want to go, but I don't have time.|Tôi muốn đi nhưng không có thời gian.
+Q: 因为他生病了，____没来上课。|所以|但是|虽然|还是|Reason → result: 所以.~Lý do → kết quả: 所以.
+Q: 虽然这个手机很贵，____很好。|但是|所以|因为|那么|虽然…但是….~虽然…但是….
+Q: ____太晚了，所以没有公交车了。|因为|虽然|但是|可能|The reason comes first: 因为.~Lý do đứng trước: 因为.
+Q: ____我学了一年，但是说得不好。|虽然|因为|所以|还是|Although: 虽然.~Tuy: 虽然.
+F: 因为很忙，所以他没来。|因为很忙，但是他没来。|虽然很忙，所以他没来。|因为 goes with 所以.~因为 đi với 所以.
+# g166|2|还是: or, had better|还是: hay là, tốt hơn là|A 还是 B？; 还是…吧
+E: In a question 还是 means "or": 你喝茶还是喝咖啡？ Do not add 吗. 还是…吧 gives advice: we'd better…: 我们还是坐地铁吧.
+V: Trong câu hỏi, 还是 = "hay": 你喝茶还是喝咖啡？ Không thêm 吗. 还是…吧 đưa lời khuyên: "… thì hơn": 我们还是坐地铁吧 (đi tàu điện ngầm thì hơn).
+X: 你坐飞机去还是坐火车去？|Are you going by plane or by train?|Bạn đi máy bay hay tàu hỏa?
+X: 你要大的还是小的？|Do you want the big one or the small one?|Bạn lấy cái to hay cái nhỏ?
+X: 下雨了，我们还是打车吧。|It's raining. We'd better take a taxi.|Mưa rồi, mình gọi taxi thì hơn.
+Q: 你喜欢红色____白色？|还是|所以|但是|吗|Choice question: 还是.~Câu hỏi lựa chọn: 还是.
+Q: 太贵了，我们____别买了吧。|还是|因为|虽然|比|Advice: 还是…吧.~Lời khuyên: 还是…吧.
+Q: 你今天去还是明天去____？|呢|吗|吧了|的|No 吗 with 还是; 呢 is fine.~Có 还是 thì không dùng 吗, dùng 呢 được.
+Q: 你想喝奶茶还是____？|喝咖啡|咖啡吗|不喝吗|和咖啡|A 还是 B.~A 还是 B.
+F: 你去还是他去？|你去还是他去吗？|还是你去他去吗？|还是 already makes it a question.~还是 đã tạo thành câu hỏi.
+# g167|2|从, 到, 离, 往|从, 到, 离, 往|从 A 到 B; A 离 B + 远 / 近; 往 + direction + verb
+E: 从 = from, 到 = to: 从家到公司, 从八点到十点. 离 measures distance between two places: 我家离公司很近. 往 = towards: 往左走. All go before the verb.
+V: 从 = từ, 到 = đến: 从家到公司, 从八点到十点. 离 = cách (khoảng cách giữa hai nơi): 我家离公司很近. 往 = về phía: 往左走 (rẽ trái). Các từ này đều đứng trước động từ.
+X: 从我家到学校要十分钟。|It takes ten minutes from my home to school.|Từ nhà tôi đến trường mất mười phút.
+X: 车站离这儿不远。|The station isn't far from here.|Bến xe cách đây không xa.
+X: 往前走，医院在左边。|Go straight. The hospital is on the left.|Đi thẳng, bệnh viện ở bên trái.
+Q: 我____早上八点到中午十二点上课。|从|离|往|比|From … to …: 从…到….~Từ … đến …: 从…到….
+Q: 我们学校____地铁站很近。|离|从|往|在|Distance: 离.~Khoảng cách: 离.
+Q: 请____右走。|往|离|从|给|Direction: 往.~Hướng: 往.
+Q: 他是____北京来的。|从|离|往|比|Coming from: 从.~Đến từ: 从.
+F: 我 家 离 机场 很 远。|我 家 从 机场 很 远。|我 家 很 远 离 机场 的。|A 离 B + 远 / 近.~A 离 B + 远 / 近.
+# g168|2|给, 跟, 对: before the person|给, 跟, 对: đứng trước người|给 / 跟 / 对 + person + verb
+E: The person comes before the verb. 给 = to or for: 给妈妈打电话, 给我介绍. 跟 = with: 跟朋友一起去. 对 = to: 对我说, 对我笑. After some verbs 给 comes later: 送给你, 拿给我.
+V: Người đứng TRƯỚC động từ (ngược tiếng Việt). 给 = cho: 给妈妈打电话 (gọi cho mẹ). 跟 = với, cùng: 跟朋友一起去. 对 = với, về phía: 对我说, 对我笑. Với một số động từ, 给 đứng sau: 送给你 (tặng cho bạn).
+X: 我晚上给你打电话。|I'll call you this evening.|Tối tôi gọi cho bạn.
+X: 她跟妈妈一起去商场了。|She went to the shopping centre with her mum.|Cô ấy đi trung tâm thương mại với mẹ.
+X: 这块手表送给你。|This watch is for you.|Cái đồng hồ này tặng bạn.
+Q: 请你____我们介绍一下。|给|从|离|比|Introduce to us: 给.~Giới thiệu cho chúng tôi: 给.
+Q: 我想____你一起学习。|跟|给|对|往|Together with: 跟…一起.~Cùng với: 跟…一起.
+Q: 他____我说：“别走！”|对|从|离|比|Say to someone: 对.~Nói với ai: 对.
+Q: 生日的时候，丈夫送____我一条裤子。|给|跟|对|从|Give as a present: 送给.~Tặng cho: 送给.
+F: 我给他打电话。|我打电话他。|我打电话给了他给。|给 + person + 打电话.~给 + người + 打电话.
+# g169|2|让, 请, 叫: having someone do something|让, 请, 叫: bảo, mời, nhờ ai làm gì|A 让 / 请 / 叫 B + verb
+E: 让 = let or make: 妈妈不让我去. 请 = invite or ask politely: 我请你吃饭. 叫 = tell: 老师叫你过去. 不 or 没 goes before 让, not before the second verb.
+V: 让 = để, cho, bảo: 妈妈不让我去 (mẹ không cho tôi đi). 请 = mời, nhờ: 我请你吃饭 (tôi mời bạn ăn). 叫 = bảo, gọi: 老师叫你过去. 不, 没 đứng trước 让, không đứng trước động từ thứ hai.
+X: 妈妈让我早点儿睡觉。|Mum tells me to go to bed earlier.|Mẹ bảo tôi ngủ sớm.
+X: 今天我请大家喝咖啡。|Coffee is on me today.|Hôm nay tôi mời mọi người uống cà phê.
+X: 医生不让他喝茶。|The doctor doesn't allow him to drink tea.|Bác sĩ không cho anh ấy uống trà.
+Q: 老师____我们写十个字。|让|给|跟|比|Telling someone to do: 让.~Bảo ai làm: 让.
+Q: 晚上我____你吃饭吧。|请|对|从|过|Treating someone: 请.~Mời: 请.
+Q: 爸爸____让我玩手机。|不|很|别没|的|Not allow: 不让.~Không cho: 不让.
+Q: 外面有人找你，他____你出去。|叫|跟|离|比|Calling someone: 叫.~Gọi, bảo: 叫.
+F: 妈妈不让我出去。|妈妈让我不出去了吗的。|妈妈我不让出去。|A 不让 B + verb.~A 不让 B + động từ.
+# g170|2|一…就…, 就 and 再|一…就…, 就 và 再|一 A 就 B; time + 就; A 再 B
+E: 一 A 就 B = as soon as A, B. 就 also shows that something is early or quick: 他五点就起床了. 再 between two actions = and only then: 吃完饭再走.
+V: 一 A 就 B = vừa A là B, hễ A thì B. 就 còn cho thấy việc sớm hoặc nhanh: 他五点就起床了 (mới 5 giờ đã dậy). 再 giữa hai việc = rồi hẵng: 吃完饭再走 (ăn xong rồi hẵng đi).
+X: 我一到家就给你打电话。|I'll call you as soon as I get home.|Tôi vừa về đến nhà là gọi cho bạn.
+X: 他六点就来了。|He was here as early as six.|Mới 6 giờ anh ấy đã đến.
+X: 我们吃完饭再走吧。|Let's finish eating before we go.|Mình ăn xong rồi hẵng đi.
+Q: 我一下班____回家。|就|再|还|也|一…就….~一…就….
+Q: 电影八点开始，他七点____到了。|就|再|还没|别|Earlier than needed: 就.~Sớm hơn cần thiết: 就.
+Q: 你休息一下____写吧。|再|就是|过|还|First rest, then write: 再.~Nghỉ rồi hẵng viết: 再.
+Q: 他____看书就想睡觉。|一|再|还|都|一…就….~一…就….
+F: 我一起床就喝水。|我就起床一喝水。|一我起床就喝水的。|Subject + 一 A 就 B.~Chủ ngữ + 一 A 就 B.
+# g171|2|要…了, 快要…了, 都…了|要…了, 快要…了, 都…了|要 / 快要 / 就要 + verb + 了; 都 + time + 了
+E: 要…了 and 快要…了 say that something is about to happen: 快要下雨了. With an exact time use 就要: 他明天就要走了. 都…了 = already, with surprise that it is late: 都十点了！
+V: 要…了, 快要…了 = sắp: 快要下雨了 (sắp mưa rồi). Có thời gian cụ thể thì dùng 就要: 他明天就要走了. 都…了 = đã … rồi (chê là muộn, nhiều): 都十点了！
+X: 快要下雨了，快走吧。|It's about to rain. Let's hurry.|Sắp mưa rồi, đi nhanh lên.
+X: 我们下个月就要考试了。|We have our exam next month.|Tháng sau chúng tôi thi rồi.
+X: 都八点了，你还不起床？|It's already eight and you're still not up?|Tám giờ rồi mà bạn chưa dậy à?
+Q: 快要过年____，我想回家。|了|的|过|吗|快要…了.~快要…了.
+Q: 飞机明天____到了。|就要|快要|都要|正|With an exact time: 就要…了.~Có thời gian cụ thể: 就要…了.
+Q: ____十二点了，他还没睡。|都|别|就要吗|往|Already so late: 都…了.~Đã muộn thế rồi: 都…了.
+Q: 我____到家了，你等我一会儿。|快要|已经没|昨天|都没|Almost home: 快要…了.~Sắp về đến nhà: 快要…了.
+F: 电影快要开始了。|电影要快开始了的。|电影开始快要了。|快要 + verb + 了.~快要 + động từ + 了.
+# g172|2|别 and 已经, 正, 还|别 và 已经, 正, 还|别 + verb (+ 了); 已经…了; 正…呢; 还没…呢
+E: 别 = don't, a shorter 不要. 别…了 = stop doing it. 已经…了 = already. 正…呢 = just then. 还没…呢 = not yet.
+V: 别 = đừng (ngắn hơn 不要). 别…了 = đừng … nữa. 已经…了 = đã … rồi. 正…呢 = đang đúng lúc. 还没…呢 = vẫn chưa.
+X: 别说话，孩子在睡觉。|Don't talk. The child is sleeping.|Đừng nói chuyện, em bé đang ngủ.
+X: 他已经回家了。|He has already gone home.|Anh ấy về nhà rồi.
+X: 我还没准备好呢。|I'm not ready yet.|Tôi vẫn chưa chuẩn bị xong.
+Q: 太晚了，____看手机了。|别|没|不是|离|Stop doing it: 别…了.~Đừng … nữa: 别…了.
+Q: 我____吃过饭了，谢谢。|已经|别|快要|还没|Already: 已经.~Đã … rồi: 已经.
+Q: 考试____没开始呢。|还|别|就要|已经|Not yet: 还没.~Vẫn chưa: 还没.
+Q: 我____想给你打电话呢。|正|别|过|离|Just about to: 正.~Đang định: 正.
+F: 你别走了。|你走别了。|别你走了的。|别 goes before the verb.~别 đứng trước động từ.
+# g173|2|Saying it twice: 看看, 高高兴兴|Lặp từ: 看看, 高高兴兴|AA, A一A, A了A, ABAB; adjective AABB
+E: Repeating a verb makes it short and light: 看看, 看一看, 看了看, 休息休息. Repeating an adjective makes it more vivid: 高高的, 高高兴兴, 漂漂亮亮. Do not add 很 to a repeated adjective.
+V: Lặp động từ = làm nhẹ nhàng, một chút: 看看, 看一看, 看了看, 休息休息. Lặp tính từ = tả sinh động hơn: 高高的, 高高兴兴, 漂漂亮亮. Tính từ đã lặp thì KHÔNG thêm 很.
+X: 你看看这个字对不对。|Have a look and see if this character is right.|Bạn xem chữ này đúng không.
+X: 你太累了，休息休息吧。|You're too tired. Have a rest.|Bạn mệt quá rồi, nghỉ một chút đi.
+X: 孩子们高高兴兴地回家了。|The children went home happily.|Bọn trẻ vui vẻ về nhà.
+Q: 我可以____你的新手机吗？|看看|看看了过|很看看|看着的|Have a quick look: 看看.~Xem một chút: 看看.
+Q: 星期天我想在家____。|休息休息|休休息息|休息很息|很休息休息|Two-syllable verb: ABAB.~Động từ hai âm tiết: ABAB.
+Q: 他听了____，说：“这个歌不错。”|听|听听|很听|听过听|Verb + 了 + verb.~Động từ + 了 + động từ.
+Q: 那个女孩儿个子____的。|高高|很高高|高很高|高高很|No 很 with a repeated adjective.~Tính từ lặp không thêm 很.
+F: 我们出去走走吧。|我们出去走走过吧。|我们很走走出去吧。|Repeated verb = do it for a bit.~Lặp động từ = làm một chút.
+# g174|2|How long: 学了三个月|Bao lâu: 学了三个月|Verb + 了 + length of time (+ object); verb + object + verb + 了 + time
+E: The length of time goes after the verb: 我等了十分钟. With an object: 我学了三个月汉语 or 我学汉语学了三个月. With a second 了 at the end it is still going on: 我学了三个月了.
+V: Khoảng thời gian đứng SAU động từ: 我等了十分钟 (đợi mười phút). Có tân ngữ: 我学了三个月汉语 hoặc 我学汉语学了三个月. Thêm 了 cuối câu = tới giờ vẫn đang tiếp tục: 我学了三个月了.
+X: 我等了你半个小时。|I waited for you for half an hour.|Tôi đợi bạn nửa tiếng.
+X: 他在中国住了两年。|He lived in China for two years.|Anh ấy sống ở Trung Quốc hai năm.
+X: 我学汉语学了三个月了。|I've been learning Chinese for three months.|Tôi học tiếng Trung được ba tháng rồi.
+Q: 昨天我睡了____。|九个小时|九点|九小时个|九号|A length of time: 九个小时.~Khoảng thời gian: 九个小时.
+Q: 你学汉语学了____时间了？|多长|几|什么|多远|How long: 多长时间.~Bao lâu: 多长时间.
+Q: 我们休息____吧。|一会儿|一点儿钟|一次的|有时|For a while: 一会儿.~Một lát: 一会儿.
+Q: 我每天跑步____半个小时。|跑|在|了的|做跑|Repeat the verb before the time.~Lặp động từ trước thời gian.
+F: 我看了两个小时电视。|我两个小时看了电视。|我看了电视两个小时的。|Verb + 了 + time + object.~Động từ + 了 + thời gian + tân ngữ.
+# g175|2|每…都, 几, 多, 次|每…都, 几, 多, 次|每 + measure word + noun + 都; 几 / 多 = some, more than; number + 次
+E: 每 = every, and it goes with 都: 我每天都学习. 几 in a statement = a few: 几个朋友. 多 after a number = more than: 二十多个人. 次 counts times and goes after the verb: 去了两次.
+V: 每 = mỗi, thường đi với 都: 我每天都学习 (ngày nào cũng học). 几 trong câu kể = vài: 几个朋友. 多 sau số = hơn: 二十多个人 (hơn hai mươi người). 次 = lần, đứng sau động từ: 去了两次.
+X: 他每天都去跑步。|He goes running every day.|Ngày nào anh ấy cũng chạy bộ.
+X: 我们班有三十多个学生。|There are more than thirty students in our class.|Lớp tôi có hơn ba mươi học sinh.
+X: 我去过几次上海。|I've been to Shanghai a few times.|Tôi từng đi Thượng Hải vài lần.
+Q: 她每天早上____喝咖啡。|都|就要|别|最|每…都….~每…都….
+Q: 这个药一天吃三____。|次|个|位|间|Three times a day: 三次.~Ngày ba lần: 三次.
+Q: 这件衣服三百____块钱。|多|几个|很|都|A little over 300: 三百多.~Hơn 300: 三百多.
+Q: 桌子上有____本书。|几|多少个|哪|多|A few books: 几本书.~Vài quyển sách: 几本书.
+F: 我每个星期天都休息。|我每星期天个都休息。|我都每个星期天休息。|每 + measure word + noun + 都.~每 + lượng từ + danh từ + 都.
+# g176|2|A long description + 的 + noun|Cụm mô tả dài + 的 + danh từ|Verb phrase / sentence + 的 + noun
+E: Whatever describes a noun goes before it, however long, with 的 in between: 妈妈做的菜 = the food Mum makes, 昨天买的衣服 = the clothes bought yesterday. If the noun is clear, drop it: 红色的 = the red one.
+V: Mọi thứ mô tả danh từ đều đứng TRƯỚC, dù dài, và nối bằng 的 (ngược tiếng Việt): 妈妈做的菜 = món mẹ nấu, 昨天买的衣服 = cái áo mua hôm qua. Danh từ đã rõ thì bỏ được: 红色的 = cái màu đỏ.
+X: 这是我昨天买的书。|This is the book I bought yesterday.|Đây là quyển sách tôi mua hôm qua.
+X: 穿红色衣服的女孩儿是我妹妹。|The girl in red is my younger sister.|Cô bé mặc áo đỏ là em gái tôi.
+X: 我喜欢吃妈妈做的鱼。|I like the fish my mum makes.|Tôi thích ăn cá mẹ nấu.
+Q: 他做____菜很好吃。|的|得|地|了过|Description + 的 + noun.~Mô tả + 的 + danh từ.
+Q: 那个____是我的老师。|在喝茶的人|人在喝茶的|喝茶在的人|的人喝茶|The description comes first.~Phần mô tả đứng trước.
+Q: 我想要那个____的包。|绿色|很|买|颜色绿|Colour + 的 + noun.~Màu + 的 + danh từ.
+Q: ____你送给我的手表很好看。|昨天|的昨天|很昨天|昨天了的|The time is part of the description.~Thời gian nằm trong phần mô tả.
+F: 我买的裤子是黑色的。|裤子我买的是黑色的。|我买裤子的是黑色。|Description + 的 + noun.~Mô tả + 的 + danh từ.
+# g177|2|的, 得 or 地|的, 得 hay 地|的 + noun; verb + 得 + how; how + 地 + verb
+E: All three are read "de". 的 comes before a noun: 我的书. 得 comes after a verb: 跑得快. 地 comes between a manner and a verb: 快乐地唱歌.
+V: Cả ba đều đọc là "de". 的 đứng trước DANH TỪ: 我的书. 得 đứng sau ĐỘNG TỪ, trước mô tả: 跑得快. 地 đứng giữa cách thức và ĐỘNG TỪ: 快乐地唱歌 (hát một cách vui vẻ).
+X: 她 是 我 最 好 的 朋友。|She's my best friend.|Cô ấy là bạn thân nhất của tôi.
+X: 他走得很慢。|He walks slowly.|Anh ấy đi rất chậm.
+X: 孩子们快乐地唱着歌。|The children are singing happily.|Bọn trẻ đang vui vẻ hát.
+Q: 这是谁____手机？|的|得|地|着|Before a noun: 的.~Trước danh từ: 的.
+Q: 你写____真漂亮！|得|的|地|过的|After a verb, before the description: 得.~Sau động từ, trước mô tả: 得.
+Q: 他高兴____告诉我：“我考完了！”|地|的|得|着的|Before a verb: 地.~Trước động từ: 地.
+Q: 爸爸做____鱼很好吃。|的|得|地|着过|Description + 的 + noun.~Mô tả + 的 + danh từ.
+F: 他说汉语说得很好。|他说汉语说的很好。|他说汉语说地很好。|Verb + 得 + how.~Động từ + 得 + mô tả.
+# g178|2|自己, 这么, 那么, 这样|自己, 这么, 那么, 这样|自己 + verb; 这么 / 那么 + adjective; 这样 + verb
+E: 自己 = oneself, by oneself: 我自己做. 这么 / 那么 = so: 这么贵！ 这样 / 那样 = like this / like that: 别这样说. 那么 at the start of a sentence = in that case.
+V: 自己 = tự, bản thân: 我自己做 (tôi tự làm). 这么 / 那么 = thế này / thế kia, "… thế": 这么贵！ (đắt thế!). 这样 / 那样 = như thế này / như thế kia: 别这样说. 那么 đầu câu = vậy thì.
+X: 这个菜是我自己做的。|I made this dish myself.|Món này tôi tự nấu.
+X: 你今天怎么这么高兴？|Why are you so happy today?|Sao hôm nay bạn vui thế?
+X: 你看，这个字这样写。|Look, this character is written like this.|Nhìn này, chữ này viết thế này.
+Q: 谢谢，我____能拿。|自己|这么|那样|什么|By myself: 自己.~Tự mình: 自己.
+Q: 外面____冷，你别出去了。|这么|自己|怎么样|这样的|So cold: 这么 + adjective.~Lạnh thế: 这么 + tính từ.
+Q: 别____说，他会不高兴的。|这样|这么冷|自己的|多|Like this: 这样 + verb.~Như thế: 这样 + động từ.
+Q: ____，我们明天八点见。|那么|自己|这么|怎么|In that case: 那么.~Vậy thì: 那么.
+F: 他一个人住，自己做饭。|他一个人住，做自己饭。|他一个人住，做饭自己。|自己 + verb.~自己 + động từ.
+# g179|2|怎么, 为什么, 啊, 呢|怎么, 为什么, 啊, 呢|为什么 / 怎么 + verb phrase？; 可能; … 啊！
+E: 为什么 asks the reason. 怎么 can also mean "how come", with surprise: 你怎么没来？ 可能 = maybe, before the verb. 啊 at the end adds feeling: 真漂亮啊！ 是啊 = yes, that's right.
+V: 为什么 hỏi lý do (vì sao). 怎么 cũng có thể nghĩa là "sao lại" (ngạc nhiên): 你怎么没来？ 可能 = có lẽ, có thể, đứng trước động từ. 啊 ở cuối thêm cảm xúc: 真漂亮啊！ 是啊 = đúng thế.
+X: 你为什么学汉语？|Why are you learning Chinese?|Vì sao bạn học tiếng Trung?
+X: 你昨天怎么没来上班？|How come you didn't come to work yesterday?|Hôm qua sao bạn không đi làm?
+X: 他可能在路上呢。|He may be on his way.|Có lẽ anh ấy đang trên đường.
+Q: 你____不吃了？不好吃吗？|怎么|怎么样|多么|哪|How come: 怎么.~Sao lại: 怎么.
+Q: 他____喜欢这个饭馆？——因为菜好吃。|为什么|怎么样|什么|多少|The answer starts with 因为.~Câu trả lời bắt đầu bằng 因为.
+Q: 今天阴天，____要下雨。|可能|为什么|怎么|别|Maybe: 可能.~Có lẽ: 可能.
+Q: ——今天真热！——是____！|啊|吗|呢吗|的吧|Agreeing: 是啊.~Đồng ý: 是啊.
+F: 你为什么没告诉我？|为什么你没告诉我吗？|你没告诉我为什么吗？|为什么 already asks, so no 吗.~Đã có 为什么 thì không thêm 吗.

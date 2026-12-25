@@ -94,3 +94,19 @@ t|7||A good warehouse is not the one that holds the most goods, but the one wher
 t|7||Trust between partners is built in small moments: a phone call returned on time, a mistake admitted before it is discovered.|30|合作伙伴之间的信任，是在一个个细微的瞬间建立起来的：一通及时回复的电话，一次在被发现之前就主动承认的失误。
 t|7||Although remote work has given employees more freedom, it has also blurred the line between the office and the home.|30|远程办公虽然给了员工更多的自由，却也模糊了办公室与家庭之间的界限。
 t|7||The report argues that developing countries should not have to choose between economic growth and a clean environment.|30|报告认为，发展中国家不应被迫在经济增长与清洁环境之间做出选择。
+w|1|写三句话介绍你自己：名字、哪国人、多大。|Write three sentences about yourself: your name, nationality and age.~Viết ba câu giới thiệu bản thân: tên, quốc tịch, tuổi.|15|我叫小月。我是越南人。我今年二十岁。
+w|1|写一写你的家人。|Write about your family.~Viết về gia đình bạn.|25|我家有四口人：爸爸、妈妈、弟弟和我。爸爸是老师，妈妈是医生。弟弟八岁，是小学生。我很爱他们。
+w|1|写一写你的一天。|Write about your day.~Viết về một ngày của bạn.|30|我早上六点半起床，七点吃早饭。上午我去学校上课，下午在家看书。晚上我看电视，十一点睡觉。
+w|1|请朋友星期天来你家吃饭。|Invite a friend to your home for a meal on Sunday.~Mời một người bạn đến nhà ăn cơm vào Chủ nhật.|20|小王，你好！这个星期天你有时间吗？请来我家吃饭吧！我想做饺子。中午十二点可以吗？
+w|2|写一写你的爱好。|Write about your hobby.~Viết về sở thích của bạn.|40|我的爱好是游泳。我从小就喜欢游泳，现在每个星期去两次。虽然有时候很累，但是游完以后觉得很舒服。我希望能游得更快。
+w|2|你生病了，今天不能去上课。给老师写几句话。|You're ill and can't go to class today. Write a few lines to your teacher.~Bạn ốm, hôm nay không đi học được. Viết vài câu nhắn thầy cô.|40|王老师，您好！对不起，我今天头疼，身体不舒服，不能去上课了。医生让我在家休息一天。明天我可能就好了。谢谢您！小月
+w|2|告诉朋友怎么从地铁站到你家。|Tell a friend how to get from the metro station to your home.~Chỉ cho bạn đường từ ga tàu điện ngầm về nhà bạn.|40|从地铁站出来，往右走，走五分钟就能看见一个超市。我家在超市后面，三楼。到了楼下给我打电话，我下去接你。
+w|2|介绍一位你的朋友：长什么样，喜欢什么。|Describe a friend: what they look like and what they like.~Giới thiệu một người bạn: trông thế nào, thích gì.|50|我最好的朋友叫小李。她个子不高，眼睛很大，非常爱笑。她喜欢跳舞和旅游，去过很多外国。她汉语说得比我好，经常帮我学习。我很喜欢跟她在一起。
+s|1|请介绍一下你自己。|Introduce yourself.~Giới thiệu bản thân.|20|大家好！我叫小月，我是越南人。我今年二十岁，是大学生。我喜欢看书，也喜欢学汉语。认识你们很高兴！
+s|1|请说一说你的家人。|Talk about your family.~Nói về gia đình bạn.|20|我家有五口人。爸爸和妈妈都工作，他们很忙。姐姐是大学生，弟弟上中学。我们星期天一起吃饭。我很爱我的家人。
+s|1|你星期天做什么？|What do you do on Sundays?~Chủ nhật bạn làm gì?|20|星期天我不上班。早上我八点起床，吃早饭，看一点儿书。下午我和朋友去看电影，去商店买东西。晚上我在家休息。
+s|1|你喜欢吃什么，喝什么？|What do you like to eat and drink?~Bạn thích ăn gì, uống gì?|20|我喜欢吃面条儿和鸡蛋，也喜欢吃水果。早上我喝牛奶，下午喝茶。中国菜很好吃，我最喜欢饺子。你呢？
+s|2|说一说你去过的一个有意思的城市。|Talk about an interesting city you have been to.~Kể về một thành phố thú vị bạn từng đến.|40|我去过北京，是去年跟妈妈一起去的。北京很大，地铁很快，菜也很好吃。我们住的酒店离车站不远。虽然天气有点儿冷，但是我们玩得很快乐。我希望明年再去一次。
+s|2|说一说你为什么学汉语，怎么学。|Say why you're learning Chinese and how you study.~Nói vì sao bạn học tiếng Trung và học thế nào.|40|因为我的公司有很多中国人，所以我开始学汉语。我每天早上学十个词，晚上听一会儿汉语。开始的时候我听不懂，现在能跟同事说几句了。我觉得学汉语很有意思。
+s|2|你的家人里谁最高？谁最忙？请介绍一下。|Who is the tallest in your family, and who is the busiest?~Nhà bạn ai cao nhất, ai bận nhất?|40|我们家弟弟最高，他比爸爸还高一点儿。妈妈最忙，她每天六点就起床，做完早饭再去上班，晚上还要洗衣服。我经常帮她做饭。我觉得妈妈太累了，应该多休息。
+s|2|说一说你的生日是怎么过的。|Talk about how you spent your birthday.~Kể sinh nhật bạn đã đón thế nào.|40|我的生日是五月十号。早上妈妈给我做了一碗面。晚上朋友们都来我家，我们一起吃饭、唱歌。他们送给我一个白色的包，我非常喜欢。那天我真的很快乐。

@@ -15,9 +15,15 @@ for k in C['w']:
 miss=[(t,p) for t,p in X.items() if t not in have]
 if miss: print('no meaning yet, add to new_words.txt if useful:',len(miss),miss[:60])
 dump('words.json',F+ext)
+# questions with a missing part of a character: strokes from the hanzi-writer-data package, kept in comp_strokes.json
+CS=json.load(open('comp_strokes.json'))
+for m in C['x']:
+    for p in m['parts']:
+        for i in p['items'] if p['t']=='comp' else []:
+            for q in i['q']: q['st']=CS[q['c']]
 for n,k in (('ex','ex'),('grammar','g'),('work','w'),('read','r'),('exam','m'),('ph7','ph'),('tests','x'),('prompts','pr')): dump(n+'.json',C[k])
 for lv,rows in C['exl'].items():
     for r in rows:
         if 'a' in r and not os.path.exists(f"pcm/{r['a']}.mp3"): del r['a']
     dump(f'ex{lv}.json',rows)
-dump('drill.json',C['dr']+C['qa'])
+dump('drill.json',C['dr']+C['qa']); dump('talk.json',C['tk']); dump('pinyin.json',C['yl'])

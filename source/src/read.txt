@@ -692,3 +692,143 @@ Q: 实验中抄写电话号码的目的是什么？|让受试者感到无聊|测
 Q: 研究者怎样解释实验结果？|大脑在没有刺激时会向内搜寻|抄写能提高智力|塑料杯用途很多|第二组不够努力|当外界的刺激撤去，大脑便会转而向内搜寻.
 Q: 作者对无聊持什么看法？|不必歌颂，但要珍惜空白|应该彻底消除|越无聊越好|只对孩子有益|值得珍视的，是我们面对空白时的那份从容.
 Q: 作者举孩子看蚂蚁的例子是为了说明什么？|空白时间可能孕育创造|孩子应该多学科学|夏天容易无聊|蚂蚁值得研究|或许正是一位科学家的起点.
+# r91|1|Hello, I'm Xiaoyue|Xin chào, tôi là Tiểu Nguyệt
+P: 你好！我叫小月，今年二十岁。我是越南人，家在河内。我是大学生，我在大学学习汉语。我的老师是中国人，他对我们很好。我有很多同学，我们都喜欢学汉语。认识你很高兴！
+E: Hello! My name is Xiaoyue and I'm twenty. I'm Vietnamese and my home is in Hanoi. I'm a university student, and I study Chinese at university. My teacher is Chinese, and he's very good to us. I have many classmates, and we all like learning Chinese. Nice to meet you!
+V: Xin chào! Mình tên là Tiểu Nguyệt, năm nay hai mươi tuổi. Mình là người Việt Nam, nhà ở Hà Nội. Mình là sinh viên, học tiếng Trung ở đại học. Thầy giáo mình là người Trung Quốc, thầy rất tốt với bọn mình. Mình có nhiều bạn học, bọn mình đều thích học tiếng Trung. Rất vui được làm quen với bạn!
+Q: 小月是哪国人？|越南人|中国人|不知道|我是越南人.~"我是越南人" = tôi là người Việt Nam.
+Q: 小月做什么？|是大学生|是老师|是医生|我是大学生.~"我是大学生" = tôi là sinh viên.
+Q: 她的老师怎么样？|对学生很好|很忙|很漂亮|他对我们很好.~"他对我们很好" = thầy rất tốt với chúng tôi.
+# r92|1|My family|Gia đình tôi
+P: 我家有五口人：爸爸、妈妈、姐姐、弟弟和我。爸爸是医生，在医院工作，他很忙。妈妈是小学老师。姐姐今年二十五岁，在一家公司上班。弟弟十二岁，是中学生。我们家还有一只小狗，它三岁了。我很爱我的家人。
+E: There are five people in my family: Dad, Mum, my older sister, my younger brother and me. Dad is a doctor. He works at a hospital and is very busy. Mum is a primary school teacher. My older sister is twenty-five and works at a company. My younger brother is twelve and goes to secondary school. We also have a little dog, which is three years old. I love my family very much.
+V: Nhà tôi có năm người: bố, mẹ, chị gái, em trai và tôi. Bố là bác sĩ, làm ở bệnh viện, bố rất bận. Mẹ là giáo viên tiểu học. Chị gái năm nay 25 tuổi, làm ở một công ty. Em trai 12 tuổi, là học sinh trung học. Nhà tôi còn có một con chó nhỏ, nó ba tuổi rồi. Tôi rất yêu gia đình mình.
+Q: 爸爸做什么工作？|医生|老师|学生|爸爸是医生.~Bố là bác sĩ.
+Q: 姐姐多大？|二十五岁|十二岁|三岁|姐姐今年二十五岁.~Chị gái 25 tuổi.
+Q: 他们家有什么？|一只狗|一只猫|两只狗|我们家还有一只小狗.~Nhà còn có một con chó nhỏ.
+# r93|1|My day|Một ngày của tôi
+P: 我早上六点半起床，七点吃早饭。早饭我喜欢吃面包，喝牛奶。八点我去学校上课。中午我和同学去饭店吃饭。下午我在学校看书，五点回家。晚上我和家人看电视，十一点睡觉。
+E: I get up at half past six and have breakfast at seven. For breakfast I like bread and milk. At eight I go to school. At noon my classmates and I go to a restaurant to eat. In the afternoon I read at school, and at five I go home. In the evening I watch TV with my family, and I go to bed at eleven.
+V: Tôi dậy lúc 6 rưỡi sáng, 7 giờ ăn sáng. Bữa sáng tôi thích ăn bánh mì, uống sữa. 8 giờ tôi đến trường học. Buổi trưa tôi và bạn học đi ăn ở quán. Buổi chiều tôi đọc sách ở trường, 5 giờ về nhà. Buổi tối tôi xem tivi với gia đình, 11 giờ đi ngủ.
+Q: 他几点起床？|六点半|七点|八点|早上六点半起床.~Dậy lúc 6 rưỡi.
+Q: 中午他在哪儿吃饭？|饭店|家里|学校里|和同学去饭店吃饭.~Đi ăn ở quán với bạn học.
+Q: 晚上他做什么？|看电视|看书|上课|晚上我和家人看电视.~Buổi tối xem tivi với gia đình.
+# r94|1|At the supermarket|Ở siêu thị
+P: 今天是星期天，我和妈妈去超市买东西。苹果八块钱，太贵了，我们没买。鸡蛋很便宜，我们买了二十个。妈妈还买了一些菜和面条儿。我想喝牛奶，妈妈给我买了两杯。今天我们买了很多东西，妈妈说：“晚上我们吃面条儿吧！”
+E: Today is Sunday, and Mum and I went to the supermarket. The apples were eight yuan. That was too expensive, so we didn't buy any. Eggs were cheap, and we bought twenty. Mum also bought some vegetables and noodles. I wanted milk, so Mum bought me two cups. We bought a lot today, and Mum said, "Let's have noodles this evening!"
+V: Hôm nay là Chủ nhật, tôi và mẹ đi siêu thị mua đồ. Táo 8 tệ, đắt quá nên hai mẹ con không mua. Trứng rẻ, chúng tôi mua hai mươi quả. Mẹ còn mua ít rau và mì. Tôi muốn uống sữa, mẹ mua cho tôi hai cốc. Hôm nay mua được nhiều đồ, mẹ nói: "Tối nay mình ăn mì nhé!"
+Q: 他们觉得苹果怎么样？|太贵了|太小了|不好吃|苹果八块钱，太贵了.~Táo 8 tệ, đắt quá.
+Q: 他们买了多少鸡蛋？|二十个|八个|两个|鸡蛋买了二十个.~Mua hai mươi quả trứng.
+Q: 晚上他们吃什么？|面条儿|米饭|饺子|晚上我们吃面条儿吧.~Tối nay ăn mì nhé.
+# r95|1|My room|Căn phòng của tôi
+P: 这是我的房间。房间不大，很漂亮。桌子上有一个电脑和几本中文书。椅子是新的，是妈妈买的。我的猫喜欢在椅子上睡觉。房间外有一个大商店，我喜欢去那儿买水果。晚上，我在房间里看书、听歌。我很喜欢我的房间。
+E: This is my room. It isn't big. It's lovely. On the desk there's a computer and a few Chinese books. The chair is new. Mum bought it. My cat likes to sleep on the chair. Outside there's a big shop where I like to buy fruit. In the evening I read and listen to songs in my room. I like my room very much.
+V: Đây là phòng của tôi. Phòng không to nhưng rất đẹp. Trên bàn có một cái máy tính và mấy quyển sách tiếng Trung. Ghế mới, mẹ mua. Con mèo của tôi thích ngủ trên ghế. Bên ngoài có một cửa hàng lớn, tôi thích ra đó mua hoa quả. Buổi tối tôi đọc sách, nghe nhạc trong phòng. Tôi rất thích phòng của mình.
+Q: 桌子上有什么？|电脑和书|猫|水果|桌子上有一个电脑和几本中文书.~Trên bàn có máy tính và sách.
+Q: 椅子是谁买的？|妈妈|爸爸|姐姐|椅子是新的，是妈妈买的.~Ghế là mẹ mua.
+Q: 猫喜欢在哪儿睡觉？|椅子上|桌子下|房间外|我的猫喜欢在椅子上睡觉.~Mèo thích ngủ trên ghế.
+# r96|1|Snow in Beijing|Tuyết ở Bắc Kinh
+P: 我现在在北京。北京的天气很冷，昨天下雪了，外边真漂亮！我和朋友在外边玩了两个小时。中午我们去饭店吃饺子，喝了很多热水。朋友问我：“你喜欢北京吗？”我说：“非常喜欢！明年我还要来。”
+E: I'm in Beijing now. The weather is very cold. It snowed yesterday and it was so beautiful outside! My friend and I played outside for two hours. At noon we went to a restaurant for dumplings and drank a lot of hot water. My friend asked, "Do you like Beijing?" I said, "I love it! I'll come again next year."
+V: Tôi đang ở Bắc Kinh. Thời tiết Bắc Kinh rất lạnh, hôm qua có tuyết, bên ngoài đẹp lắm! Tôi và bạn chơi ngoài trời hai tiếng. Buổi trưa chúng tôi đi ăn sủi cảo ở quán, uống rất nhiều nước nóng. Bạn hỏi tôi: "Bạn có thích Bắc Kinh không?" Tôi nói: "Thích lắm! Sang năm tôi còn muốn đến nữa."
+Q: 昨天北京的天气怎么样？|下雪了|下雨了|很热|昨天下雪了.~Hôm qua có tuyết.
+Q: 中午他们吃了什么？|饺子|包子|面包|去饭店吃饺子.~Đi ăn sủi cảo.
+Q: 他明年想做什么？|再来北京|回家|学汉语|明年我还要来.~Sang năm còn muốn đến nữa.
+# r97|1|Going to see the doctor|Đi khám bệnh
+P: 今天早上，小王没来上班。他生病了，不想吃饭，也不想说话。他坐出租车去医院看病。医生问了他几个问题，说：“没事，你工作太忙了，要多休息，多喝水。”小王下午在家睡了三个小时。晚上他好了，给我打电话说：“明天我去上班。”
+E: This morning Xiao Wang didn't come to work. He was ill and didn't want to eat or talk. He took a taxi to the hospital. The doctor asked him a few questions and said, "It's nothing serious. You've been too busy at work. You need more rest and more water." In the afternoon Xiao Wang slept at home for three hours. By the evening he was better, and he called me to say, "I'll be at work tomorrow."
+V: Sáng nay Tiểu Vương không đi làm. Anh ấy ốm, không muốn ăn, cũng không muốn nói. Anh ấy đi taxi đến bệnh viện khám. Bác sĩ hỏi mấy câu rồi nói: "Không sao, anh làm việc bận quá, cần nghỉ nhiều, uống nhiều nước." Buổi chiều Tiểu Vương ngủ ở nhà ba tiếng. Tối anh ấy khỏe lại, gọi điện cho tôi nói: "Mai tôi đi làm."
+Q: 小王怎么去医院？|坐出租车|开车|坐火车|他坐出租车去医院.~Đi taxi đến bệnh viện.
+Q: 医生说小王要做什么？|多休息|多工作|多吃饭|要多休息，多喝水.~Cần nghỉ nhiều, uống nhiều nước.
+Q: 小王什么时候上班？|明天|今天晚上|今天下午|明天我去上班.~Mai đi làm.
+# r98|1|A phone call|Một cuộc điện thoại
+P: 喂，妈妈！我是小明。我现在在中国，我很好。我住的房间不大，很漂亮。学校里有超市、书店和饭店。中国菜非常好吃，我每天都吃米饭和菜。我认识了三个新朋友，他们对我很好。我的汉语好一点儿了。你和爸爸怎么样？星期天我再给你们打电话。再见！
+E: Hello, Mum! It's Xiaoming. I'm in China now and I'm fine. My room isn't big, but it's nice. The school has a supermarket, a bookshop and restaurants. Chinese food is delicious, and I have rice and vegetables every day. I've got to know three new friends, and they're very good to me. My Chinese is a bit better too. How are you and Dad? I'll call you again on Sunday. Bye!
+V: A lô, mẹ ạ! Con là Tiểu Minh đây. Con đang ở Trung Quốc, con khỏe. Phòng con ở không to nhưng tốt. Trong trường có siêu thị, hiệu sách và quán ăn. Đồ ăn Trung Quốc rất ngon, ngày nào con cũng ăn cơm với rau. Con quen được ba người bạn mới, họ rất tốt với con. Tiếng Trung của con cũng khá hơn một chút rồi. Bố mẹ thế nào ạ? Chủ nhật con lại gọi về. Con chào mẹ!
+Q: 小明在哪儿？|中国|越南|家里|我现在在中国.~Con đang ở Trung Quốc.
+Q: 小明认识了几个新朋友？|三个|两个|很多个|我认识了三个新朋友.~Quen được ba người bạn mới.
+Q: 他什么时候再打电话？|星期天|明天|晚上|星期天我再给你们打电话.~Chủ nhật lại gọi.
+# r99|1|My friend likes cats|Bạn tôi thích mèo
+P: 我的朋友小李很喜欢猫。她家有四只猫，两只大的，两只小的。白天她上班，猫在家睡觉。晚上她回家，猫都来找她玩。小李说，她很爱它们，它们很漂亮，也很好玩儿。我问她：“四只猫，你忙不忙？”她说：“很忙，我也很高兴！”
+E: My friend Xiao Li loves cats. She has four at home, two big ones and two small ones. During the day she's at work and the cats sleep at home. When she gets home in the evening, they all come to play with her. Xiao Li says she loves them because they're pretty and fun. I asked her, "With four cats, aren't you busy?" She said, "Yes, but I'm happy!"
+V: Bạn tôi, Tiểu Lý, rất thích mèo. Nhà cô ấy có bốn con mèo, hai con to, hai con nhỏ. Ban ngày cô ấy đi làm, mèo ngủ ở nhà. Buổi tối cô ấy về, mèo đều chạy ra chơi với cô ấy. Tiểu Lý nói cô ấy rất yêu chúng vì chúng vừa đẹp vừa vui. Tôi hỏi: "Bốn con mèo, bạn có bận không?" Cô ấy nói: "Bận, nhưng mình rất vui!"
+Q: 小李家有几只猫？|四只|两只|三只|她家有四只猫.~Nhà cô ấy có bốn con mèo.
+Q: 白天猫做什么？|睡觉|玩|吃饭|白天她上班，猫在家睡觉.~Ban ngày mèo ngủ ở nhà.
+Q: 小李觉得怎么样？|很忙，也很高兴|不高兴|不忙|很忙，我也很高兴.~Bận nhưng rất vui.
+# r100|1|Learning to cook|Học nấu ăn
+P: 我不会做饭，想和妈妈学。星期六中午，妈妈说：“今天你做饭吧！”我很高兴。我做了米饭和一个菜，菜里有鸡蛋。爸爸吃了一口，说：“真好吃！”妹妹问我：“姐姐，你什么时候学的？”我说：“今天！”大家都很高兴。下个星期我想学做面条儿。
+E: I couldn't cook and wanted to learn from Mum. On Saturday at noon Mum said, "You do the cooking today!" I was delighted. I made rice and one dish with eggs in it. Dad took a bite and said, "Really tasty!" My little sister asked, "When did you learn?" I said, "Today!" Everybody was happy. Next week I want to learn to make noodles.
+V: Tôi không biết nấu ăn, muốn học mẹ. Trưa thứ Bảy, mẹ nói: "Hôm nay con nấu cơm đi!" Tôi rất vui. Tôi nấu cơm và một món có trứng. Bố ăn một miếng rồi nói: "Ngon thật!" Em gái hỏi: "Chị học từ khi nào thế?" Tôi nói: "Hôm nay!" Cả nhà đều vui. Tuần sau tôi muốn học nấu mì.
+Q: 她做的菜里有什么？|鸡蛋|水果|面条儿|菜里有鸡蛋.~Trong món có trứng.
+Q: 爸爸觉得菜怎么样？|很好吃|不好吃|太贵了|爸爸说：“真好吃！”.~Bố nói: "Ngon thật!"
+Q: 下个星期她想学做什么？|面条儿|饺子|包子|下个星期我想学做面条儿.~Tuần sau muốn học nấu mì.
+# r101|2|The way to my office|Đường đến công ty tôi
+P: 我家离公司不远，坐地铁只要三站。每天早上七点半我出门，走路去地铁站，要五分钟。地铁很快，但是人非常多，有时候要站着。下了地铁，往右走，就能看见我们公司了。公司旁边有一个咖啡店，我经常在那儿买一杯咖啡再上楼。
+E: My home isn't far from the office. It's only three stops by metro. I leave home at half past seven every morning and walk to the metro station, which takes five minutes. The metro is fast but very crowded, and sometimes I have to stand. After getting off, turn right and you can see our company. There's a coffee shop next door, and I often buy a cup of coffee there before I go upstairs.
+V: Nhà tôi cách công ty không xa, đi tàu điện ngầm chỉ ba trạm. 7 rưỡi mỗi sáng tôi ra khỏi nhà, đi bộ đến ga trước, mất năm phút. Tàu nhanh nhưng rất đông, có lúc phải đứng. Xuống tàu, rẽ phải là nhìn thấy công ty tôi. Cạnh công ty có một quán cà phê, tôi hay mua một cốc cà phê ở đó rồi mới lên lầu.
+Q: 他怎么去公司？|坐地铁|打车|坐公交车|坐地铁只要三站.~Đi tàu điện ngầm, chỉ ba trạm.
+Q: 地铁上怎么样？|人很多|很慢|没有人|地铁很快，但是人非常多.~Tàu nhanh nhưng rất đông.
+Q: 他上楼前经常做什么？|买咖啡|吃早饭|打电话|经常在那儿买一杯咖啡再上楼.~Hay mua cà phê rồi mới lên lầu.
+# r102|2|A birthday present|Món quà sinh nhật
+P: 昨天是我的生日。早上妈妈给我做了面条儿，她说过生日要吃面。晚上朋友们来我家，大家一起唱歌、跳舞，非常快乐。小李送了我一条红色的裤子，小王送了我一本介绍中国的书。我最喜欢的是妹妹送的画，那是她自己画的，画上是我们一家人。
+E: Yesterday was my birthday. In the morning Mum made me noodles. She says you should eat noodles on your birthday. In the evening my friends came to my home, and we sang and danced together. It was great fun. Xiao Li gave me a pair of red trousers, and Xiao Wang gave me a book about China. My favourite was the picture from my little sister. She drew it herself, and it shows our whole family.
+V: Hôm qua là sinh nhật tôi. Buổi sáng mẹ nấu mì cho tôi, mẹ bảo sinh nhật phải ăn mì. Buổi tối bạn bè đến nhà, mọi người cùng hát, nhảy, vui lắm. Tiểu Lý tặng tôi một cái quần đỏ, Tiểu Vương tặng một quyển sách giới thiệu về Trung Quốc. Tôi thích nhất bức tranh em gái tặng, em tự vẽ, trong tranh là cả gia đình tôi.
+Q: 生日那天早上她吃了什么？|面条儿|饺子|面包|早上妈妈给我做了面条儿.~Buổi sáng mẹ nấu mì.
+Q: 小王送了她什么？|一本书|一条裤子|一张画|小王送了我一本介绍中国的书.~Tiểu Vương tặng một quyển sách.
+Q: 她最喜欢谁送的东西？|妹妹|小李|小王|我最喜欢的是妹妹送的画.~Thích nhất tranh em gái tặng.
+# r103|2|Running every day|Chạy bộ mỗi ngày
+P: 去年我的身体不太好，经常生病，走一会儿路就很累。医生让我多运动。开始的时候我每天只跑五分钟，过了几天跑十分钟、二十分钟。虽然有时下雨、有时很冷，但是我每天都去。现在我能跑一个小时了，身体比去年好得多，也认识了很多喜欢跑步的朋友。
+E: Last year my health wasn't very good. I was often ill, and I got tired after a short walk. The doctor told me to exercise more. At first I ran for only five minutes a day, then ten, then twenty. Although it sometimes rains and is sometimes very cold, I go every day. Now I can run for an hour. I'm much healthier than last year, and I've got to know many friends who like running.
+V: Năm ngoái sức khỏe tôi không tốt lắm, hay ốm, đi một lát đã mệt. Bác sĩ bảo tôi vận động nhiều. Lúc đầu mỗi ngày tôi chỉ chạy năm phút, sau đó mười phút, hai mươi phút. Tuy có lúc mưa, có lúc rất lạnh, nhưng ngày nào tôi cũng đi. Bây giờ tôi chạy được một tiếng, khỏe hơn năm ngoái nhiều, lại quen được nhiều bạn thích chạy bộ.
+Q: 他为什么开始跑步？|医生让他运动|朋友让他去|他想认识朋友|医生让我多运动.~Bác sĩ bảo vận động nhiều.
+Q: 开始的时候他每天跑多长时间？|五分钟|二十分钟|一个小时|开始的时候我每天只跑五分钟.~Lúc đầu chỉ chạy năm phút.
+Q: 他现在怎么样？|身体很好|经常生病|不跑步了|身体比去年好得多.~Khỏe hơn năm ngoái nhiều.
+# r104|2|Lost in the city|Lạc đường
+P: 上周我第一次去北京旅游。从酒店出来，我想去商场买东西，但是走错了路。我问一个女孩儿商场怎么走，她说得太快，我没听懂。她笑了笑，拿出手机给我看，还跟我一起走到了商场门口。我说：“太谢谢你了！”她说：“不客气，希望你在北京玩得快乐！”
+E: Last week I went to Beijing for the first time. I left the hotel to go to a shopping centre, but I went the wrong way. I asked a girl how to get there. She spoke too fast and I didn't understand. She smiled, took out her phone to show me, and even walked with me to the entrance. I said, "Thank you so much!" She said, "Don't mention it. I hope you have a great time in Beijing!"
+V: Tuần trước tôi đi du lịch Bắc Kinh lần đầu. Từ khách sạn ra, tôi muốn đến trung tâm thương mại mua đồ nhưng đi nhầm đường. Tôi hỏi một cô gái đường đến đó, cô ấy nói nhanh quá, tôi không nghe hiểu. Cô ấy cười, lấy điện thoại ra cho tôi xem, còn đi cùng tôi đến tận cửa. Tôi nói: "Cảm ơn bạn nhiều lắm!" Cô ấy nói: "Đừng khách sáo, chúc bạn chơi vui ở Bắc Kinh!"
+Q: 他想去哪儿？|商场|酒店|机场|我想去商场买东西.~Muốn đến trung tâm thương mại.
+Q: 他为什么没听懂？|女孩儿说得太快|女孩儿没说话|他没听见|她说得太快，我没听懂.~Cô ấy nói nhanh quá.
+Q: 女孩儿怎么帮他？|跟他一起走过去|给他打车|让他回酒店|还跟我一起走到了商场门口.~Đi cùng đến tận cửa.
+# r105|2|My younger brother and his phone|Em trai và chiếc điện thoại
+P: 弟弟今年上高中了，爸爸送给他一个新手机。开始的时候他很高兴，每天看手机看到很晚，早上起不来，考试也没考好。妈妈说：“你再这样，手机就给我吧。”现在弟弟晚上十点就不看手机了，他在手机上学英语，听老师上课。这次考试，他考得比上次好得多。
+E: My younger brother started high school this year, and Dad gave him a new phone. At first he was thrilled. He was on it until late every night, couldn't get up in the morning, and did badly in his exam. Mum said, "If you go on like this, give me the phone." Now he puts it away at ten in the evening. He uses it to learn English and listen to lessons. In the latest exam he did much better than last time.
+V: Em trai tôi năm nay lên cấp ba, bố tặng em một chiếc điện thoại mới. Lúc đầu em vui lắm, đêm nào cũng xem tới khuya, sáng không dậy nổi, thi cũng không tốt. Mẹ nói: "Con cứ thế này thì đưa điện thoại cho mẹ." Bây giờ 10 giờ tối em đã không xem điện thoại nữa, em dùng nó học tiếng Anh, nghe thầy giảng. Kỳ thi lần này em làm tốt hơn lần trước nhiều.
+Q: 手机是谁送的？|爸爸|妈妈|老师|爸爸送给他一个新手机.~Bố tặng điện thoại mới.
+Q: 开始的时候弟弟怎么样？|看手机看到很晚|不喜欢手机|考得很好|每天看手机看到很晚.~Đêm nào cũng xem tới khuya.
+Q: 现在弟弟在手机上做什么？|学习|玩|看电影|他在手机上学英语，听老师上课.~Dùng học tiếng Anh, nghe giảng.
+# r106|2|Tea or coffee?|Trà hay cà phê?
+P: 我们公司的人喜欢喝什么？我问了二十个人。十二个人喜欢喝茶，因为茶对身体好，也很便宜。六个人喜欢喝咖啡，他们说喝了咖啡，工作的时候不累。还有两个人什么都不喝，只喝水。我呢？早上我喝咖啡，下午喝绿茶，晚上喝奶茶。朋友们说，我一天喝的东西比吃的还多！
+E: What do people in our company like to drink? I asked twenty people. Twelve like tea, because it's good for you and cheap. Six like coffee. They say it stops them feeling tired at work. The other two drink nothing but water. What about me? I have coffee in the morning, green tea in the afternoon and milk tea in the evening. My friends say I drink more than I eat!
+V: Người ở công ty tôi thích uống gì? Tôi hỏi hai mươi người. Mười hai người thích uống trà, vì trà tốt cho sức khỏe, lại rẻ. Sáu người thích cà phê, họ nói uống cà phê thì lúc làm việc không mệt. Còn hai người không uống gì, chỉ uống nước. Còn tôi? Sáng tôi uống cà phê, chiều uống trà xanh, tối uống trà sữa. Bạn bè bảo một ngày tôi uống còn nhiều hơn ăn!
+Q: 多少人喜欢喝茶？|十二个|六个|两个|十二个人喜欢喝茶.~Mười hai người thích trà.
+Q: 有的人为什么喝咖啡？|工作的时候不累|很便宜|很好喝|喝了咖啡，工作的时候不累.~Uống cà phê thì lúc làm việc không mệt.
+Q: “我”晚上喝什么？|奶茶|绿茶|水|晚上喝奶茶.~Tối uống trà sữa.
+# r107|2|The bird outside the window|Con chim trước cửa nhà
+P: 我家门口有很多花，每天都有小鸟飞过来。有一只绿色的小鸟，头是红色的，非常漂亮。它一来就唱歌，唱得很好听。因为它，我每天早上都起得很早。上周下大雨，小鸟没有来，我有点儿想它。今天天晴了，我一打开门就看见它在花上面，我真高兴！
+E: There are lots of flowers at our front door, and little birds fly over every day. One small green bird has a red head and is very beautiful. As soon as it comes it starts singing, and it sings beautifully. Because of it I get up early every morning. Last week there was heavy rain and the bird didn't come. I missed it a little. Today it's sunny, and the moment I opened the door I saw it on the flowers. I was so happy!
+V: Trước cửa nhà tôi có nhiều hoa, ngày nào cũng có chim nhỏ bay tới. Có một con chim nhỏ màu xanh lá, đầu màu đỏ, rất đẹp. Nó cứ đến là hót, hót rất hay. Vì nó mà sáng nào tôi cũng dậy sớm. Tuần trước mưa to, chim không đến, tôi hơi nhớ nó. Hôm nay trời nắng, tôi vừa mở cửa đã thấy nó đậu trên hoa, vui quá!
+Q: 小鸟是什么颜色的？|绿色，头是红色的|白色|黑色|一只绿色的小鸟，头是红色的.~Chim màu xanh lá, đầu đỏ.
+Q: 上周小鸟为什么没来？|下大雨|天太冷|花没有了|上周下大雨，小鸟没有来.~Tuần trước mưa to.
+Q: “我”为什么起得很早？|想听小鸟唱歌|要去上班|睡得不好|因为它，我每天早上都起得很早.~Vì con chim mà sáng nào cũng dậy sớm.
+# r108|2|Two sisters|Hai chị em
+P: 我和姐姐都喜欢运动。姐姐比我大三岁，个子比我高。她喜欢游泳，游得比我快。我喜欢打篮球，姐姐说球太大，她不会打。姐姐做事情很慢，但是很少做错；我做得快，经常出错。妈妈说：“你们两个人一起做，最好！”
+E: My older sister and I both like sport. She's three years older than me and taller. She likes swimming, and she swims faster than I do. I like basketball, but she says the ball is too big and she can't play. My sister does things slowly but rarely makes mistakes. I'm quick but often get things wrong. Mum says, "It's best when you two do it together!"
+V: Tôi và chị gái đều thích thể thao. Chị hơn tôi ba tuổi, cao hơn tôi. Chị thích bơi, bơi nhanh hơn tôi. Tôi thích bóng rổ, chị bảo bóng to quá, chị không biết chơi. Chị làm gì cũng chậm nhưng ít khi sai; tôi làm nhanh, hay sai. Mẹ nói: "Hai đứa cùng làm là tốt nhất!"
+Q: 姐姐喜欢什么运动？|游泳|打篮球|跑步|她喜欢游泳.~Chị thích bơi.
+Q: 谁做事情快？|“我”|姐姐|妈妈|我做得快，经常出错.~Tôi làm nhanh, hay sai.
+Q: 妈妈觉得她们怎么样？|一起做最好|都太慢了|不会运动|你们两个人一起做，最好.~Hai đứa cùng làm là tốt nhất.
+# r109|2|A message for my colleague|Tin nhắn cho đồng nghiệp
+P: 小李：你好！我今天下午要去机场见一位先生，可能五点多回来。你能帮我两件事情吗？第一，王先生的房间已经准备好了，请你告诉他房间号是三零六。第二，明天上午的机票还没买，请你在网上看一看，要早上九点前的。谢谢你！晚上我请你吃饭。小月
+E: Hi Xiao Li, I have to go to the airport this afternoon to meet someone, and I may be back a little after five. Could you help me with two things? First, Mr Wang's room is ready. Please tell him it's room 306. Second, the plane ticket for tomorrow morning hasn't been bought yet. Please look online for one before 9 a.m. Thank you! Dinner is on me tonight. Xiaoyue
+V: Tiểu Lý ơi, chào bạn! Chiều nay mình phải ra sân bay gặp một ông khách, chắc hơn 5 giờ mới về. Bạn giúp mình hai việc được không? Thứ nhất, phòng của ông Vương đã chuẩn bị xong, bạn báo ông ấy số phòng là 306 nhé. Thứ hai, vé máy bay sáng mai vẫn chưa mua, bạn xem giúp trên mạng, lấy chuyến trước 9 giờ sáng. Cảm ơn bạn! Tối mình mời bạn ăn. Tiểu Nguyệt
+Q: 小月下午去哪儿？|机场|酒店|饭馆|我今天下午要去机场见一位先生.~Chiều nay ra sân bay gặp khách.
+Q: 王先生住哪个房间？|三零六|三零九|五零六|房间号是三零六.~Số phòng là 306.
+Q: 小月想要什么时候的机票？|明天早上九点前|今天下午|明天晚上|要早上九点前的.~Chuyến trước 9 giờ sáng.
+# r110|2|Why I'm learning Chinese|Vì sao tôi học tiếng Trung
+P: 很多人问我为什么学汉语。因为我小时候很喜欢看中国电影，虽然听不懂，但是觉得很有意思。现在我在公司工作，经常有中国人来。他们说汉语，我听不懂，只能笑。所以我想：我要自己跟他们说话！我学了四个月了，已经会写两百多个汉字。上个星期我第一次自己说汉语，介绍我们公司，他们都说我说得不错。
+E: Many people ask me why I'm learning Chinese. When I was little I loved Chinese films. I couldn't understand them, but I found them interesting. Now I work at a company where Chinese visitors often come. They spoke Chinese, I didn't understand, and I could only smile. So I thought, I want to talk to them myself! I've been learning for four months and can already write over two hundred characters. Last week I introduced our company in Chinese for the first time, and they all said I spoke well.
+V: Nhiều người hỏi tôi vì sao học tiếng Trung. Vì hồi nhỏ tôi rất thích xem phim Trung Quốc, tuy nghe không hiểu nhưng thấy rất thú vị. Bây giờ tôi làm ở công ty, thường có người Trung Quốc đến. Họ nói tiếng Trung, tôi nghe không hiểu, chỉ biết cười. Thế là tôi nghĩ: mình phải tự nói chuyện với họ! Tôi học được bốn tháng, đã biết viết hơn hai trăm chữ Hán. Tuần trước lần đầu tôi giới thiệu công ty bằng tiếng Trung, họ đều bảo tôi nói khá.
+Q: 小时候他喜欢什么？|中国电影|中国菜|汉字|小时候很喜欢看中国电影.~Hồi nhỏ thích xem phim Trung Quốc.
+Q: 他学汉语多长时间了？|四个月|两个月|一年|我学了四个月了.~Học được bốn tháng.
+Q: 上个星期他说汉语做了什么？|介绍公司|唱歌|教汉语|我第一次自己说汉语，介绍我们公司.~Giới thiệu công ty bằng tiếng Trung.

@@ -2,7 +2,7 @@
 
 Everything needed to add lessons to the site. The site itself does not use this folder.
 
-- `src/` holds the lessons as plain text, one kind per file: `ex*.txt` example sentences, `ph7*.txt` phrases, `grammar.txt`, `read.txt`, `dl.txt` dialogues, `qa.txt` spoken questions, `prompts.txt` writing and speaking tasks, `work.txt`, `exam.txt` HSK 3 tests, `x4`–`x7` and `y4`–`y7` tests for HSK 4 to 9.
+- `src/` holds the lessons as plain text, one kind per file: `ex*.txt` example sentences, `ph7*.txt` phrases, `grammar.txt`, `read.txt`, `dl.txt` dialogues, `talk.txt` conversations for HSK 1 and 2 (their word lists set the order of new words), `pinyin.txt`, `qa.txt` spoken questions, `prompts.txt` writing and speaking tasks, `work.txt`, `exam.txt` HSK 3 tests, `z1.txt` tests for HSK 1 and 2, `x4`–`x7` and `y4`–`y7` tests for HSK 4 to 9. In notes and tasks, `~` separates English and Vietnamese.
 - `prompts.txt` may only grow at the end. Learners' results are stored by line number.
 
 ## Setup
@@ -10,6 +10,8 @@ Everything needed to add lessons to the site. The site itself does not use this 
 ```
 pip install pypinyin jieba numpy sherpa-onnx playwright     # and ffmpeg
 ```
+
+`comp_strokes.json` holds the strokes for the "missing part" questions of HSK 2. A new character there needs its entry from the hanzi-writer-data package.
 
 To record new sentences, unpack these two models into this folder (from the k2-fsa/sherpa-onnx releases):
 `tts-models/kokoro-multi-lang-v1_1.tar.bz2` and `asr-models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17.tar.bz2`.
@@ -32,4 +34,4 @@ python3 finish.py            # new version marks in ../index.html, always last
 
 ## Checks
 
-Serve the main folder with `python3 -m http.server 8123`, then run `tests/ptest.py`, `tests/pright.py`, `tests/xtest.py h4 x4` and `tests/gtest.py http://localhost:8123/`. `node tests/rules_test.js` checks the writing rules against every sentence of the course.
+Serve the main folder with `python3 -m http.server 8123`, then run `tests/ptest.py`, `tests/pright.py`, `tests/xtest.py h4 x4`, `tests/beginner_tests.py`, `tests/beginner_days.py` and `tests/gtest.py http://localhost:8123/`. `node tests/rules_test.js` checks the writing rules against every sentence of the course.

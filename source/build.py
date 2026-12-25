@@ -47,7 +47,8 @@ def sentpy(ts):
             if t=='长' and nxt=='得': p='zhǎng'
             if t=='还' and nxt in('给',) and prev in ('伞','书','把 伞','他'): p='huán'
             if t=='干' and prev=='很': p='gān'
-            if t=='只' and prev in('一','这','那','两'): p='zhī'
+            if t=='只' and prev in('一','这','那','两','三','四','五','六','几','十'): p='zhī'
+            if t=='觉' and prev[:1]=='_': p='jiào'
             if t=='得' and prev in('总','都','还','就','非','又','才','可','只'): p='děi'
             if t=='种' and re.search('[一二三四五六七八九十百千万]$',prev): p='zhǒng'
             elif t=='种': p='zhòng' if nxt in('下','下去','菜','花','树','水稻','茶','地','满','上','出','好','咖啡','的','了','着','在','得','梨','果树') and prev not in('这','那','一','几','各','哪','两','三','四','多','某','每','种','此','何','有','有的') else p
@@ -99,7 +100,7 @@ def sentpy(ts):
             for rx,q in CTX:
                 if re.search(rx,cx): p=q
         else: p=''.join(x[0] for x in pinyin(t,style=Style.TONE))
-        p={'有时候':'yǒushíhou','看看':'kànkan','尝尝':'chángchang','坐坐':'zuòzuo','走走':'zǒuzou','问问':'wènwen','学生卡':'xuéshengkǎ','十二点':"shí'èrdiǎn",'一天':'yìtiān','一千':'yìqiān','一两':'yìliǎng','一月':'yīyuè','玩儿':'wánr','点儿':'diǎnr','早点儿':'zǎodiǎnr','去过':'qùguo','来过':'láiguo','找过':'zhǎoguo','吃过':'chīguo','一百':'yìbǎi','一点八':'yīdiǎnbā','十一点':'shíyīdiǎn','越来越':'yuèláiyuè'}.get(t,p)
+        p={'北京':'Běijīng','河内':'Hénèi','越南':'Yuènán','上海':'Shànghǎi','北宁':'Běiníng','有时候':'yǒushíhou','看看':'kànkan','尝尝':'chángchang','坐坐':'zuòzuo','走走':'zǒuzou','问问':'wènwen','学生卡':'xuéshengkǎ','十二点':"shí'èrdiǎn",'一天':'yìtiān','一千':'yìqiān','一两':'yìliǎng','一月':'yīyuè','玩儿':'wánr','点儿':'diǎnr','早点儿':'zǎodiǎnr','去过':'qùguo','来过':'láiguo','找过':'zhǎoguo','吃过':'chīguo','一百':'yìbǎi','一点八':'yīdiǎnbā','十一点':'shíyīdiǎn','越来越':'yuèláiyuè'}.get(t,p)
         res.append(p.split('/')[0])
     return res
 AUD={}
@@ -198,7 +199,7 @@ for m in M:
 # ---- HSK 4-9: example sentences by level ----
 import glob as _g
 EXL={}
-for lv in (2,4,5,6,7):
+for lv in (1,2,4,5,6,7):
     rows=[];got=set()
     for f in sorted(_g.glob(f'src/ex{lv}[a-z].txt')):
         for l in open(f,encoding='utf8'):
@@ -208,7 +209,7 @@ for lv in (2,4,5,6,7):
             o={'z':Z(p[0]),'en':p[1],'vi':p[2] if len(p)>2 else ''}
             i=len(rows)
             if lv<=7: o['a']=aud(p[0],'F1' if i%2 else 'M1',f'x{lv}-{i//100}')
-            t=[x for x in o['z'][0].split('|') if (LVL.get(x)==lv or lv==2 and LVL.get(x)==1) and x not in got]; got|=set(t)
+            t=[x for x in o['z'][0].split('|') if (LVL.get(x)==lv or lv==2 and LVL.get(x)==1 and len(rows)<122) and x not in got]; got|=set(t)
             o['w']=max(t,key=len) if t else ''
             rows.append(o)
     EXL[lv]=rows; print('ex',lv,len(rows),'words',len(got))
@@ -224,7 +225,7 @@ print('phrases',len(PH),'words',len(phgot))
 XM=[];part=None;pend=None
 def opts(op,seed):
     r=random.Random(seed); ix=list(range(len(op))); r.shuffle(ix); return [op[i] for i in ix],ix.index(0)
-for f in ('src/x4.txt','src/x5.txt','src/x6.txt','src/x7.txt','src/y4.txt','src/y5.txt','src/y6.txt','src/y7.txt'):
+for f in ('src/x4.txt','src/x5.txt','src/x6.txt','src/x7.txt','src/y4.txt','src/y5.txt','src/y6.txt','src/y7.txt','src/z1.txt'):
     if not os.path.exists(f): continue
     for l in open(f,encoding='utf8'):
         l=l.rstrip('\n')
@@ -273,6 +274,24 @@ for f in ('src/x4.txt','src/x5.txt','src/x6.txt','src/x7.txt','src/y4.txt','src/
         elif t=='short':
             if l[:2]=='P:': I.append({'p':Z(l[3:]),'q':[]}); continue
             a=l.split('|'); I[-1]['q'].append({'z':Z(a[0]),'ok':a[1:]})
+        elif t=='pic3':
+            q,a=l.split(' > '); oo,k=opts(a.split(),b+str(n)); I.append({'p':Z(q),'pa':aud(q,'F2' if len(I)%2 else 'M2',b),'pics':oo,'a':k})
+        elif t=='rep':
+            q,a=l.split(' ? '); oo,k=opts([x.strip() for x in a.split('|')],b+str(n)); I.append({'p':Z(q),'pa':aud(q,'F2' if len(I)%2 else 'M2',b),'o':[Z(x) for x in oo],'a':k})
+        elif t=='picm':
+            if l.startswith('pics'): I.append({'pics':l.split()[1:],'q':[]}); continue
+            d,a=l.split(' > '); assert a.strip() in I[-1]['pics'],l; I[-1]['q'].append({'d':[[x,Z(y),aud(y,x+'2',b)] for x,y in lines(d)],'a':I[-1]['pics'].index(a.strip())})
+        elif t=='picr':
+            if l.startswith('pics'): I.append({'pics':l.split()[1:],'q':[]}); continue
+            q,a=l.split(' > '); assert a.strip() in I[-1]['pics'],l; I[-1]['q'].append({'z':Z(q),'a':I[-1]['pics'].index(a.strip())})
+        elif t=='match':
+            if l.startswith('opts'): I.append({'o':[Z(x) for x in l[5:].split('|')],'q':[]}); assert len(I[-1]['o'])==6,l; continue
+            q,a=l.split(' > '); I[-1]['q'].append({'z':Z(q),'a':int(a)-1})
+        elif t=='comp':
+            if l.startswith('parts'): I.append({'parts':l.split()[1:],'q':[]}); continue
+            a=l.split('|'); f,e=map(int,a[1].split('-')); I[-1]['q'].append({'c':a[0],'py':sentpy([a[0]])[0],'hide':[f,e],'a':I[-1]['parts'].index(a[2]),'en':a[3],'vi':a[4]})
+        elif t=='char':
+            a=l.split('|'); I.append({'z':Z(a[0]),'py':a[1],'ok':a[2]})
         elif t=='word': a=l.split('|'); I.append({'w':a[0],'pic':a[1],'z':Z(a[2]),'en':a[3]})
         elif t in('essay','trans'):
             a=l.split('|'); assert len(a) in(4,5),l; o={'z':Z(a[0]) if t=='essay' else a[0],'en':a[1],'min':int(a[2]),'m':Z(a[3])}
@@ -286,6 +305,27 @@ for f in ('src/x4.txt','src/x5.txt','src/x6.txt','src/x7.txt','src/y4.txt','src/
         elif t=='ask': a=l.split('|'); I.append({'z':Z(a[0]),'m':Z(a[1])})
         else: raise Exception(t)
 for m in XM: print(m['id'],[(p['s'],p['t'],sum(len(i['q']) if isinstance(i.get('q'),list) and i['q'] and isinstance(i['q'][0],dict) else len(i['a']) if p['t'] in('gaps','order') else 1 for i in p['items'])) for p in m['parts']])
+# ---- conversations for beginners and the pinyin course ----
+TK=[]
+for l in open('src/talk.txt',encoding='utf8'):
+    l=l.rstrip('\n')
+    if l.startswith('# '):
+        a=l[2:].split('|'); cur={'id':a[0],'lv':int(a[1]),'en':a[2],'vi':a[3],'w':a[4].split(),'d':[]}; TK.append(cur)
+    elif l[:2] in('A:','B:'):
+        o=sent(l[3:].split('|'),'F2' if l[0]=='A' else 'M2',f"c{cur['lv']}"); o['s']=l[0]; cur['d'].append(o)
+    elif l[:2]=='N:': cur['n']=l[3:].split('|')
+YL=[]
+for l in open('src/pinyin.txt',encoding='utf8'):
+    l=l.rstrip('\n')
+    if l.startswith('# '): a=l[2:].split('|'); cur={'id':a[0],'en':a[1],'vi':a[2],'g':[],'r':[],'p':[],'s':[]}; YL.append(cur)
+    elif l[:2]=='E:': cur['ee']=l[3:]
+    elif l[:2]=='V:': cur['ev']=l[3:]
+    elif l[:2]=='G:': a=l[3:].split('|'); assert len(a)==5,l; cur['g'].append(a[:4]+[a[4].split()])
+    elif l[:2]=='R:': cur['r'].append(l[3:].split('|'))
+    elif l[:2]=='P:': a=l[3:].split('|'); cur['p'].append(a[:3]+[a[3].split()])
+    elif l[:2]=='S:': cur['s'].append(l[3:].split('|'))
+    elif l[:2]=='C:': k,*w=l[3:].split(); cur['c']=[k]+w
+print('conversations',len(TK),'pinyin',len(YL))
 # ---- extra practice: short dialogues with a question, and spoken questions ----
 DR=[];QA=[]
 for l in open('src/dl.txt',encoding='utf8'):
@@ -309,7 +349,7 @@ if os.path.exists('src/prompts.txt'):
         if not l: continue
         a=l.split('|'); assert len(a)==6,l
         PR.append({'k':a[0],'lv':int(a[1]),'z':Z(a[2]),'en':a[3],'min':int(a[4]),'m':Z(a[5])})
-json.dump({'ex':exo,'exl':EXL,'ph':PH,'g':G,'w':K,'r':R,'m':M,'x':XM,'pr':PR,'dr':DR,'qa':QA},open('content.json','w'),ensure_ascii=False)
+json.dump({'ex':exo,'exl':EXL,'ph':PH,'g':G,'w':K,'r':R,'m':M,'x':XM,'pr':PR,'dr':DR,'qa':QA,'tk':TK,'yl':YL},open('content.json','w'),ensure_ascii=False)
 json.dump({k:v for k,v in AUD.items()},open('aud.json','w'),ensure_ascii=False)
 from collections import Counter
 print(len(AUD),sum(len(v[0]) for v in AUD.values()),Counter(v[2] for v in AUD.values()))
@@ -324,5 +364,5 @@ def walk(o):
             for x in o: walk(x)
     elif isinstance(o,dict):
         for x in o.values(): walk(x)
-walk([exo,G,K,R,M,[r['z'] for v in EXL.values() for r in v],[r['z'] for r in PH],XM,PR,DR,QA]); json.dump(seen,open('extra_tok.json','w'),ensure_ascii=False)
+walk([exo,G,K,R,M,[r['z'] for v in EXL.values() for r in v],[r['z'] for r in PH],XM,PR,DR,QA,TK]); json.dump(seen,open('extra_tok.json','w'),ensure_ascii=False)
 print(len(seen)); print(' '.join(f'{t}={p}' for t,p in seen.items()))

@@ -8,6 +8,7 @@
 | Stroke data | Make Me a Hanzi and Hanzi Writer data | Arphic Public License |
 | Stroke animation | Hanzi Writer | MIT, see `lib/hanzi-writer-LICENSE.txt` |
 | PDF viewer | PDF.js | Apache 2.0, see `lib/pdfjs-LICENSE.txt` |
+| Recordings of single syllables | [davinfifield/mp3-chinese-pinyin-sound](https://github.com/davinfifield/mp3-chinese-pinyin-sound) | Public domain |
 | Sentence recordings | Computer-generated with the Kokoro voices | |
 
 Meanings were shortened and corrected. The adapted word data in `data/words.json` is shared under CC BY-SA 4.0, like its sources.

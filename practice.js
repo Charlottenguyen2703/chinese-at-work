@@ -1,7 +1,7 @@
 // Practice room: every kind of exercise for each level, built from the course sentences, texts and dialogues.
 let DR=[],QA=[];
-const PLV=[2,3,4,5,6,7,'w'];
-const plName=l=>l==='w'?T('Work','Đi làm'):'HSK '+lvName(l);
+const PLV=['y',1,2,3,4,5,6,7,'w'],lvOf=x=>/^[wy]$/.test(x)?x:+x;
+const plName=l=>l==='w'?T('Work','Đi làm'):l==='y'?'Pinyin':'HSK '+lvName(l);
 const hz=s=>String(s||'').replace(/[^\u4e00-\u9fff]/g,'');
 const plainPy=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[üv]/g,'u').replace(/[^a-z]/g,'');
 const zPy=z=>plainPy(z[1].split('|').join(''));
@@ -13,9 +13,9 @@ const target=s=>s.w||s.z[0].split('|').filter(x=>W.has(x)&&x.length>1).sort((a,b
 const pSent=l=>l==='w'?WK.flatMap(w=>w.d):EX.filter(e=>(e.lv||3)===l);
 // HSK 7-9 also uses its short phrases where a phrase is enough
 const pSP=l=>l===7?[...pSent(l),...PHR.filter(s=>hz(raw(s.z)).length>3)]:pSent(l);
-const pWord=l=>l==='w'?[...new Set(WK.flatMap(w=>w.t.map(t=>t[0])))].filter(h=>W.has(h)):WORDS.filter(w=>l===2?w.lv===1||w.lv===2:w.lv===l).map(w=>w.h);
+const pWord=l=>l==='w'?[...new Set(WK.flatMap(w=>w.t.map(t=>t[0])))].filter(h=>W.has(h)):WORDS.filter(w=>w.lv===l).map(w=>w.h);
 const pText=l=>l==='w'?[]:RD.filter(r=>r.lv===l);
-const pLong=l=>[...pText(l).map(r=>({z:r.z,en:T(r.en,r.vi),a:r.a})),...(l==='w'?[]:PROMPTS.filter(p=>p.lv===l).map(p=>({z:p.m,en:p.k==='t'?'':p.en})))];
+const pLong=l=>[...pText(l).map(r=>({z:r.z,en:T(r.en,r.vi),a:r.a})),...(l==='w'?[]:PROMPTS.filter(p=>p.lv===l).map(p=>({z:p.m,en:p.k==='t'?'':bi(p.en)})))];
 const pDlg=l=>l==='w'?[]:DR.filter(d=>d.lv===l);
 const MARK={a:'āáǎà',e:'ēéěè',i:'īíǐì',o:'ōóǒò',u:'ūúǔù',ü:'ǖǘǚǜ'};
 const toneAt=p=>[...p].map((c,i)=>{for(const v in MARK){const t=MARK[v].indexOf(c);if(t>=0)return[i,v,t]}return null}).filter(Boolean);
@@ -26,7 +26,17 @@ const blankZ=(s,h)=>{const t=s.z[0].split('|'),p=s.z[1].split('|'),i=t.indexOf(h
 const sa=s=>s.a||{t:raw(s.z)};
 const fit=(s,n)=>hz(raw(s.z)).length<=n;
 // id: [skill, English, Vietnamese, note English, note Vietnamese, pool(level), item(entry), entries per 10 questions]
+const ONLY=(l,f)=>l==='y'?f():[];
+// pairs of syllables that differ in one sound: [first sounds or endings]
+const PR1='b/p d/t g/k z/c zh/ch j/q z/zh c/ch s/sh j/zh q/ch x/sh n/l h/k r/l x/q'.split(' ').map(x=>x.split('/')),PR2='an/ang en/eng in/ing ian/iang uan/uang ai/ei ao/ou uo/ou ie/üe u/ü e/uo ian/in un/ong iu/iao'.split(' ').map(x=>x.split('/'));
+const sylPairs=(P,end)=>{const S=syls(),out=[];for(const[a,b]of P)for(const[x,t]of S){const i=initOf(x);let y;if(end){const f=x.slice(i.length);if(!i||f!==a)continue;y=i+(/^[jqx]$/.test(i)?b.replace('ü','u'):b);if(y===x)continue}else{if(i!==a)continue;y=b+x.slice(a.length)}const u=S.get(y);if(!u)continue;const c=[1,2,3,4].filter(n=>t.has(n)&&u.has(n));if(c.length)out.push(`${x}${c[out.length%c.length]}/${y}${c[out.length%c.length]}`)}return out};
 const KINDS={
+ yt:['l','Hear the tone','Nghe thanh điệu','One syllable, four tones','Một âm tiết, bốn thanh điệu',l=>ONLY(l,()=>[...syls()].filter(x=>[1,2,3,4].every(n=>x[1].has(n))).map(x=>x[0])),b=>yTone(b)],
+ yi:['l','Similar first sounds','Âm đầu dễ lẫn','b or p, z or zh, j or q','b hay p, z hay zh, j hay q',l=>ONLY(l,()=>sylPairs(PR1)),s=>yPair(s)],
+ yf:['l','Similar endings','Vần dễ lẫn','an or ang, in or ing, u or ü','an hay ang, in hay ing, u hay ü',l=>ONLY(l,()=>sylPairs(PR2,1)),s=>yPair(s)],
+ yp:['l','Tones in words','Thanh điệu trong từ','Hear a word and choose the right pinyin','Nghe từ, chọn pinyin đúng',l=>ONLY(l,()=>WORDS.filter(w=>(w.lv===1||w.lv===2)&&w.h.length===2&&!/[一不]/.test(w.h)&&AIDX.has('w:'+w.h)).map(w=>w.h)),h=>yWord(h)],
+ yw:['w','Hear and type','Nghe rồi gõ','Type the pinyin of a syllable','Gõ pinyin của âm tiết',l=>ONLY(l,()=>[...syls()].flatMap(([b,t])=>[...t].slice(0,1).map(n=>b+n))),s=>yType(s)],
+ ys:['s','Repeat a word','Nói theo từ','Copy the tones, then compare','Bắt chước thanh điệu rồi so sánh',l=>ONLY(l,()=>WORDS.filter(w=>w.lv===1&&AIDX.has('w:'+w.h)).sort((a,b)=>(ORD.get(a.h)??1e6)-(ORD.get(b.h)??1e6)).map(w=>w.h)),h=>ySay(h),.6],
  lt:['l','Hear the tones','Nghe thanh điệu','Hear a word and choose the right pinyin','Nghe từ, chọn pinyin đúng',l=>pWord(l).filter(toneOk),h=>{const w=W.get(h),ts=toneAt(w.p),S=new Set([w.p]);let k=0;while(S.size<4&&k++<60){const c=[...w.p];pickN(ts,1+(Math.random()<.4)).forEach(([i,v])=>c[i]=MARK[v][Math.floor(Math.random()*4)]);S.add(c.join(''))}return{t:'mc',ask:T('Listen. Which pinyin is right?','Nghe rồi chọn pinyin đúng.'),snd:'w:'+h,o:[...S],a:0,skill:'l',key:'tone:'+h,tr:[[h,w.p]],en:w.en,vi:w.vi}}],
  lw:['l','Hear a word','Nghe từ','Choose what the word means','Chọn nghĩa của từ',pWord,h=>Qx.hear(h)],
  lm:['l','Hear a sentence','Nghe câu','Choose what the sentence means','Chọn nghĩa của câu',pSent,s=>({...Qx.sent(s),tr:[s.z]})],
@@ -34,11 +44,11 @@ const KINDS={
  lo:['l','Hear and build','Nghe ghép câu','Put the words in the order you hear','Xếp từ theo câu nghe được',l=>pSent(l).filter(s=>sLen(s)<=11&&sLen(s)>2),s=>Qx.order(s,1)],
  ld:['l','Dictation','Nghe chép','Type what you hear, characters or pinyin','Gõ lại câu nghe được, chữ Hán hoặc pinyin',l=>pSent(l).filter(s=>fit(s,l==='w'||l<4?14:18)),s=>({t:'type',dict:1,ask:T('Listen and type the sentence.','Nghe rồi gõ lại cả câu.'),snd:sa(s),z:s.z,en:s.en,vi:s.vi,skill:'l',key:'dict:'+raw(s.z)}),.6],
  lq:['l','Short dialogues','Hội thoại ngắn','Listen to two people, then answer','Nghe hai người nói rồi trả lời',pDlg,d=>({t:'mc',ask:T('Listen to the dialogue, then answer.','Nghe hội thoại rồi trả lời.'),snd:[...d.d.map(x=>x[2]),d.qa],z:d.q,o:d.o,a:d.a,skill:'l',key:'dlg:'+raw(d.q)+raw(d.o[d.a]),dl:d.d.map(x=>[x[0],x[1]])}),.8],
- lp:['l','Longer passages','Bài nghe dài','Hear a whole text, then answer its questions','Nghe cả bài rồi trả lời các câu hỏi',pText,r=>r.q.map((q,i)=>({t:'mc',ask:`${T('Listen, then answer.','Nghe rồi trả lời.')} (${i+1}/${r.q.length})`,snd:r.a,quiet:i>0,z:q.z,o:q.o,a:0,why:q.why,skill:'l',key:`${r.id}:l${i}`,noSave:1,...(i===r.q.length-1?{dl:[['',r.z]]}:{})})),.1],
+ lp:['l','Longer passages','Bài nghe dài','Hear a whole text, then answer its questions','Nghe cả bài rồi trả lời các câu hỏi',pText,r=>r.q.map((q,i)=>({t:'mc',ask:`${T('Listen, then answer.','Nghe rồi trả lời.')} (${i+1}/${r.q.length})`,snd:r.a,quiet:i>0,z:q.z,o:q.o,a:0,why:bi(q.why),skill:'l',key:`${r.id}:l${i}`,noSave:1,...(i===r.q.length-1?{dl:[['',r.z]]}:{})})),.1],
  sr:['s','Repeat a sentence','Nói theo câu','Copy the tones and the rhythm','Bắt chước thanh điệu và nhịp',pSent,s=>({t:'say',mode:'read',z:s.z,a:s.a,en:s.en,vi:s.vi,skill:'s'}),.6],
  st:['s','Say it in Chinese','Nói bằng tiếng Trung','See the meaning and say the sentence','Nhìn nghĩa rồi nói câu tiếng Trung',l=>pSP(l).filter(s=>fit(s,20)),s=>({t:'say',mode:'trans',z:s.z,a:s.a,en:s.en,vi:s.vi,skill:'s'}),.6],
  sd:['s','Take your part','Đóng một vai','Hear one person and give the reply','Nghe một người nói rồi đáp lại',l=>l==='w'?WK.flatMap(w=>w.d.slice(1).map((x,i)=>i%2===0?{d:[['F',w.d[i].z,w.d[i].a],['M',x.z,x.a]],en:x.en,vi:x.vi}:null).filter(Boolean)):pDlg(l),d=>({t:'say',mode:'part',pre:d.d.slice(0,1),z:d.d[1][1],a:d.d[1][2],en:d.en||'',vi:d.vi||'',skill:'s'}),.6],
- sa:['s','Answer a question','Trả lời câu hỏi','Answer in your own words, then compare','Tự trả lời rồi so với câu mẫu',l=>l==='w'?[]:QA.filter(q=>q.lv===l),q=>({t:'say',mode:'ask',q:q.z,qa:q.a,qe:q.en,z:q.m,a:q.ma,en:q.me,skill:'s'}),.4],
+ sa:['s','Answer a question','Trả lời câu hỏi','Answer in your own words, then compare','Tự trả lời rồi so với câu mẫu',l=>l==='w'?[]:QA.filter(q=>q.lv===l),q=>({t:'say',mode:'ask',q:q.z,qa:q.a,qe:bi(q.en),z:q.m,a:q.ma,en:bi(q.me),skill:'s'}),.4],
  sp:['s','Read a text aloud','Đọc to cả bài','One sentence at a time','Đọc từng câu một',pText,r=>cutSent(r.z).filter(z=>hz(raw(z)).length>1).map(z=>({t:'say',mode:'read',z,skill:'s'})),.1],
  rm:['r','Read a sentence','Đọc câu','Choose the right translation','Chọn bản dịch đúng',pSP,s=>{const d=pickN((s.ph?PHR:EX).filter(x=>x!==s&&(s.ph||(x.lv||3)===(s.lv||3))&&Math.abs(x.en.length-s.en.length)<16),2);return{t:'mc',ask:T('What does this sentence mean?','Câu này nghĩa là gì?'),z:s.z,o:[s.en,...d.map(x=>x.en)],a:0,skill:'r',key:'read:'+raw(s.z),vi:s.vi,hidden:1,say:sa(s)}}],
  rg:['r','Fill the gap','Điền từ','Choose the word that fits','Chọn từ phù hợp',l=>pSent(l).filter(target),s=>{const h=target(s),w=W.get(h);return{t:'mc',ask:T('Fill in the blank','Điền vào chỗ trống')+' ('+gloss(w)+')',z:blankZ(s,h),o:[h,...near4(w,s)],a:0,skill:'r',key:'gap:'+raw(s.z),say:sa(s),en:s.en,vi:s.vi,hidden:1}}],
@@ -67,32 +77,32 @@ function runPractice(k,l,n,done,noMore){const items=makeSet(k,l,n),key=pKey(k,l)
 let plv=null;const PDATA=()=>Promise.all([loadMore(),loadDrill()]);
 let drillP;const loadDrill=()=>drillP??=getJ('drill').then(r=>{DR=r.filter(x=>x.d);QA=r.filter(x=>x.m)}).catch(e=>{drillP=null;console.warn('drill',e)});
 async function viewPractice(){if(!viewPractice.ok){setMain(`<p class="load">${T('Getting the exercises…','Đang tải bài tập…')}</p>`);await PDATA();viewPractice.ok=1;if(location.hash!=='#practice')return}
-  plv??=core.set.pl||curLv();const l=plv;core.pr??={};
+  plv??=core.set.pl||(phase(today()).id==='z0'?'y':curLv());const l=plv;core.pr??={};
   const row=(k)=>{const n=poolOf(k,l).length;if(!n)return'';const c=Math.min(core.pr[pKey(k,l)]||0,n),x=KINDS[k];return`<li><a href="#p-${k}-${l}"><div class="grow"><h3>${T(x[1],x[2])}</h3><span class="small muted">${T(x[3],x[4])}</span></div><span class="pn"><b>${c?c+' / ':''}${n.toLocaleString(core.set.ui==='vi'?'vi-VN':'en-GB')}</b></span></a></li>`};
   const link=(h,a,b,c,d,n)=>n?`<li><a href="#${h}"><div class="grow"><h3>${T(a,b)}</h3><span class="small muted">${T(c,d)}</span></div><span class="pn"><b>${n}</b></span></a></li>`:'';
-  const pr=ks=>l==='w'?0:PROMPTS.filter(p=>p.lv===l&&ks.includes(p.k)).length;
-  const extra={s:link('speaking','Longer speaking topics','Chủ đề nói dài','One to three minutes, with sample answers','Nói 1–3 phút, có bài mẫu',pr(['s'])),w:link('writing','Writing tasks','Đề viết','Messages, letters and essays, with samples','Tin nhắn, thư, bài luận, có bài mẫu',pr(['w','t']))+link('write','Write by hand','Viết tay','Stroke order, four characters at a time','Thứ tự nét, mỗi lần 4 chữ',l===2||l===3?300:0),l:'',r:''};
+  const pr=ks=>PROMPTS.filter(p=>p.lv===l&&ks.includes(p.k)).length;
+  const extra={s:link('speaking','Longer speaking topics','Chủ đề nói dài','One to three minutes, with sample answers','Nói 1–3 phút, có bài mẫu',pr(['s'])),w:link('writing','Writing tasks','Đề viết','Messages, letters and essays, with samples','Tin nhắn, thư, bài luận, có bài mẫu',pr(['w','t']))+link('write','Write by hand','Viết tay','Stroke order, four characters at a time','Thứ tự nét, mỗi lần 4 chữ',{1:99,2:99,3:149}[l]||0),l:'',r:''};
   const total=Object.keys(KINDS).reduce((a,k)=>a+poolOf(k,l).length,0);
   setMain(`<div class="wrap sec"><h1>${T('Practice','Luyện tập')}</h1><p class="muted" style="margin-top:8px;max-width:62ch">${T('Pick a level and a kind of exercise. You get new ones each time until the whole list is done.','Chọn cấp và dạng bài. Mỗi lần là câu mới, tới khi hết cả danh sách mới quay lại từ đầu.')}</p>
    <div class="plv" role="group" aria-label="${T('Level','Cấp')}">${PLV.map(x=>`<button type="button" data-l="${x}" aria-pressed="${x===l}">${plName(x)}</button>`).join('')}</div>
    <div class="row small" style="margin-top:14px"><label class="row" style="gap:8px"><span>${T('Questions in a set','Số câu mỗi lượt')}</span><select class="in" id="pn" style="width:auto;min-height:40px;padding:4px 10px">${[5,10,20,30].map(n=>`<option ${n===(core.set.pn||10)?'selected':''}>${n}</option>`).join('')}</select></label><span class="muted">${T(`${total.toLocaleString('en-GB')} exercises at this level`,`${total.toLocaleString('vi-VN')} bài ở cấp này`)}</span></div>
    <div class="pgrid">${SK4.map(s=>`<section><h2><span class="pch han" lang="zh-CN" aria-hidden="true">${s[3]}</span>${T(s[1],s[2])}</h2><ul class="list">${Object.keys(KINDS).filter(k=>KINDS[k][0]===s[0]).map(row).join('')}${extra[s[0]]}</ul></section>`).join('')}</div></div>`);
-  $$('[data-l]').forEach(b=>b.onclick=()=>{plv=b.dataset.l==='w'?'w':+b.dataset.l;core.set.pl=plv;save();const y=scrollY;viewPractice().then(()=>scrollTo(0,y))});$('#pn').onchange=e=>{core.set.pn=+e.target.value;save()}}
-async function viewP(k,l){l=l==='w'?'w':+l;if(!KINDS[k]||!PLV.includes(l))return go('practice');if(!viewPractice.ok){setMain(`<p class="load">${T('Getting the exercises…','Đang tải bài tập…')}</p>`);const h=location.hash;await PDATA();viewPractice.ok=1;if(location.hash!==h)return}
+  $$('[data-l]').forEach(b=>b.onclick=()=>{plv=lvOf(b.dataset.l);core.set.pl=plv;save();const y=scrollY;viewPractice().then(()=>scrollTo(0,y))});$('#pn').onchange=e=>{core.set.pn=+e.target.value;save()}}
+async function viewP(k,l){l=lvOf(l);if(!KINDS[k]||!PLV.includes(l))return go('practice');if(!viewPractice.ok){setMain(`<p class="load">${T('Getting the exercises…','Đang tải bài tập…')}</p>`);const h=location.hash;await PDATA();viewPractice.ok=1;if(location.hash!==h)return}
   if(!poolOf(k,l).length)return go('practice');plv=l;const n=pSize(k);
   runPractice(k,l,n,(o,t,w,stop)=>{if(stop&&!t)return go('practice');checkBadges();const left=Math.max(0,poolOf(k,l).length-(core.pr[pKey(k,l)]||0));
     setMain(`<div class="stage" style="padding-top:48px"><h1>${pc(o,t)>=80?T('Well done','Tốt lắm'):T('Set finished','Xong một lượt')}</h1><p style="margin-top:10px">${resNote(o,t)}</p><p class="muted">${esc(T(KINDS[k][1],KINDS[k][2]))}, ${plName(l)}. ${left?T(`${left} still new to you.`,`Còn ${left} bài chưa làm.`):T('You have done them all. The next set starts again.','Bạn đã làm hết. Lượt sau sẽ quay lại từ đầu.')}</p><div class="row" style="margin-top:20px"><button class="btn p" type="button" id="ag">${T('Another set','Làm lượt nữa')}</button><a class="btn" href="#practice">${T('All exercises','Tất cả bài tập')}</a></div></div>`);$('#ag').onclick=()=>viewP(k,String(l));$('#ag').focus({preventScroll:true})})}
 // ---------- new kinds of question ----------
 const altBtn=()=>`<button class="link small" type="button" id="qo">${T('My answer is also right, count it','Câu của mình cũng đúng, tính đúng')}</button>`;
 // type an answer in characters or pinyin
-function typeQ(b,q,fin){const tips=q.only?T('Characters only. Use a pinyin keyboard.','Chỉ nhận chữ Hán. Dùng bàn phím pinyin.'):T('Characters, or pinyin without tone marks.','Gõ chữ Hán, hoặc pinyin không dấu.');
+function typeQ(b,q,fin){const tips=q.yy?T('Tone marks are not needed. Type v for ü.','Không cần dấu thanh. Gõ v thay cho ü.'):q.only?T('Characters only. Use a pinyin keyboard.','Chỉ nhận chữ Hán. Dùng bàn phím pinyin.'):T('Characters, or pinyin without tone marks.','Gõ chữ Hán, hoặc pinyin không dấu.');
   b.innerHTML=`<p class="muted small">${esc(q.ask)}</p>${q.snd?`<div style="margin:14px 0">${sayBtn('id="qs"')}</div>`:''}${q.py?`<p class="pyt" style="font-size:28px;margin-top:10px">${esc(q.py)}</p>`:''}${q.en0?`<h2 style="margin:10px 0 6px">${esc(q.en0)}</h2>${viBox(q.vi0)}`:''}${q.bz?`<div style="margin-top:10px">${zs(q.bz,{cls:'big',en:q.en,vi:q.vi})}</div>`:''}
-   <form id="tf" class="stack" style="margin-top:14px"><label class="field"><span>${tips}</span><input class="in" id="ti" lang="zh-CN" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label><div class="row"><button class="btn p">${T('Check','Kiểm tra')}</button><button class="link small" type="button" id="qd">${T('Not sure','Chưa biết')}</button></div></form>`;
+   <form id="tf" class="stack" style="margin-top:14px"><label class="field"><span>${tips}</span><input class="in" id="ti" lang="${q.yy?'en':'zh-CN'}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label><div class="row"><button class="btn p">${T('Check','Kiểm tra')}</button><button class="link small" type="button" id="qd">${T('Not sure','Chưa biết')}</button></div></form>`;
   const ti=$('#ti',b);if(q.snd){const s=$('#qs',b);s.onclick=()=>play(q.snd,s);play(q.snd,s)}ti.focus({preventScroll:true});
   const end=v=>{$$('input,button',$('#tf',b)).forEach(x=>x.disabled=true);const same=s=>s.replace(/[她它]/g,'他'),want=hz(raw(q.z)),got=hz(v);let ok=false,x='';
     if(got){ok=same(got)===same(want);const l=lcs(same(got),same(want));x=ok?'':`<p class="small muted">${T('You wrote','Bạn viết')}</p><p class="han dif" lang="zh-CN">${[...got].map((c,i)=>l.A.has(i)?esc(c):`<del>${esc(c)}</del>`).join('')}</p>${!ok&&heardPy(got)===zPy(q.z)?`<p>${T('The sound is right. Check the characters.','Âm đúng rồi, xem lại chữ Hán.')}</p>`:''}${!ok&&q.open?scan(v).filter(y=>y.k==='e').slice(0,2).map(y=>`<p><strong class="han" lang="zh-CN">${esc(y.at||'')}</strong> ${esc(T(y.en,y.vi))}</p>`).join(''):''}<p class="small muted">${q.open?T('One good answer','Một cách viết đúng'):T('Answer','Đáp án')}</p><p class="han dif" lang="zh-CN">${[...want].map((c,i)=>l.B.has(i)?esc(c):`<ins>${esc(c)}</ins>`).join('')}</p>`}
-    else if(plainPy(v)){ok=!q.only&&plainPy(v)===zPy(q.z);if(!ok)x=`<p class="small muted">${T('You wrote','Bạn viết')}: ${esc(v)}</p>`}
-    fin(ok,`${x}<div>${zs(q.full||q.z,{en:q.en||q.en0,vi:q.vi||q.vi0,py:1})}</div>`,!ok&&q.open&&got.length>1);play(q.say||q.snd)};
+    else if(plainPy(v)){const vv=s=>String(s).toLowerCase().normalize('NFC').replace(/[āáǎà]/g,'a').replace(/[ēéěè]/g,'e').replace(/[īíǐì]/g,'i').replace(/[ōóǒò]/g,'o').replace(/[ūúǔù]/g,'u').replace(/[üǖǘǚǜ]/g,'v').replace(/[^a-z]/g,'');ok=q.yy?vv(v)===vv(q.z[1])||/^[jqxy]/.test(vv(v))&&plainPy(v)===zPy(q.z):!q.only&&plainPy(v)===zPy(q.z);if(!ok)x=`<p class="small muted">${T('You wrote','Bạn viết')}: ${esc(v)}</p>`}
+    fin(ok,`${x}<div>${q.yy?`<p class="pyt" style="font-size:28px">${esc(q.z[1])}</p>`:zs(q.full||q.z,{en:q.en||q.en0,vi:q.vi||q.vi0,py:1})}</div>`,!ok&&q.open&&got.length>1);play(q.say||q.snd)};
   $('#tf',b).onsubmit=e=>{e.preventDefault();if(!ti.value.trim())return ti.focus();end(ti.value)};$('#qd',b).onclick=()=>end('')}
 // write your own sentence with a word
 function ownQ(b,q,fin){const w=word(q.h);b.innerHTML=`<p class="muted small">${T('Write a sentence with this word.','Đặt một câu với từ này.')}</p><div style="margin:12px 0">${zs([q.h,w.p],{cls:'big',py:1})} <span>${esc(gloss(w))}</span></div><label class="field"><span>${T('Your sentence','Câu của bạn')}</span><textarea class="in" id="ti" lang="zh-CN" rows="2"></textarea></label><p class="small" id="oe" aria-live="polite" style="min-height:22px"></p><div class="row"><button class="btn p" type="button" id="oc">${T('Check and compare','Kiểm tra, so với mẫu')}</button><button class="link small" type="button" id="qd">${T('Not sure','Chưa biết')}</button></div><div id="sg"></div>`;
@@ -137,4 +147,9 @@ function sayQ(b,q,fin){const SR=!srOff&&(window.SpeechRecognition||window.webkit
     sr.onerror=x=>{if(x.error==='not-allowed'||x.error==='service-not-allowed'){srOff=true;ck.hidden=true;reveal();msg(T('Word checking is not available here. Compare with the model yourself.','Không kiểm tra lời nói được ở đây. Hãy tự so với câu mẫu.'))}else msg(T('I did not catch that. Try again.','Chưa nghe rõ, thử lại nhé.'))};try{sr.start()}catch(x){ck.disabled=false}};
   $$('[data-g]',b).forEach(x=>x.onclick=()=>{stop();reveal();$$('[data-g],#rc,#ck,#sw',b).forEach(y=>y.disabled=true);fin(x.dataset.g==='1','')})}
 // ---------- the daily steps use these too ----------
-function dayPractice(k,n,done){const l=Math.min(7,Math.max(3,curLv()));setMain(`<p class="load">${T('Getting the exercises…','Đang tải bài tập…')}</p>`);const h=location.hash;PDATA().then(()=>{viewPractice.ok=1;if(location.hash!==h)return;if(!poolOf(k,l).length)return done(0,0,[],true);runPractice(k,l,n,done)})}
+function dayPractice(k,n,done){const l=k[0]==='y'?'y':Math.min(7,Math.max(newbie()?1:3,curLv()));setMain(`<p class="load">${T('Getting the exercises…','Đang tải bài tập…')}</p>`);const h=location.hash;PDATA().then(()=>{viewPractice.ok=1;if(location.hash!==h)return;if(k==='ys'){const w=learned().filter(h=>AIDX.has('w:'+h)),L=pickN(w.length>=n?w:TK[0].w.concat(TK[1].w).filter(h=>AIDX.has('w:'+h)),n);return runQuiz(M(),L.map(ySay),{done})}
+  const P=poolOf(k,l);if(!P.length)return done(0,0,[],true);
+  // in the first two levels: items with the fewest words the learner has not met yet
+  if(/^z/.test(phase(today()).id)&&k[0]!=='y'){const b=(core.bs??={})[k+l]??={},txt=x=>x.d?x.d.map(d=>d[1][0]).join('|'):[x.z,x.m].filter(Array.isArray).map(z=>z[0]).join('|'),unk=x=>new Set(txt(x).split('|').filter(t=>W.get(t)?.lv>0&&!cards[t])).size;
+    const it=P.map((x,i)=>[unk(x)+(b[i]||0)*1.5+Math.random()*.9,i]).sort((a,c)=>a[0]-c[0]).slice(0,n).flatMap(([,i])=>{b[i]=(b[i]||0)+1;return[].concat(KINDS[k][6](P[i],l))});return runQuiz(M(),it,{done})}
+  runPractice(k,l,n,done)})}

@@ -1,9 +1,11 @@
 # Chinese at Work
 
-A free self-study web app for Mandarin Chinese at work, from HSK 1 to HSK 9 (2025 syllabus). Explanations are in English, with Vietnamese one tap away.
+A free self-study web app for Mandarin Chinese at work, from the first sounds to HSK 9 (2025 syllabus). Explanations are in English or Vietnamese, with the other language one tap away.
 
-- A lesson for each day: flashcards, new words, grammar or reading, listening, a work dialogue, speaking and writing
-- 25 kinds of exercise for every level, and mock tests for HSK 3 to HSK 9
+- Choose where you start on the first visit: from zero, after pinyin, after HSK 1 or after HSK 2
+- A pinyin course with a table of every sound, stroke order and typing
+- A lesson for each day: flashcards, new words, grammar or reading, listening, a conversation, speaking and writing
+- 25 kinds of exercise for every level, and mock tests for HSK 1 to HSK 9
 - Tap any word to see its meaning
 - Writing is checked for common mistakes and speaking is compared with the model, both inside your browser
 

@@ -5,7 +5,7 @@ O='../data'; I=json.load(open(O+'/audio.json')); os.makedirs('pcm',exist_ok=True
 if sys.argv[1]=='unpack':
     B={}
     for k,b,o,n in I:
-        if k.startswith('w:'): continue
+        if k[:2] in('w:','y:'): continue
         d=B.setdefault(b,open(f'{O}/{b}.mp3','rb').read()); open(f'pcm/{k}.mp3','wb').write(d[o:o+n])
     print('clips',len(os.listdir('pcm')))
 else:
@@ -18,5 +18,5 @@ else:
         off=0
         with open(f'{O}/a-{b}.mp3','wb') as f:
             for k in ks: d=open(f'pcm/{k}.mp3','rb').read(); f.write(d); rows.append([k,'a-'+b,off,len(d)]); off+=len(d)
-    rows+=[r for r in I if r[0].startswith('w:')]
+    rows+=[r for r in I if r[0][:2] in('w:','y:')]
     open(O+'/audio.json','w').write('[\n'+',\n'.join(json.dumps(r,ensure_ascii=False,separators=(',',':')) for r in rows)+'\n]\n'); print('clips',len(A))

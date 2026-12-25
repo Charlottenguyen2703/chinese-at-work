@@ -1,0 +1,312 @@
+# c01|1|Hello!|Xin chào!|你好 您 你 我 好 谢谢 不客气 对不起 没关系 没事 再见 老师 们
+A: 老师，您好！|Hello, teacher!|Em chào thầy ạ!
+B: 你好！请坐。|Hello! Please sit down.|Chào em! Mời em ngồi.
+A: 谢谢老师！|Thank you, teacher!|Em cảm ơn thầy!
+B: 不客气。|You're welcome.|Không có gì.
+A: 对不起，我来晚了。|Sorry I'm late.|Em xin lỗi, em đến muộn.
+B: 没关系。|That's all right.|Không sao.
+A: 老师再见！|Goodbye, teacher!|Em chào thầy ạ!
+B: 再见，明天见！|Goodbye, see you tomorrow!|Tạm biệt, mai gặp lại!
+N: Use 您 with teachers, older people and customers. 你 is for friends. 你好 literally means "you good".|Dùng 您 với thầy cô, người lớn tuổi, khách hàng. 你 dùng với bạn bè. 你好 nghĩa đen là "bạn khỏe".
+# c02|1|What's your name?|Bạn tên là gì?|是 叫 什么 名字 吗 不 他 她 谁 认识 高兴 很 也
+A: 你好！你叫什么名字？|Hello! What's your name?|Chào bạn! Bạn tên là gì?
+B: 我叫小月。你呢？|My name is Xiaoyue. And you?|Mình tên là Tiểu Nguyệt. Còn bạn?
+A: 我叫小明。认识你很高兴。|I'm Xiaoming. Nice to meet you.|Mình là Tiểu Minh. Rất vui được làm quen.
+B: 我也很高兴。他是谁？|Nice to meet you too. Who is he?|Mình cũng rất vui. Bạn kia là ai?
+A: 他是我的朋友。|He's my friend.|Bạn ấy là bạn mình.
+B: 他是老师吗？|Is he a teacher?|Anh ấy là giáo viên à?
+A: 不是，他是学生。|No, he's a student.|Không, bạn ấy là học sinh.
+N: Chinese names put the family name first: 王小明 is Mr Wang. Friends often say 小 + family name, such as 小王.|Tên Trung Quốc viết họ trước, giống tiếng Việt: 王小明 họ Vương. Bạn bè, đồng nghiệp hay gọi 小 + họ, ví dụ 小王.
+# c03|1|Where are you from?|Bạn là người nước nào?|国 中国 哪 人 的 朋友 学生 同学 和 我们 你们 他们 她们 汉语 中文
+A: 你是哪国人？|What nationality are you?|Bạn là người nước nào?
+B: 我是越南人。你呢？|I'm Vietnamese. And you?|Mình là người Việt Nam. Còn bạn?
+A: 我是中国人。她们也是越南人吗？|I'm Chinese. Are they Vietnamese too?|Mình là người Trung Quốc. Các bạn kia cũng là người Việt à?
+B: 是，我们是同学。|Yes, we're classmates.|Ừ, bọn mình là bạn học.
+A: 你们都是学生吗？|Are you all students?|Các bạn đều là sinh viên à?
+B: 是，我们学习汉语。|Yes, we study Chinese.|Ừ, bọn mình học tiếng Trung.
+A: 你的中文很好！|Your Chinese is good!|Tiếng Trung của bạn tốt lắm!
+B: 谢谢！|Thank you!|Cảm ơn bạn!
+N: 汉语 and 中文 both mean the Chinese language. Country + 人 gives the nationality: 越南人, 中国人.|汉语 và 中文 đều là tiếng Trung. Tên nước + 人 = người nước đó: 越南人, 中国人.
+# c04|1|Numbers and age|Số đếm và tuổi|一 二 三 四 五 六 七 八 九 十 零 两 岁 几 多少 多
+A: 小朋友，你几岁了？|How old are you, little one?|Bé ơi, cháu mấy tuổi rồi?
+B: 我六岁了。|I'm six.|Cháu sáu tuổi ạ.
+A: 这是你姐姐吗？她多大？|Is this your older sister? How old is she?|Đây là chị cháu à? Chị bao nhiêu tuổi?
+B: 她十二岁。|She's twelve.|Chị cháu mười hai tuổi.
+A: 你们学校有多少个学生？|How many students are there at your school?|Trường cháu có bao nhiêu học sinh?
+B: 有五百多个。|More than five hundred.|Hơn năm trăm ạ.
+N: 几 is for numbers up to about ten, 多少 for any number. Ask a child 你几岁 and an adult 你多大.|几 hỏi số nhỏ (khoảng dưới 10), 多少 hỏi số bất kỳ. Hỏi tuổi trẻ con: 你几岁, hỏi người lớn: 你多大.
+# c05|1|My family|Gia đình tôi|家 有 没有 口 个 爸爸 妈妈 哥哥 姐姐 弟弟 妹妹 家人 爱 都
+A: 你家有几口人？|How many people are in your family?|Nhà bạn có mấy người?
+B: 五口人：爸爸、妈妈、哥哥、妹妹和我。|Five: Dad, Mum, my older brother, my younger sister and me.|Năm người: bố, mẹ, anh trai, em gái và mình.
+A: 你有没有姐姐？|Do you have an older sister?|Bạn có chị gái không?
+B: 没有。你呢？|No. And you?|Không. Còn bạn?
+A: 我有一个姐姐和两个弟弟。|I have an older sister and two younger brothers.|Mình có một chị gái và hai em trai.
+B: 他们都在河内吗？|Are they all in Hanoi?|Họ đều ở Hà Nội à?
+A: 是，我很爱我的家人。|Yes. I love my family very much.|Ừ, mình rất yêu gia đình mình.
+N: Chinese has separate words for older and younger brothers and sisters, just like Vietnamese. 口 counts the people in a family.|Tiếng Trung cũng phân biệt anh, chị, em như tiếng Việt. 口 là lượng từ đếm người trong gia đình.
+# c06|1|What day is it?|Hôm nay ngày mấy?|今天 明天 昨天 年 月 日 号 星期 星期天 星期日 去年 今年 明年 呢
+A: 今天几月几号？|What's the date today?|Hôm nay là ngày mấy tháng mấy?
+B: 今天三月八号。|It's 8 March.|Hôm nay là 8 tháng 3.
+A: 星期几？|What day of the week?|Thứ mấy?
+B: 星期一。昨天是星期天。|Monday. Yesterday was Sunday.|Thứ Hai. Hôm qua là Chủ nhật.
+A: 你明天有课吗？|Do you have class tomorrow?|Mai bạn có tiết không?
+B: 没有，明天我在家。你呢？|No, I'll be at home tomorrow. And you?|Không, mai mình ở nhà. Còn bạn?
+A: 我去工作。|I'm going to work.|Mình đi làm.
+N: Weekdays are numbers: 星期一 is Monday and 星期六 is Saturday. Sunday is 星期天 or 星期日. Say 周 in short: 周一.|Thứ trong tuần dùng số, nhưng lệch tiếng Việt một số: 星期一 là thứ HAI, 星期六 là thứ BẢY, Chủ nhật là 星期天 hoặc 星期日.
+# c07|1|What time do you get up?|Bạn dậy lúc mấy giờ?|现在 点 分 半 分钟 小时 早上 上午 中午 下午 晚上 早 晚 起床 睡觉 睡
+A: 现在几点了？|What time is it now?|Bây giờ mấy giờ rồi?
+B: 八 点 二十 分。|It's 8:20.|8 giờ 20.
+A: 你早上几点起床？|What time do you get up in the morning?|Buổi sáng bạn dậy lúc mấy giờ?
+B: 六点半。你呢？|Half past six. And you?|6 rưỡi. Còn bạn?
+A: 我七点起床，晚上十一点睡觉。|I get up at seven and go to bed at eleven.|Mình dậy lúc 7 giờ, 11 giờ đêm đi ngủ.
+B: 太晚了！要早点儿睡。|That's too late! Go to bed earlier.|Muộn quá! Phải ngủ sớm hơn chứ.
+N: 八点 is a clock time. 八个小时 is a length of time, eight hours. 两点 is two o'clock, not 二点.|八点 là thời điểm (8 giờ), 八个小时 là khoảng thời gian (8 tiếng). Hai giờ là 两点, không nói 二点.
+# c08|1|What's this?|Đây là cái gì?|这 那 这个 那个 哪个 这些 那些 哪些 本 书 桌子 椅子 杯子 东西
+A: 这是什么？|What's this?|Đây là cái gì?
+B: 这是我的中文书。|It's my Chinese book.|Đây là sách tiếng Trung của mình.
+A: 那个杯子是谁的？|Whose cup is that?|Cái cốc kia của ai?
+B: 那是小王的。|That's Xiao Wang's.|Kia là của Tiểu Vương.
+A: 桌子上的这些东西呢？|And these things on the table?|Thế còn những đồ này trên bàn?
+B: 这两本书是我的，手机是老师的。|These two books are mine. The phone is the teacher's.|Hai quyển sách này của mình, điện thoại là của thầy.
+A: 哪个椅子是新的？|Which chair is new?|Cái ghế nào mới?
+B: 那个。|That one.|Cái kia.
+N: 那 nà (4th tone) means "that". 哪 nǎ (3rd tone) means "which". Only the tone and the mouth part 口 are different.|那 nà (thanh 4) là "kia", 哪 nǎ (thanh 3) là "nào". Chữ 哪 có thêm bộ 口 bên trái.
+# c09|1|What would you like to eat?|Bạn muốn ăn gì?|吃 喝 想 要 饭 米饭 面条儿 饺子 包子 面包 水 茶 牛奶 鸡蛋 吧 好吃
+A: 你想吃什么？|What would you like to eat?|Bạn muốn ăn gì?
+B: 我想吃饺子。你呢？|I'd like dumplings. And you?|Mình muốn ăn sủi cảo. Còn bạn?
+A: 我要面条儿和一个鸡蛋。|I'll have noodles and an egg.|Mình lấy mì với một quả trứng.
+B: 你喝什么？茶吗？|What will you drink? Tea?|Bạn uống gì? Trà à?
+A: 不，我喝水吧。|No, I'll just have water.|Không, mình uống nước thôi.
+B: 好。这里的包子也很好吃。|OK. The steamed buns here are good too.|Được. Bánh bao ở đây cũng ngon lắm.
+N: 你吃饭了吗？ is often a friendly greeting. You can answer 吃了，你呢？|你吃饭了吗？ (ăn cơm chưa?) nhiều khi chỉ là câu chào thân mật, giống tiếng Việt. Có thể đáp 吃了，你呢？
+# c10|1|How much is it?|Bao nhiêu tiền?|买 钱 块 元 百 千 贵 便宜 太 了 苹果 水果 一点儿 给
+A: 你好，苹果多少钱？|Hello, how much are the apples?|Chào chị, táo bao nhiêu tiền?
+B: 八块钱。你要多少？|Eight yuan. How many do you want?|Tám tệ. Anh lấy bao nhiêu?
+A: 太贵了！便宜一点儿吧。|Too expensive! Make it a bit cheaper.|Đắt quá! Rẻ hơn một chút đi.
+B: 好，七块。|All right, seven.|Được rồi, bảy tệ.
+A: 我买六个。给你钱。|I'll take six. Here's the money.|Tôi mua sáu quả. Gửi chị tiền.
+B: 谢谢，再见！|Thank you, goodbye!|Cảm ơn anh, tạm biệt!
+N: 块 is spoken and 元 is written on prices. Bargaining is fine at markets but not in supermarkets.|块 dùng khi nói, 元 viết trên bảng giá. Ở chợ có thể mặc cả, trong siêu thị thì không.
+# c11|1|Where is it?|Ở đâu?|在 哪儿 哪里 这儿 那儿 这里 那里 商店 超市 饭店 书店 医院 店 里
+A: 请问，超市在哪儿？|Excuse me, where is the supermarket?|Xin hỏi, siêu thị ở đâu ạ?
+B: 在那儿，医院前。|Over there, in front of the hospital.|Ở đằng kia, trước bệnh viện.
+A: 那里有书店吗？|Is there a bookshop there?|Ở đó có hiệu sách không?
+B: 有，书店在超市里。|Yes, the bookshop is inside the supermarket.|Có, hiệu sách ở trong siêu thị.
+A: 这儿有没有饭店？|Is there a restaurant here?|Ở đây có quán ăn không?
+B: 这儿没有，那儿有一个。|Not here. There's one over there.|Ở đây không có, đằng kia có một quán.
+A: 谢谢你！|Thank you!|Cảm ơn bạn!
+N: 哪儿 and 哪里 mean the same. In the north people add 儿 to many words. In the south you hear 哪里, 这里, 那里 more.|哪儿 và 哪里 nghĩa như nhau. Người miền Bắc Trung Quốc hay thêm 儿, miền Nam hay nói 哪里, 这里, 那里.
+# c12|1|Where is the cat?|Con mèo đâu rồi?|上 下 前 后 外 外边 边 这边 那边 房间 猫 狗 它 它们
+A: 我的猫呢？你看见它了吗？|Where's my cat? Have you seen it?|Con mèo của mình đâu? Bạn thấy nó không?
+B: 在你房间里吗？|Is it in your room?|Có trong phòng bạn không?
+A: 不在。桌子下也没有。|No. It's not under the table either.|Không. Dưới bàn cũng không có.
+B: 你看，它在椅子上！|Look, it's on the chair!|Nhìn kìa, nó ở trên ghế!
+A: 小狗呢？|And the little dog?|Còn con chó nhỏ?
+B: 小狗在外边。它们都很好。|The dog is outside. They're both fine.|Con chó ở ngoài. Chúng đều ổn cả.
+N: 看 is to look, 看见 is to see something. In the same way 听 is to listen and 听见 is to hear.|看 là nhìn, 看见 là nhìn THẤY. Tương tự 听 là nghe, 听见 là nghe THẤY.
+# c13|1|How do you get there?|Đi bằng gì?|去 来 怎么 坐 车 出租车 火车 飞机 开车 开 到 回 学校
+A: 你怎么去学校？|How do you get to school?|Bạn đến trường bằng gì?
+B: 我坐车去。你呢？|I go by car. And you?|Mình đi xe. Còn bạn?
+A: 我爸爸开车，我坐他的车。|My dad drives, and I go with him.|Bố mình lái xe, mình đi cùng xe với bố.
+B: 明天你怎么去北京？|How are you going to Beijing tomorrow?|Mai bạn đi Bắc Kinh bằng gì?
+A: 坐 飞机 去，坐 火车 回 家。|By plane there and by train home.|Đi máy bay, về nhà bằng tàu hỏa.
+B: 飞机几点到？|What time does the plane arrive?|Máy bay mấy giờ đến?
+A: 下午两点。|Two in the afternoon.|Hai giờ chiều.
+N: 坐 literally means "sit". Use it for any vehicle you ride in: 坐车, 坐飞机, 坐火车. Use 开 when you drive.|坐 nghĩa gốc là "ngồi", dùng cho mọi phương tiện mình ngồi lên: 坐车, 坐飞机, 坐火车. Tự lái thì dùng 开.
+# c14|1|What do you do?|Bạn làm nghề gì?|工作 公司 上班 下班 学习 学 大学 大学生 小学 小学生 中学 中学生 上学
+A: 你做什么工作？|What do you do?|Bạn làm nghề gì?
+B: 我在一家公司上班。你呢？|I work at a company. And you?|Mình làm ở một công ty. Còn bạn?
+A: 我是大学生，在大学学中文。|I'm a university student. I study Chinese.|Mình là sinh viên, học tiếng Trung ở đại học.
+B: 你弟弟也是大学生吗？|Is your younger brother a university student too?|Em trai bạn cũng là sinh viên à?
+A: 不，他在上中学。你几点下班？|No, he's at secondary school. What time do you finish work?|Không, em ấy đang học trung học. Mấy giờ bạn tan làm?
+B: 我八点上班，五点下班。|I start at eight and finish at five.|Mình vào làm lúc 8 giờ, 5 giờ tan làm.
+N: 小学 is primary school, 中学 is secondary school, 大学 is university. Add 生 for the student: 大学生.|小学 tiểu học, 中学 trung học, 大学 đại học. Thêm 生 là học sinh, sinh viên cấp đó: 大学生.
+# c15|1|In class|Trong lớp học|上课 下课 课 写 字 汉字 读 读书 看 听 说 会
+A: 现在上课。请看这个汉字。|Class starts now. Please look at this character.|Bây giờ vào học. Các em nhìn chữ Hán này.
+B: 老师，这个字怎么读？|Teacher, how do you read this character?|Thưa cô, chữ này đọc thế nào ạ?
+A: 读“好”。你会写吗？|It's read "hǎo". Can you write it?|Đọc là "hǎo". Em biết viết không?
+B: 会，我写一下。|Yes, I'll write it.|Dạ biết, để em viết.
+A: 你写的字很好看！|Your handwriting looks nice!|Chữ em viết đẹp lắm!
+B: 谢谢老师。我们几点下课？|Thank you. What time does class finish?|Em cảm ơn cô. Mấy giờ mình tan học ạ?
+A: 十点半。|Half past ten.|10 rưỡi.
+N: Useful in class: 请再说一下 (please say it again), 我不会 (I can't), 我有一个问题 (I have a question).|Câu hay dùng trong lớp: 请再说一下 (xin nói lại), 我不会 (em không biết làm), 我有一个问题 (em có câu hỏi).
+# c16|1|Can I…?|Mình … được không?|能 可以 请 请问 问 问题 知道 说话 再 一下 听见 看见
+A: 请问，我可以坐这儿吗？|Excuse me, may I sit here?|Xin hỏi, mình ngồi đây được không?
+B: 可以，请坐。|Sure, please do.|Được, mời bạn ngồi.
+A: 我能问你一个问题吗？|Can I ask you a question?|Mình hỏi bạn một câu được không?
+B: 对不起，我 没 听见，请 再 说 一下。|Sorry, I didn't hear you. Please say that again.|Xin lỗi, mình không nghe thấy, bạn nói lại đi.
+A: 你知道王老师在哪儿吗？|Do you know where Teacher Wang is?|Bạn có biết thầy Vương ở đâu không?
+B: 我不知道。我去问一下。|I don't know. I'll go and ask.|Mình không biết. Để mình đi hỏi.
+N: Start a question to a stranger with 请问. To get past someone or call a waiter, say 你好.|Hỏi người lạ thì mở đầu bằng 请问. Gọi phục vụ thì nói 你好.
+# c17|1|On the phone|Gọi điện thoại|电话 打电话 手机 喂 找 忙 事 正在 时候 见 时间 做
+A: 喂，你好！我找小王。|Hello! May I speak to Xiao Wang?|A lô, chào bạn! Mình tìm Tiểu Vương.
+B: 我是小王。你是谁？|This is Xiao Wang. Who's this?|Mình là Tiểu Vương đây. Ai đấy ạ?
+A: 我是小月。你在做什么？|It's Xiaoyue. What are you doing?|Mình là Tiểu Nguyệt. Bạn đang làm gì thế?
+B: 我正在看书。你有什么事？|I'm reading. What's up?|Mình đang đọc sách. Có việc gì vậy?
+A: 明天你有时间吗？我们去看电影吧。|Are you free tomorrow? Let's go to the cinema.|Mai bạn có thời gian không? Mình đi xem phim đi.
+B: 好！什么时候见？|Great! When shall we meet?|Được! Khi nào gặp?
+A: 下午三点，在电影院见。|At three in the afternoon, at the cinema.|3 giờ chiều, gặp ở rạp nhé.
+N: On the phone 喂 is said wéi (2nd tone), although dictionaries give wèi.|Khi nghe điện thoại, 喂 thường đọc là wéi (thanh 2), dù từ điển ghi wèi.
+# c18|1|What's the weather like?|Thời tiết thế nào?|天气 冷 热 雨 下雨 雪 非常 真 天 白天 怎么样 有点儿
+A: 今天天气怎么样？|What's the weather like today?|Hôm nay thời tiết thế nào?
+B: 白天很热，晚上有雨。|Hot during the day, with rain in the evening.|Ban ngày nóng, tối có mưa.
+A: 北京呢？|And in Beijing?|Còn Bắc Kinh?
+B: 北京非常冷，下雪了。|Beijing is very cold. It's snowing.|Bắc Kinh rất lạnh, tuyết rơi rồi.
+A: 真 的 吗？我 想 看 雪！|Really? I want to see snow!|Thật à? Mình muốn ngắm tuyết!
+B: 雪真漂亮！|Snow is so beautiful!|Tuyết đẹp lắm!
+N: 下雨 and 下雪 have no subject in Chinese, like "mưa rồi" in Vietnamese. Add 了 when it has just started: 下雨了.|下雨, 下雪 không cần chủ ngữ, giống "mưa rồi" trong tiếng Việt. Vừa bắt đầu thì thêm 了: 下雨了.
+# c19|1|What do you like doing?|Bạn thích làm gì?|喜欢 玩 电影 电影院 电视 电脑 歌 唱 好听 好看 好玩儿 觉得
+A: 星期天你喜欢做什么？|What do you like doing on Sundays?|Chủ nhật bạn thích làm gì?
+B: 我喜欢看电影。你呢？|I like watching films. And you?|Mình thích xem phim. Còn bạn?
+A: 我喜欢唱歌。|I like singing.|Mình thích hát.
+B: 你唱的歌真好听！|You sing really well!|Bạn hát hay thật!
+A: 谢谢！你觉得这个电影怎么样？|Thanks! What do you think of this film?|Cảm ơn! Bạn thấy phim này thế nào?
+B: 很好看，我们去电影院看吧。|It's great. Let's go and see it at the cinema.|Hay lắm, mình ra rạp xem đi.
+N: 好 + verb means pleasant to do: 好看 good to look at, 好听 good to listen to, 好吃 tasty, 好玩儿 fun.|好 + động từ = dễ chịu, hay: 好看 đẹp, hay (để xem), 好听 hay (để nghe), 好吃 ngon, 好玩儿 vui.
+# c20|1|Buying clothes|Mua quần áo|穿 衣服 件 新 大 小 漂亮 卖 少 一半 女 男 只
+A: 你好，这件衣服真漂亮！|Hello, this top is really pretty!|Chào chị, cái áo này đẹp quá!
+B: 这是新的，你穿一下吧。|It's new in. Try it on.|Hàng mới đấy, bạn mặc thử đi.
+A: 有点儿大，有小的吗？|It's a bit big. Do you have a smaller one?|Hơi rộng, có cỡ nhỏ không ạ?
+B: 有，这件小。|Yes, this one is small.|Có, cái này nhỏ.
+A: 这件很好。多少钱？|This one is good. How much is it?|Cái này được. Bao nhiêu tiền ạ?
+B: 两 百 块。现在 买，只 要 一半 的 钱。|200 yuan. If you buy it now, it's half price.|200 tệ. Mua bây giờ chỉ còn nửa giá.
+A: 太好了，我买两件！|Great, I'll take two!|Tuyệt quá, mình mua hai cái!
+N: 男的 and 女的 are casual words for a man and a woman. To be polite say 先生 and 女士.|男的, 女的 là cách nói thường về người nam, người nữ. Lịch sự thì dùng 先生 và 女士.
+# c21|1|Feeling ill|Bị ốm|病 生病 看病 医生 休息 住 不要 还 第 对 早饭 午饭 晚饭 做饭 菜
+A: 你怎么了？没吃早饭吗？|What's wrong? Didn't you have breakfast?|Bạn sao thế? Chưa ăn sáng à?
+B: 我生病了，不想吃饭。|I'm ill. I don't feel like eating.|Mình ốm rồi, không muốn ăn.
+A: 去医院看病了吗？|Have you been to see a doctor?|Đi bệnh viện khám chưa?
+B: 去了。医生说要多喝水，多休息。|Yes. The doctor said to drink lots of water and rest.|Đi rồi. Bác sĩ bảo uống nhiều nước, nghỉ ngơi nhiều.
+A: 那今天不要做饭了，我来做晚饭。|Then don't cook today. I'll make dinner.|Vậy hôm nay đừng nấu cơm nữa, để mình nấu bữa tối.
+B: 谢谢，你对我真好！|Thank you, you're so kind to me!|Cảm ơn, bạn tốt với mình quá!
+N: 多 + verb means "do more of it": 多喝水 is the advice you will hear most often when you are ill in China.|多 + động từ = làm nhiều hơn: 多喝水 (uống nhiều nước vào) là câu bạn sẽ nghe nhiều nhất khi bị ốm ở Trung Quốc.
+# c22|1|At a gathering|Trong buổi gặp mặt|孩子 儿子 女儿 小朋友 男朋友 女朋友 先生 女士 大家 有的 些 一些 有些
+A: 大家好！这是我的男朋友。|Hello everyone! This is my boyfriend.|Chào mọi người! Đây là bạn trai em.
+B: 你好！认识你很高兴，请坐。|Hello! Nice to meet you. Please have a seat.|Chào em! Rất vui được gặp, mời ngồi.
+A: 王先生，这些是您的孩子吗？|Mr Wang, are these your children?|Anh Vương, mấy bé này là con anh à?
+B: 是，这是我儿子，那是我女儿。|Yes, this is my son and that's my daughter.|Ừ, đây là con trai anh, kia là con gái anh.
+A: 小朋友们真好看！我买了一些水果。|What lovely children! I've brought some fruit.|Các bé xinh quá! Em mua ít hoa quả đây.
+B: 谢谢！有的孩子喜欢苹果，有的喜欢喝牛奶。|Thank you! Some of the children like apples and some like milk.|Cảm ơn em! Có đứa thích táo, có đứa thích uống sữa.
+N: 先生 and 女士 come after the family name: 王先生, 李女士. Bring fruit when you visit someone's home.|先生, 女士 đặt SAU họ: 王先生, 李女士. Đến nhà người Trung Quốc chơi, mang theo hoa quả là phù hợp.
+# c23|2|Introducing people|Giới thiệu mọi người|姓 姓名 介绍 位 名 一起 帮忙 帮 不好意思 爱好 教 班 自己
+A: 我来介绍一下，这位是新来的李老师。|Let me introduce Teacher Li, who is new here.|Để tôi giới thiệu, đây là cô Lý mới đến.
+B: 大家好，我姓李，教汉语。|Hello everyone. My surname is Li, and I teach Chinese.|Chào mọi người, tôi họ Lý, dạy tiếng Trung.
+A: 你们班有多少名学生？|How many students are in your class?|Lớp cô có bao nhiêu học sinh?
+B: 二十名。你的爱好是什么？|Twenty. What are your hobbies?|Hai mươi. Sở thích của bạn là gì?
+A: 我喜欢自己做饭。不好意思，能帮我拿一下这些书吗？|I like cooking for myself. Excuse me, could you help me with these books?|Tôi thích tự nấu ăn. Phiền cô cầm giúp tôi mấy quyển sách này được không?
+B: 没问题，我们一起拿。|No problem, let's carry them together.|Không vấn đề gì, mình cùng cầm.
+N: 位 is the polite measure word for people: 这位老师. 不好意思 is a light "sorry" or "excuse me".|位 là lượng từ lịch sự chỉ người: 这位老师. 不好意思 là lời xin lỗi nhẹ, hoặc "phiền bạn, ngại quá".
+# c24|2|Asking the way|Hỏi đường|往 左 右 左边 右边 前面 后面 旁边 路 走 走路 远 近 离 从
+A: 请问，去医院怎么走？|Excuse me, how do I get to the hospital?|Xin hỏi, đến bệnh viện đi thế nào ạ?
+B: 从这儿往前走，到前面往右走。|Go straight on from here, then turn right ahead.|Từ đây đi thẳng, đến phía trước thì rẽ phải.
+A: 离这儿远吗？|Is it far from here?|Cách đây có xa không?
+B: 不远，走路十分钟。|Not far. It's ten minutes on foot.|Không xa, đi bộ mười phút.
+A: 医院旁边有药店吗？|Is there a pharmacy next to the hospital?|Cạnh bệnh viện có hiệu thuốc không?
+B: 有，药店在医院左边，超市在后面。|Yes, the pharmacy is to the left of the hospital and the supermarket is behind it.|Có, hiệu thuốc ở bên trái bệnh viện, siêu thị ở phía sau.
+N: 怎么走 asks for the way on foot or by road. 怎么去 asks what transport to take.|怎么走 hỏi đường đi thế nào. 怎么去 hỏi đi bằng phương tiện gì.
+# c25|2|Getting around|Đi lại|地铁 公交车 车站 站 打车 机场 路上 票 机票 飞 快 慢
+A: 你怎么去机场？坐地铁还是打车？|How are you getting to the airport? By metro or taxi?|Bạn ra sân bay bằng gì? Tàu điện ngầm hay taxi?
+B: 坐地铁，地铁比公交车快。|By metro. It's faster than the bus.|Tàu điện ngầm, nhanh hơn xe buýt.
+A: 要坐几站？|How many stops is it?|Phải đi mấy trạm?
+B: 八站，路上要四十分钟。|Eight stops. It takes forty minutes.|Tám trạm, đi mất bốn mươi phút.
+A: 机票买好了吗？|Have you bought your plane ticket?|Mua vé máy bay xong chưa?
+B: 买好了，下午三点飞。|Yes. It leaves at three.|Mua rồi, 3 giờ chiều bay.
+N: 站 is both "station" and "stop". 下一站 is the next stop, which you will hear on every metro train.|站 vừa là "ga, bến", vừa là "trạm". 下一站 (trạm tiếp theo) là câu bạn sẽ nghe trên mọi chuyến tàu điện ngầm.
+# c26|2|Sport|Thể thao|运动 跑 跑步 打 踢 球 足球 篮球 游泳 游 跳舞 每 经常 有时
+A: 你喜欢什么运动？|What sport do you like?|Bạn thích môn thể thao nào?
+B: 我喜欢踢足球，有时也打篮球。|I like football, and sometimes I play basketball too.|Mình thích đá bóng, có lúc cũng chơi bóng rổ.
+A: 你每天都运动吗？|Do you exercise every day?|Ngày nào bạn cũng tập à?
+B: 对，我每天早上跑步。你呢？|Yes, I run every morning. And you?|Ừ, sáng nào mình cũng chạy bộ. Còn bạn?
+A: 我不会踢球，我经常去游泳。|I can't play football. I often go swimming.|Mình không biết đá bóng, mình hay đi bơi.
+B: 你妹妹呢？|What about your younger sister?|Còn em gái bạn?
+A: 她喜欢跳舞，舞跳得很好。|She likes dancing, and she's very good at it.|Em ấy thích nhảy, nhảy rất đẹp.
+N: Use 踢 (kick) for football and 打 (hit) for basketball and other hand sports.|Bóng đá dùng 踢 (đá), bóng rổ và các môn dùng tay dùng 打 (đánh).
+# c27|2|Who is taller?|Ai cao hơn?|比 最 高 个子 长 这么 那么 那样 这样 不错 女孩儿 男孩儿 小孩儿
+A: 那个男孩儿是你弟弟吗？他真高！|Is that boy your younger brother? He's so tall!|Cậu bé kia là em trai bạn à? Cao thật!
+B: 是，他比我高。|Yes, he's taller than me.|Ừ, nó cao hơn mình.
+A: 你家谁最高？|Who's the tallest in your family?|Nhà bạn ai cao nhất?
+B: 我爸爸最高，我没有他那么高。|My dad is the tallest. I'm not as tall as him.|Bố mình cao nhất, mình không cao bằng bố.
+A: 旁边的女孩儿是你妹妹？个子也不错。|Is the girl next to him your younger sister? She's quite tall too.|Cô bé bên cạnh là em gái bạn à? Dáng cũng cao đấy.
+B: 对，那两个小孩儿都是我家的。|Yes, both of those children are from my family.|Ừ, hai đứa bé đó đều là người nhà mình.
+N: 不错 means "not bad", and it is real praise. When praised, Chinese speakers often answer 哪里哪里, "not at all".|不错 nghĩa đen "không tệ" nhưng là lời khen thật. Khi được khen, người Trung Quốc hay đáp 哪里哪里 (đâu có).
+# c28|2|At the shopping centre|Ở trung tâm thương mại|颜色 红色 白色 黑色 绿色 条 裤子 商场 还是 万 手表 包
+A: 您好，您想买什么？|Hello, what are you looking for?|Chào chị, chị muốn mua gì ạ?
+B: 我想买一条裤子。|I'd like a pair of trousers.|Tôi muốn mua một cái quần.
+A: 您喜欢什么颜色？黑色还是白色？|What colour do you like? Black or white?|Chị thích màu gì? Đen hay trắng?
+B: 黑色的吧。那个红色的包多少钱？|Black, please. How much is that red bag?|Màu đen đi. Cái túi đỏ kia bao nhiêu tiền?
+A: 一万两千块。|12,000 yuan.|12.000 tệ.
+B: 这么贵！我还是只买裤子吧。|So expensive! I'd better just take the trousers.|Đắt thế! Thôi tôi chỉ mua quần vậy.
+N: 万 is ten thousand. 一万两千 is 12,000. Big numbers are counted in groups of four digits.|万 là mười nghìn (vạn). 12.000 đọc là 一万两千. Người Trung Quốc đếm số lớn theo nhóm bốn chữ số.
+# c29|2|Why?|Vì sao?|因为 所以 为什么 虽然 但是 但 希望 可能 事情 开始 准备
+A: 你为什么学汉语？|Why are you learning Chinese?|Vì sao bạn học tiếng Trung?
+B: 因为我想去中国工作。|Because I want to work in China.|Vì mình muốn sang Trung Quốc làm việc.
+A: 什么时候开始学的？|When did you start?|Bắt đầu học từ khi nào?
+B: 去年。虽然每天很忙，但是我很喜欢学。|Last year. I'm busy every day, but I really enjoy it.|Năm ngoái. Tuy ngày nào cũng bận nhưng mình rất thích học.
+A: 你准备什么时候去？|When do you plan to go?|Bạn định khi nào đi?
+B: 可能明年。我希望能去北京。|Maybe next year. I hope I can go to Beijing.|Có lẽ sang năm. Mình hy vọng được đi Bắc Kinh.
+N: 准备 means "to prepare" and also "to plan to". 但 is the short form of 但是.|准备 vừa là "chuẩn bị", vừa là "định, dự định". 但 là dạng ngắn của 但是.
+# c30|2|I don't feel well|Tôi thấy không khỏe|身体 疼 头 手 眼睛 药 药店 累 舒服 洗 别 一会儿 洗手间
+A: 你怎么了？眼睛这么红。|What's the matter? Your eyes are so red.|Bạn sao thế? Mắt đỏ thế.
+B: 我头疼，身体不舒服。|I have a headache. I don't feel well.|Mình đau đầu, người khó chịu.
+A: 你太累了，休息一会儿吧。|You're too tired. Have a rest.|Bạn mệt quá rồi, nghỉ một lát đi.
+B: 好。洗手间在哪儿？我想洗一下手。|OK. Where's the toilet? I'd like to wash my hands.|Ừ. Nhà vệ sinh ở đâu? Mình muốn rửa tay.
+A: 在右边。我去药店给你买药。|On the right. I'll go to the pharmacy and get you some medicine.|Ở bên phải. Mình ra hiệu thuốc mua thuốc cho bạn.
+B: 谢谢，别走太快，路上有水。|Thanks. Don't walk too fast, the road is wet.|Cảm ơn, đừng đi nhanh quá, đường có nước.
+N: Body part + 疼 says where it hurts: 头疼, 手疼, 眼睛疼. "Take medicine" is 吃药, literally "eat medicine".|Bộ phận + 疼 = đau chỗ đó: 头疼, 手疼, 眼睛疼. "Uống thuốc" là 吃药 (nghĩa đen: ăn thuốc).
+# c31|2|Have you been there?|Bạn từng đến đó chưa?|过 次 旅游 外国 出国 酒店 有意思 没意思 已经 门票
+A: 你去过外国吗？|Have you ever been abroad?|Bạn từng đi nước ngoài chưa?
+B: 去过，我去过两次中国。|Yes, I've been to China twice.|Rồi, mình đi Trung Quốc hai lần.
+A: 是去旅游吗？|Was it for a holiday?|Đi du lịch à?
+B: 对，非常有意思。酒店也很好。|Yes, it was really interesting. The hotel was good too.|Ừ, thú vị lắm. Khách sạn cũng tốt.
+A: 门票贵不贵？|Were the entrance tickets expensive?|Vé vào cửa có đắt không?
+B: 有的贵，有的便宜。你呢？|Some were and some weren't. How about you?|Có chỗ đắt, có chỗ rẻ. Còn bạn?
+A: 我没出过国，但是已经买了明年的机票。|I've never been abroad, but I've already bought a ticket for next year.|Mình chưa ra nước ngoài, nhưng mua vé máy bay sang năm rồi.
+N: 出国 splits in two: 出过国, 出了两次国. Remember that 过 is "have been", and 了 is "did it".|出国 là từ ly hợp nên tách được: 出过国, 出了两次国. Nhớ: 过 = đã từng, 了 = đã làm.
+# c32|2|The exam|Kỳ thi|考试 考 题 懂 错 完 意思 词 笔 本子 书包 教室 开学 高中
+A: 你考完了吗？考得怎么样？|Have you finished your exam? How did it go?|Bạn thi xong chưa? Thi thế nào?
+B: 考完了。有一个题我没看懂。|Yes. There was one question I didn't understand.|Thi xong rồi. Có một câu mình đọc không hiểu.
+A: 是什么题？|What was it?|Câu gì?
+B: 我不知道这个词的意思，所以做错了。|I didn't know what this word means, so I got it wrong.|Mình không biết nghĩa từ này nên làm sai.
+A: 没关系，写在本子上，下次就会了。|Never mind. Write it in your notebook and you'll know it next time.|Không sao, ghi vào vở, lần sau là biết.
+B: 好。我的笔呢？可能在教室里。|OK. Where's my pen? Maybe it's in the classroom.|Ừ. Bút mình đâu nhỉ? Chắc ở trong lớp.
+N: The second word gives the result: 看懂 understand by reading, 听懂 understand by listening, 做错 do wrongly.|Từ thứ hai chỉ kết quả: 看懂 đọc hiểu, 听懂 nghe hiểu, 做错 làm sai.
+# c33|2|Come in!|Mời vào!|出 进 出来 出去 进来 进去 上来 上去 下来 下去 过来 过去 回来 回去 起来
+A: 你在哪儿？我在你家楼下。|Where are you? I'm downstairs.|Bạn ở đâu? Mình ở dưới nhà bạn rồi.
+B: 我在三楼，你上来吧！|I'm on the third floor. Come up!|Mình ở tầng ba, bạn lên đi!
+A: 你能下来吗？东西太多了。|Can you come down? I have too many things.|Bạn xuống được không? Nhiều đồ quá.
+B: 好，我现在下去。|OK, I'm coming down.|Ừ, mình xuống ngay.
+A: 你妈妈在家吗？|Is your mum at home?|Mẹ bạn có nhà không?
+B: 她出去了，晚上回来。快进来坐吧！|She's gone out. She'll be back this evening. Come in and sit down!|Mẹ mình ra ngoài rồi, tối mới về. Vào nhà ngồi đi!
+N: 来 is towards the speaker and 去 is away. The person upstairs says 你上来, and the person downstairs says 我上去.|来 là về phía người nói, 去 là ra xa. Người trên lầu nói 你上来, người dưới lầu nói 我上去.
+# c34|2|A new home|Nhà mới|床 门 打开 里面 上面 下面 外面 画 楼 间 着 门口 花 鸟 坏
+A: 这是你的新家？真漂亮！|Is this your new home? It's beautiful!|Đây là nhà mới của bạn à? Đẹp thật!
+B: 谢谢，请进！门开着呢。|Thanks, come in! The door is open.|Cảm ơn, mời vào! Cửa đang mở đấy.
+A: 门口的花是你买的吗？|Did you buy the flowers at the door?|Hoa ở cửa là bạn mua à?
+B: 是我妈妈送的。里面有两间房。|My mum gave them to me. There are two rooms inside.|Mẹ mình tặng đấy. Bên trong có hai phòng.
+A: 床上面的画真有意思，画着一只小鸟。|The picture above the bed is interesting. It has a little bird on it.|Bức tranh phía trên giường hay thật, vẽ một con chim nhỏ.
+B: 是我自己画的。你坐这儿，那个椅子坏了。|I drew it myself. Sit here, that chair is broken.|Mình tự vẽ đấy. Bạn ngồi đây, cái ghế kia hỏng rồi.
+N: In China the ground floor counts as the first: 一楼 is the ground floor and 三楼 is two flights up.|Ở Trung Quốc tầng trệt tính là tầng một: 一楼 là tầng trệt, lên hai lượt cầu thang là 三楼.
+# c35|2|Eating out|Đi ăn ngoài|饭馆 鱼 肉 咖啡 奶茶 红茶 绿茶 得 等 啊 让 告诉
+A: 这个饭馆的鱼做得很好吃。|The fish at this restaurant is very good.|Quán này làm cá rất ngon.
+B: 是啊，但是医生不让我吃太多肉。|Yes, but the doctor doesn't let me eat much meat.|Ừ, nhưng bác sĩ không cho mình ăn nhiều thịt.
+A: 那我们吃鱼和菜。你喝咖啡还是茶？|Then let's have fish and vegetables. Coffee or tea?|Vậy mình ăn cá với rau. Bạn uống cà phê hay trà?
+B: 我要绿茶，你呢？|Green tea for me. And you?|Mình uống trà xanh, còn bạn?
+A: 我喝奶茶。等一下，我去告诉他们。|Milk tea. Wait a moment, I'll go and tell them.|Mình uống trà sữa. Đợi chút, để mình ra gọi món.
+B: 好，今天我请你！|OK. It's my treat today!|Ừ, hôm nay mình mời!
+N: 我请你 means "I'm paying". In China one person often pays for everyone, and friends take turns.|我请你 = tôi mời (tôi trả tiền). Ở Trung Quốc thường một người trả cho cả bàn, lần sau người khác mời lại.
+# c36|2|Birthday and New Year|Sinh nhật và Tết|生日 快乐 过年 快要 送 爷爷 奶奶 丈夫 妻子 笑 正 周 就
+A: 下 周 就 是 奶奶 的 生日 了，我们 送 什么？|Grandma's birthday is next week. What shall we give her?|Tuần sau là sinh nhật bà rồi, mình tặng gì?
+B: 我正想问你呢。送衣服怎么样？|I was just about to ask you. How about some clothes?|Em đang định hỏi anh đây. Tặng quần áo được không?
+A: 好，红色的吧，快要过年了。|Good idea. Red ones, since New Year is coming.|Được, chọn màu đỏ đi, sắp Tết rồi mà.
+B: 爷爷也很高兴，他说大家都要回家。|Grandpa is happy too. He says everyone must come home.|Ông cũng vui lắm, ông bảo mọi người đều phải về nhà.
+A: 奶奶看见孩子们就笑，她最喜欢孩子。|Grandma smiles as soon as she sees the children. She loves them most of all.|Bà cứ thấy bọn trẻ là cười, bà quý trẻ con nhất.
+B: 生日那天，我们一起说：“生日快乐！”|On the day, let's all say "Happy birthday!" together.|Đến hôm sinh nhật, cả nhà mình cùng nói: "Chúc mừng sinh nhật!"
+N: Red brings luck at New Year and birthdays. Do not give a clock: 送钟 sounds like the words for attending a funeral.|Màu đỏ mang may mắn dịp Tết, sinh nhật. Không tặng đồng hồ treo tường, để bàn: 送钟 đọc giống từ chỉ việc lo tang lễ.
+# c37|2|Do you remember?|Bạn còn nhớ không?|记得 忘 拿 跟 上网 网上 小时候 从小 时 地 动 面 出门 阴 晴
+A: 你还记得我吗？小时候我们是同学。|Do you still remember me? We were classmates when we were little.|Bạn còn nhớ mình không? Hồi nhỏ mình học cùng nhau.
+B: 记得！你从小就喜欢画画。|Of course! You've liked drawing since you were a child.|Nhớ chứ! Từ nhỏ bạn đã thích vẽ.
+A: 对，现在我在网上教孩子们画画。|Yes, now I teach children to draw online.|Đúng rồi, giờ mình dạy trẻ con vẽ trên mạng.
+B: 真不错！明天天晴，跟我一起出门玩吧。|That's great! It'll be sunny tomorrow. Come out with me.|Hay quá! Mai trời nắng, ra ngoài chơi với mình đi.
+A: 好啊，中午我们去吃面。|Sure, let's have noodles at lunchtime.|Được đấy, trưa mình đi ăn mì.
+B: 别忘了拿手机，到了给我打电话。|Don't forget your phone, and call me when you get there.|Đừng quên cầm điện thoại, đến nơi thì gọi mình nhé.
+N: 天晴 is fine weather and 阴天 is a cloudy day. 上网 is "to go online", and 网上 is "on the internet".|天晴 là trời nắng, 阴天 là trời âm u. 上网 là "lên mạng", 网上 là "trên mạng".
